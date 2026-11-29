@@ -28,13 +28,13 @@
       "rank": "3",
       "team": "Real Madrid",
       "points": "33",
-      "played": "13",
+      "played": "14",
       "won": "11",
       "drawn": "0",
-      "lost": "2",
-      "gf": "33",
-      "ga": "11",
-      "dg": "+22"
+      "lost": "3",
+      "gf": "34",
+      "ga": "13",
+      "dg": "+21"
     },
     {
       "rank": "4",
@@ -86,6 +86,18 @@
     },
     {
       "rank": "8",
+      "team": "Deportivo Alavés",
+      "points": "19",
+      "played": "14",
+      "won": "5",
+      "drawn": "4",
+      "lost": "5",
+      "gf": "20",
+      "ga": "19",
+      "dg": "+1"
+    },
+    {
+      "rank": "9",
       "team": "Sevilla",
       "points": "19",
       "played": "13",
@@ -95,18 +107,6 @@
       "gf": "18",
       "ga": "20",
       "dg": "-2"
-    },
-    {
-      "rank": "9",
-      "team": "Deportivo Alavés",
-      "points": "16",
-      "played": "13",
-      "won": "4",
-      "drawn": "4",
-      "lost": "5",
-      "gf": "18",
-      "ga": "18",
-      "dg": "0"
     },
     {
       "rank": "10",
