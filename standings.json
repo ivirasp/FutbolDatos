@@ -3,14 +3,14 @@
     {
       "rank": "1",
       "team": "FC Barcelona",
-      "points": "36",
-      "played": "13",
-      "won": "12",
+      "points": "39",
+      "played": "14",
+      "won": "13",
       "drawn": "0",
       "lost": "1",
-      "gf": "51",
-      "ga": "15",
-      "dg": "+36"
+      "gf": "56",
+      "ga": "16",
+      "dg": "+40"
     },
     {
       "rank": "2",
@@ -51,10 +51,10 @@
     {
       "rank": "5",
       "team": "Real Sociedad",
-      "points": "22",
-      "played": "13",
+      "points": "23",
+      "played": "14",
       "won": "7",
-      "drawn": "1",
+      "drawn": "2",
       "lost": "5",
       "gf": "23",
       "ga": "23",
@@ -62,6 +62,18 @@
     },
     {
       "rank": "6",
+      "team": "Sevilla",
+      "points": "20",
+      "played": "14",
+      "won": "5",
+      "drawn": "5",
+      "lost": "4",
+      "gf": "18",
+      "ga": "20",
+      "dg": "-2"
+    },
+    {
+      "rank": "7",
       "team": "Racing",
       "points": "20",
       "played": "14",
@@ -73,7 +85,7 @@
       "dg": "-10"
     },
     {
-      "rank": "7",
+      "rank": "8",
       "team": "Athletic Club",
       "points": "19",
       "played": "13",
@@ -85,7 +97,7 @@
       "dg": "+4"
     },
     {
-      "rank": "8",
+      "rank": "9",
       "team": "Deportivo Alavés",
       "points": "19",
       "played": "14",
@@ -97,31 +109,31 @@
       "dg": "+1"
     },
     {
-      "rank": "9",
-      "team": "Sevilla",
-      "points": "19",
-      "played": "13",
-      "won": "5",
-      "drawn": "4",
-      "lost": "4",
-      "gf": "18",
-      "ga": "20",
-      "dg": "-2"
-    },
-    {
       "rank": "10",
       "team": "Villarreal",
-      "points": "15",
-      "played": "13",
-      "won": "4",
+      "points": "18",
+      "played": "14",
+      "won": "5",
       "drawn": "3",
       "lost": "6",
-      "gf": "19",
-      "ga": "18",
-      "dg": "+1"
+      "gf": "21",
+      "ga": "19",
+      "dg": "+2"
     },
     {
       "rank": "11",
+      "team": "Osasuna",
+      "points": "16",
+      "played": "14",
+      "won": "4",
+      "drawn": "4",
+      "lost": "6",
+      "gf": "14",
+      "ga": "24",
+      "dg": "-10"
+    },
+    {
+      "rank": "12",
       "team": "Espanyol",
       "points": "15",
       "played": "13",
@@ -133,19 +145,19 @@
       "dg": "0"
     },
     {
-      "rank": "12",
+      "rank": "13",
       "team": "RC Deportivo",
       "points": "15",
-      "played": "13",
+      "played": "14",
       "won": "3",
       "drawn": "6",
-      "lost": "4",
-      "gf": "16",
-      "ga": "17",
-      "dg": "-1"
+      "lost": "5",
+      "gf": "17",
+      "ga": "22",
+      "dg": "-5"
     },
     {
-      "rank": "13",
+      "rank": "14",
       "team": "Rayo Vallecano",
       "points": "15",
       "played": "13",
@@ -157,31 +169,31 @@
       "dg": "-6"
     },
     {
-      "rank": "14",
-      "team": "Osasuna",
-      "points": "15",
-      "played": "13",
-      "won": "4",
-      "drawn": "3",
-      "lost": "6",
-      "gf": "13",
-      "ga": "23",
-      "dg": "-10"
-    },
-    {
       "rank": "15",
       "team": "Celta",
       "points": "13",
-      "played": "13",
+      "played": "14",
       "won": "2",
       "drawn": "7",
-      "lost": "4",
-      "gf": "11",
-      "ga": "12",
-      "dg": "-1"
+      "lost": "5",
+      "gf": "12",
+      "ga": "14",
+      "dg": "-2"
     },
     {
       "rank": "16",
+      "team": "Valencia",
+      "points": "13",
+      "played": "14",
+      "won": "3",
+      "drawn": "4",
+      "lost": "7",
+      "gf": "10",
+      "ga": "21",
+      "dg": "-11"
+    },
+    {
+      "rank": "17",
       "team": "Levante",
       "points": "12",
       "played": "14",
@@ -191,18 +203,6 @@
       "gf": "18",
       "ga": "25",
       "dg": "-7"
-    },
-    {
-      "rank": "17",
-      "team": "Valencia",
-      "points": "12",
-      "played": "13",
-      "won": "3",
-      "drawn": "3",
-      "lost": "7",
-      "gf": "9",
-      "ga": "20",
-      "dg": "-11"
     },
     {
       "rank": "18",
