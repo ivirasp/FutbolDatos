@@ -1155,9 +1155,30 @@
       ],
       "Jornada 17": [
         {
-          "date": "20-12-2026",
-          "home": "Athletic Club",
-          "away": "Real Betis",
+          "date": "19-12-2026",
+          "home": "Sevilla",
+          "away": "Racing de Santander",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "19-12-2026",
+          "home": "Valencia CF",
+          "away": "Espanyol",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "19-12-2026",
+          "home": "Osasuna",
+          "away": "Villarreal",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "19-12-2026",
+          "home": "FC Barcelona",
+          "away": "Real Sociedad",
           "score": "vs",
           "status": ""
         },
@@ -1170,29 +1191,8 @@
         },
         {
           "date": "20-12-2026",
-          "home": "Alavés",
-          "away": "Elche",
-          "score": "vs",
-          "status": ""
-        },
-        {
-          "date": "20-12-2026",
-          "home": "Valencia CF",
-          "away": "Espanyol",
-          "score": "vs",
-          "status": ""
-        },
-        {
-          "date": "20-12-2026",
-          "home": "Osasuna",
-          "away": "Villarreal",
-          "score": "vs",
-          "status": ""
-        },
-        {
-          "date": "20-12-2026",
-          "home": "FC Barcelona",
-          "away": "Real Sociedad",
+          "home": "Rayo Vallecano",
+          "away": "Málaga",
           "score": "vs",
           "status": ""
         },
@@ -1205,8 +1205,8 @@
         },
         {
           "date": "20-12-2026",
-          "home": "Rayo Vallecano",
-          "away": "Málaga",
+          "home": "Alavés",
+          "away": "Elche",
           "score": "vs",
           "status": ""
         },
@@ -1218,9 +1218,9 @@
           "status": ""
         },
         {
-          "date": "20-12-2026",
-          "home": "Sevilla",
-          "away": "Racing de Santander",
+          "date": "21-12-2026",
+          "home": "Athletic Club",
+          "away": "Real Betis",
           "score": "vs",
           "status": ""
         }
