@@ -937,7 +937,7 @@
           "status": "Fin"
         }
       ],
-      "Jornada 14 (Actual)": [
+      "Jornada 14": [
         {
           "date": "27-11-2026",
           "home": "Levante",
@@ -1005,8 +1005,8 @@
           "date": "30-11-2026",
           "home": "Espanyol",
           "away": "Getafe",
-          "score": "vs",
-          "status": ""
+          "score": "0 - 0",
+          "status": "Fin"
         }
       ],
       "Jornada 15": [
@@ -1585,7 +1585,7 @@
           "status": ""
         }
       ],
-      "Jornada 23": [
+      "Jornada 23 (Actual)": [
         {
           "date": "02-12-2026",
           "home": "Real Sociedad",
@@ -2738,7 +2738,7 @@
         }
       ]
     },
-    "current": "Jornada 14 (Actual)"
+    "current": "Jornada 23 (Actual)"
   },
   "CHAMPIONS": {
     "rounds": {
@@ -4812,7 +4812,7 @@
           "date": "27-10-2026",
           "home": "Calamocha",
           "away": "CE Europa de Barcelona",
-          "score": "0 - 1",
+          "score": "0 - 3",
           "status": "Fin"
         },
         {
@@ -4840,7 +4840,7 @@
           "date": "27-10-2026",
           "home": "Alcalá",
           "away": "Las Palmas",
-          "score": "1 - 1",
+          "score": "1 - 3",
           "status": "Fin"
         },
         {
@@ -4882,7 +4882,7 @@
           "date": "27-10-2026",
           "home": "Manresa",
           "away": "Sant Andreu",
-          "score": "2 - 2",
+          "score": "0 - 0",
           "status": "Fin"
         },
         {
@@ -4938,7 +4938,7 @@
           "date": "29-10-2026",
           "home": "Peña Sport",
           "away": "Huesca",
-          "score": "0 - 0",
+          "score": "1 - 5",
           "status": "Fin"
         },
         {
@@ -4959,7 +4959,7 @@
           "date": "29-10-2026",
           "home": "Coruxo",
           "away": "Zamora",
-          "score": "0 - 0",
+          "score": "0 - 2",
           "status": "Fin"
         },
         {
@@ -4973,7 +4973,7 @@
           "date": "29-10-2026",
           "home": "Poblense",
           "away": "AD Ceuta FC",
-          "score": "0 - 0",
+          "score": "1 - 2",
           "status": "Fin"
         },
         {

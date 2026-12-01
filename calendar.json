@@ -1,12 +1,5 @@
 [
   {
-    "title": "Espanyol vs Getafe",
-    "start_ts": 1796068800.0,
-    "time_str": "21:00",
-    "channel": "DAZN LaLiga / DAZN",
-    "competition": "LALIGA"
-  },
-  {
     "title": "Antequera vs Levante",
     "start_ts": 1796148000.0,
     "time_str": "19:00",
@@ -249,6 +242,13 @@
     "start_ts": 1796587200.0,
     "time_str": "21:00",
     "channel": "M+ LaLiga",
+    "competition": "LALIGA"
+  },
+  {
+    "title": "Sevilla vs Málaga",
+    "start_ts": 1796673600.0,
+    "time_str": "21:00",
+    "channel": "M+ LaLiga / DAZN",
     "competition": "LALIGA"
   },
   {
