@@ -1,68 +1,5 @@
 [
   {
-    "title": "Antequera vs Levante",
-    "start_ts": 1796148000.0,
-    "time_str": "19:00",
-    "channel": "M+ LaLiga 2 / LaLiga TV Multi 2",
-    "competition": "COPA"
-  },
-  {
-    "title": "Reus FC Reddis vs Racing de Santander",
-    "start_ts": 1796148000.0,
-    "time_str": "19:00",
-    "channel": "M+ LaLiga",
-    "competition": "COPA"
-  },
-  {
-    "title": "Huesca vs Girona",
-    "start_ts": 1796149800.0,
-    "time_str": "19:30",
-    "channel": "Aragón TV / Aragón Play",
-    "competition": "COPA"
-  },
-  {
-    "title": "Albacete vs Las Palmas",
-    "start_ts": 1796151600.0,
-    "time_str": "20:00",
-    "channel": "TV Canaria / CMM (Castilla-LM)",
-    "competition": "COPA"
-  },
-  {
-    "title": "Numancia vs Athletic Club",
-    "start_ts": 1796155200.0,
-    "time_str": "21:00",
-    "channel": "M+ LaLiga",
-    "competition": "COPA"
-  },
-  {
-    "title": "Gimnástica T. vs Alavés",
-    "start_ts": 1796155200.0,
-    "time_str": "21:00",
-    "channel": "M+ LaLiga 4 / LaLiga TV Multi 5",
-    "competition": "COPA"
-  },
-  {
-    "title": "Cartagena vs Elche",
-    "start_ts": 1796155200.0,
-    "time_str": "21:00",
-    "channel": "M+ LaLiga 3 / LaLiga TV Multi 4",
-    "competition": "COPA"
-  },
-  {
-    "title": "C.E. Europa vs Rayo Vallecano",
-    "start_ts": 1796155200.0,
-    "time_str": "21:00",
-    "channel": "M+ LaLiga 2 / M+ Liga de Campeones 2 / LaLiga TV Multi 3",
-    "competition": "COPA"
-  },
-  {
-    "title": "CD Extremadura vs Betis",
-    "start_ts": 1796155200.0,
-    "time_str": "21:00",
-    "channel": "Esport 3 / Teledeporte / rtve Play",
-    "competition": "COPA"
-  },
-  {
     "title": "AD Ceuta vs Cádiz",
     "start_ts": 1796232600.0,
     "time_str": "18:30",
@@ -115,7 +52,7 @@
     "title": "C.D. Eldense vs Tenerife",
     "start_ts": 1796238000.0,
     "time_str": "20:00",
-    "channel": "TV Canaria",
+    "channel": "Esport 3 / TV Canaria",
     "competition": "COPA"
   },
   {
@@ -157,21 +94,21 @@
     "title": "C.D. Atlético Paso vs Sevilla",
     "start_ts": 1796320800.0,
     "time_str": "19:00",
-    "channel": "M+ Vamos",
+    "channel": "M+ LaLiga 2 / M+ Vamos",
     "competition": "COPA"
   },
   {
     "title": "Real Zaragoza vs Burgos C.F.",
     "start_ts": 1796328000.0,
     "time_str": "21:00",
-    "channel": "M+ LaLiga 4",
+    "channel": "M+ LaLiga 4 / LaLiga TV Multi 5",
     "competition": "COPA"
   },
   {
     "title": "Amorebieta vs Osasuna",
     "start_ts": 1796328000.0,
     "time_str": "21:00",
-    "channel": "Teledeporte / rtve Play / M+ LaLiga 2",
+    "channel": "Teledeporte / rtve Play / M+ LaLiga 2 / M+ Liga de Campeones 2 / LaLiga TV Multi 3",
     "competition": "COPA"
   },
   {
@@ -213,21 +150,21 @@
     "title": "Villarreal vs Real Sociedad",
     "start_ts": 1796491800.0,
     "time_str": "18:30",
-    "channel": "M+ LaLiga",
+    "channel": "M+ LaLiga / M+ LaLiga 2",
     "competition": "LALIGA"
   },
   {
     "title": "Barcelona vs Celta",
     "start_ts": 1796500800.0,
     "time_str": "21:00",
-    "channel": "M+ LaLiga / Movistar Plus+ / Orange Fútbol 1",
+    "channel": "M+ LaLiga / LaLiga TV Multi 3 / Movistar Plus+ / Orange Fútbol 1",
     "competition": "LALIGA"
   },
   {
     "title": "Osasuna vs Elche",
     "start_ts": 1796562000.0,
     "time_str": "14:00",
-    "channel": "M+ LaLiga",
+    "channel": "M+ LaLiga / M+ LaLiga 2",
     "competition": "LALIGA"
   },
   {
@@ -241,7 +178,7 @@
     "title": "Getafe vs Valencia",
     "start_ts": 1796578200.0,
     "time_str": "18:30",
-    "channel": "M+ LaLiga",
+    "channel": "M+ LaLiga / M+ LaLiga 2",
     "competition": "LALIGA"
   },
   {
