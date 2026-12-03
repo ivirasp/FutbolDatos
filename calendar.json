@@ -1,89 +1,5 @@
 [
   {
-    "title": "AD Ceuta vs Cádiz",
-    "start_ts": 1796232600.0,
-    "time_str": "18:30",
-    "channel": "FanPlay TV",
-    "competition": "COPA"
-  },
-  {
-    "title": "Real Sociedad vs Real Madrid",
-    "start_ts": 1796234400.0,
-    "time_str": "19:00",
-    "channel": "M+ LaLiga / Movistar Plus+ / Orange Fútbol 1",
-    "competition": "LALIGA"
-  },
-  {
-    "title": "Portugalete vs Deportivo",
-    "start_ts": 1796234400.0,
-    "time_str": "19:00",
-    "channel": "M+ LaLiga 2 / LaLiga TV Multi 2",
-    "competition": "COPA"
-  },
-  {
-    "title": "Sant Andreu vs Eibar",
-    "start_ts": 1796234400.0,
-    "time_str": "19:00",
-    "channel": "Esport 3",
-    "competition": "COPA"
-  },
-  {
-    "title": "Almería vs Granada C.F.",
-    "start_ts": 1796238000.0,
-    "time_str": "20:00",
-    "channel": "Canal Sur",
-    "competition": "COPA"
-  },
-  {
-    "title": "Sabadell vs Sporting de Gijón",
-    "start_ts": 1796238000.0,
-    "time_str": "20:00",
-    "channel": "TPA7",
-    "competition": "COPA"
-  },
-  {
-    "title": "Cultural Leonesa vs C.D. Castellón",
-    "start_ts": 1796238000.0,
-    "time_str": "20:00",
-    "channel": "À Punt (València)",
-    "competition": "COPA"
-  },
-  {
-    "title": "C.D. Eldense vs Tenerife",
-    "start_ts": 1796238000.0,
-    "time_str": "20:00",
-    "channel": "Esport 3 / TV Canaria",
-    "competition": "COPA"
-  },
-  {
-    "title": "Sestao River vs Villarreal",
-    "start_ts": 1796241600.0,
-    "time_str": "21:00",
-    "channel": "M+ LaLiga 3 / LaLiga TV Multi 4",
-    "competition": "COPA"
-  },
-  {
-    "title": "Arosa S.C. vs Celta",
-    "start_ts": 1796241600.0,
-    "time_str": "21:00",
-    "channel": "M+ LaLiga 4 / LaLiga TV Multi 3",
-    "competition": "COPA"
-  },
-  {
-    "title": "Rayo Majadahonda vs Mallorca",
-    "start_ts": 1796241600.0,
-    "time_str": "21:00",
-    "channel": "IB3",
-    "competition": "COPA"
-  },
-  {
-    "title": "Barcelona vs Atlético de Madrid",
-    "start_ts": 1796243400.0,
-    "time_str": "21:30",
-    "channel": "DAZN LaLiga / DAZN",
-    "competition": "LALIGA"
-  },
-  {
     "title": "Real Ávila vs Getafe",
     "start_ts": 1796320800.0,
     "time_str": "19:00",
@@ -271,6 +187,13 @@
     "time_str": "18:45",
     "channel": "TBD",
     "competition": "CHAMPIONS"
+  },
+  {
+    "title": "Rayo Vallecano vs Athletic Club",
+    "start_ts": 1796842800.0,
+    "time_str": "20:00",
+    "channel": "DAZN LaLiga / DAZN",
+    "competition": "LALIGA"
   },
   {
     "title": "Arsenal vs Real Madrid",

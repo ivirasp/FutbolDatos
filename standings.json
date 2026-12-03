@@ -3,38 +3,38 @@
     {
       "rank": "1",
       "team": "FC Barcelona",
-      "points": "39",
-      "played": "14",
-      "won": "13",
+      "points": "42",
+      "played": "15",
+      "won": "14",
       "drawn": "0",
       "lost": "1",
-      "gf": "56",
-      "ga": "16",
-      "dg": "+40"
+      "gf": "58",
+      "ga": "17",
+      "dg": "+41"
     },
     {
       "rank": "2",
-      "team": "Atlético de Madrid",
-      "points": "34",
-      "played": "14",
-      "won": "11",
-      "drawn": "1",
-      "lost": "2",
-      "gf": "29",
-      "ga": "12",
-      "dg": "+17"
+      "team": "Real Madrid",
+      "points": "36",
+      "played": "15",
+      "won": "12",
+      "drawn": "0",
+      "lost": "3",
+      "gf": "38",
+      "ga": "13",
+      "dg": "+25"
     },
     {
       "rank": "3",
-      "team": "Real Madrid",
-      "points": "33",
-      "played": "14",
+      "team": "Atlético de Madrid",
+      "points": "34",
+      "played": "15",
       "won": "11",
-      "drawn": "0",
+      "drawn": "1",
       "lost": "3",
-      "gf": "34",
-      "ga": "13",
-      "dg": "+21"
+      "gf": "30",
+      "ga": "14",
+      "dg": "+16"
     },
     {
       "rank": "4",
@@ -64,13 +64,13 @@
       "rank": "6",
       "team": "Real Sociedad",
       "points": "22",
-      "played": "14",
+      "played": "15",
       "won": "7",
       "drawn": "1",
-      "lost": "6",
+      "lost": "7",
       "gf": "25",
-      "ga": "27",
-      "dg": "-2"
+      "ga": "31",
+      "dg": "-6"
     },
     {
       "rank": "7",
