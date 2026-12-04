@@ -50,6 +50,18 @@
     },
     {
       "rank": "5",
+      "team": "Deportivo Alavés",
+      "points": "22",
+      "played": "15",
+      "won": "6",
+      "drawn": "4",
+      "lost": "5",
+      "gf": "21",
+      "ga": "19",
+      "dg": "+2"
+    },
+    {
+      "rank": "6",
       "team": "Sevilla",
       "points": "22",
       "played": "14",
@@ -61,7 +73,7 @@
       "dg": "0"
     },
     {
-      "rank": "6",
+      "rank": "7",
       "team": "Real Sociedad",
       "points": "22",
       "played": "15",
@@ -73,7 +85,7 @@
       "dg": "-6"
     },
     {
-      "rank": "7",
+      "rank": "8",
       "team": "Racing",
       "points": "20",
       "played": "14",
@@ -85,7 +97,7 @@
       "dg": "-10"
     },
     {
-      "rank": "8",
+      "rank": "9",
       "team": "Athletic Club",
       "points": "19",
       "played": "13",
@@ -95,18 +107,6 @@
       "gf": "19",
       "ga": "15",
       "dg": "+4"
-    },
-    {
-      "rank": "9",
-      "team": "Deportivo Alavés",
-      "points": "19",
-      "played": "14",
-      "won": "5",
-      "drawn": "4",
-      "lost": "5",
-      "gf": "20",
-      "ga": "19",
-      "dg": "+1"
     },
     {
       "rank": "10",
@@ -124,13 +124,13 @@
       "rank": "11",
       "team": "Espanyol",
       "points": "16",
-      "played": "14",
+      "played": "15",
       "won": "4",
       "drawn": "4",
-      "lost": "6",
+      "lost": "7",
       "gf": "14",
-      "ga": "14",
-      "dg": "0"
+      "ga": "15",
+      "dg": "-1"
     },
     {
       "rank": "12",
