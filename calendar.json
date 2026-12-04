@@ -17,7 +17,7 @@
     "title": "Rayo Vallecano vs Levante",
     "start_ts": 1796483700.0,
     "time_str": "16:15",
-    "channel": "M+ LaLiga",
+    "channel": "M+ LaLiga / M+ LaLiga 3",
     "competition": "LALIGA"
   },
   {
@@ -45,7 +45,7 @@
     "title": "Athletic Club vs Real Madrid",
     "start_ts": 1796570100.0,
     "time_str": "16:15",
-    "channel": "M+ LaLiga",
+    "channel": "M+ LaLiga / M+ LaLiga 3",
     "competition": "LALIGA"
   },
   {
@@ -59,63 +59,63 @@
     "title": "Atlético de Madrid vs Betis",
     "start_ts": 1796587200.0,
     "time_str": "21:00",
-    "channel": "M+ LaLiga",
+    "channel": "M+ LaLiga / M+ LaLiga 3",
     "competition": "LALIGA"
   },
   {
     "title": "Sevilla vs Málaga",
     "start_ts": 1796673600.0,
     "time_str": "21:00",
-    "channel": "M+ LaLiga / DAZN",
+    "channel": "M+ LaLiga / M+ LaLiga 2 / DAZN",
     "competition": "LALIGA"
   },
   {
     "title": "Villarreal vs Sabah FK",
     "start_ts": 1796751900.0,
     "time_str": "18:45",
-    "channel": "TBD",
+    "channel": "M+ Liga de Campeones 2",
     "competition": "CHAMPIONS"
   },
   {
     "title": "Viking FK vs Feyenoord",
     "start_ts": 1796751900.0,
     "time_str": "18:45",
-    "channel": "TBD",
+    "channel": "M+ Liga de Campeones 3",
     "competition": "CHAMPIONS"
   },
   {
     "title": "Roma vs Sporting Portugal",
     "start_ts": 1796760000.0,
     "time_str": "21:00",
-    "channel": "TBD",
+    "channel": "M+ Liga de Campeones 7",
     "competition": "CHAMPIONS"
   },
   {
     "title": "Aston Villa vs PSG",
     "start_ts": 1796760000.0,
     "time_str": "21:00",
-    "channel": "TBD",
+    "channel": "M+ Liga de Campeones 3",
     "competition": "CHAMPIONS"
   },
   {
     "title": "Manchester United vs RB Leipzig",
     "start_ts": 1796760000.0,
     "time_str": "21:00",
-    "channel": "TBD",
+    "channel": "M+ Liga de Campeones 5",
     "competition": "CHAMPIONS"
   },
   {
     "title": "FC Bayern vs Slavia Praha",
     "start_ts": 1796760000.0,
     "time_str": "21:00",
-    "channel": "TBD",
+    "channel": "M+ Liga de Campeones 6",
     "competition": "CHAMPIONS"
   },
   {
     "title": "AEK F.C. vs Galatasaray",
     "start_ts": 1796760000.0,
     "time_str": "21:00",
-    "channel": "TBD",
+    "channel": "M+ Liga de Campeones 9",
     "competition": "CHAMPIONS"
   },
   {
@@ -129,7 +129,7 @@
     "title": "Nápoles vs Club Brugge",
     "start_ts": 1796760000.0,
     "time_str": "21:00",
-    "channel": "TBD",
+    "channel": "M+ Liga de Campeones 8",
     "competition": "CHAMPIONS"
   },
   {
