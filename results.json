@@ -1184,13 +1184,6 @@
         },
         {
           "date": "20-12-2026",
-          "home": "Getafe",
-          "away": "Levante",
-          "score": "vs",
-          "status": ""
-        },
-        {
-          "date": "20-12-2026",
           "home": "Rayo Vallecano",
           "away": "Málaga",
           "score": "vs",
@@ -1200,6 +1193,13 @@
           "date": "20-12-2026",
           "home": "Celta de Vigo",
           "away": "Atlético de Madrid",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "20-12-2026",
+          "home": "Getafe",
+          "away": "Levante",
           "score": "vs",
           "status": ""
         },
@@ -5391,8 +5391,122 @@
           "score": "5 - 0",
           "status": "Fin"
         }
+      ],
+      "Dieciseisavos de final (Actual)": [
+        {
+          "date": "16-12-2026",
+          "home": "Antequera",
+          "away": "Villarreal",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "16-12-2026",
+          "home": "Arosa",
+          "away": "Atlético de Madrid",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "16-12-2026",
+          "home": "CE Europa de Barcelona",
+          "away": "Málaga",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "16-12-2026",
+          "home": "FC Cartagena",
+          "away": "Sevilla",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "16-12-2026",
+          "home": "Castellón",
+          "away": "Albacete",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "16-12-2026",
+          "home": "Cádiz",
+          "away": "Sporting de Gijón",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "16-12-2026",
+          "home": "FC Andorra",
+          "away": "Tenerife",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "16-12-2026",
+          "home": "Girona",
+          "away": "Alavés",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "16-12-2026",
+          "home": "Granada CF",
+          "away": "Athletic Club",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "16-12-2026",
+          "home": "Mirandés",
+          "away": "Deportivo de A Coruña",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "16-12-2026",
+          "home": "Rayo Majadahonda",
+          "away": "Osasuna",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "16-12-2026",
+          "home": "Real Zaragoza",
+          "away": "FC Barcelona",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "16-12-2026",
+          "home": "Real Ávila",
+          "away": "Real Madrid",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "16-12-2026",
+          "home": "Reus Reddis",
+          "away": "Real Sociedad",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "16-12-2026",
+          "home": "Sant Andreu",
+          "away": "Valencia CF",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "16-12-2026",
+          "home": "Zamora",
+          "away": "Real Betis",
+          "score": "vs",
+          "status": ""
+        }
       ]
     },
-    "current": "Segunda fase"
+    "current": "Dieciseisavos de final (Actual)"
   }
 }
