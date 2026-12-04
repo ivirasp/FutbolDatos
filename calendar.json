@@ -1,47 +1,5 @@
 [
   {
-    "title": "Real Ávila vs Getafe",
-    "start_ts": 1796320800.0,
-    "time_str": "19:00",
-    "channel": "M+ LaLiga / LaLiga TV Multi 2",
-    "competition": "COPA"
-  },
-  {
-    "title": "C.D. Atlético Paso vs Sevilla",
-    "start_ts": 1796320800.0,
-    "time_str": "19:00",
-    "channel": "M+ LaLiga 2 / M+ Vamos",
-    "competition": "COPA"
-  },
-  {
-    "title": "Real Zaragoza vs Burgos C.F.",
-    "start_ts": 1796328000.0,
-    "time_str": "21:00",
-    "channel": "M+ LaLiga 4 / LaLiga TV Multi 5",
-    "competition": "COPA"
-  },
-  {
-    "title": "Amorebieta vs Osasuna",
-    "start_ts": 1796328000.0,
-    "time_str": "21:00",
-    "channel": "Teledeporte / rtve Play / M+ LaLiga 2 / M+ Liga de Campeones 2 / LaLiga TV Multi 3",
-    "competition": "COPA"
-  },
-  {
-    "title": "Jaén vs Valencia",
-    "start_ts": 1796328000.0,
-    "time_str": "21:00",
-    "channel": "M+ LaLiga",
-    "competition": "COPA"
-  },
-  {
-    "title": "C.D. Coria vs Málaga",
-    "start_ts": 1796328000.0,
-    "time_str": "21:00",
-    "channel": "M+ LaLiga 3 / LaLiga TV Multi 4",
-    "competition": "COPA"
-  },
-  {
     "title": "Alavés vs Espanyol",
     "start_ts": 1796414400.0,
     "time_str": "21:00",

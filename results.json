@@ -5194,7 +5194,7 @@
           "status": "Fin"
         }
       ],
-      "Segunda fase (Actual)": [
+      "Segunda fase": [
         {
           "date": "01-12-2026",
           "home": "Antequera",
@@ -5353,46 +5353,46 @@
           "date": "03-12-2026",
           "home": "Atlético Paso",
           "away": "Sevilla",
-          "score": "vs",
-          "status": ""
+          "score": "1 - 8",
+          "status": "Fin"
         },
         {
           "date": "03-12-2026",
           "home": "Real Ávila",
           "away": "Getafe",
-          "score": "vs",
-          "status": ""
+          "score": "1 - 0",
+          "status": "Fin"
         },
         {
           "date": "03-12-2026",
           "home": "Amorebieta",
           "away": "Osasuna",
-          "score": "vs",
-          "status": ""
+          "score": "0 - 3",
+          "status": "Fin"
         },
         {
           "date": "03-12-2026",
           "home": "Coria",
           "away": "Málaga",
-          "score": "vs",
-          "status": ""
+          "score": "0 - 2",
+          "status": "Fin"
         },
         {
           "date": "03-12-2026",
           "home": "Real Jaén",
           "away": "Valencia CF",
-          "score": "vs",
-          "status": ""
+          "score": "0 - 2",
+          "status": "Fin"
         },
         {
           "date": "03-12-2026",
           "home": "Real Zaragoza",
           "away": "Burgos CF",
-          "score": "vs",
-          "status": ""
+          "score": "5 - 0",
+          "status": "Fin"
         }
       ]
     },
-    "current": "Segunda fase (Actual)"
+    "current": "Segunda fase"
   }
 }
