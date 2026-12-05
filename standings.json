@@ -3,10 +3,10 @@
     {
       "rank": "1",
       "team": "FC Barcelona",
-      "points": "42",
-      "played": "15",
+      "points": "43",
+      "played": "16",
       "won": "14",
-      "drawn": "0",
+      "drawn": "1",
       "lost": "1",
       "gf": "58",
       "ga": "17",
@@ -64,16 +64,28 @@
       "rank": "6",
       "team": "Real Sociedad",
       "points": "22",
-      "played": "15",
+      "played": "16",
       "won": "7",
       "drawn": "1",
-      "lost": "7",
-      "gf": "25",
-      "ga": "31",
-      "dg": "-6"
+      "lost": "8",
+      "gf": "26",
+      "ga": "34",
+      "dg": "-8"
     },
     {
       "rank": "7",
+      "team": "Villarreal",
+      "points": "21",
+      "played": "15",
+      "won": "6",
+      "drawn": "3",
+      "lost": "6",
+      "gf": "24",
+      "ga": "20",
+      "dg": "+4"
+    },
+    {
+      "rank": "8",
       "team": "Deportivo Alavés",
       "points": "20",
       "played": "15",
@@ -85,19 +97,19 @@
       "dg": "+1"
     },
     {
-      "rank": "8",
+      "rank": "9",
       "team": "Racing",
       "points": "20",
-      "played": "14",
+      "played": "15",
       "won": "6",
       "drawn": "2",
-      "lost": "6",
-      "gf": "23",
-      "ga": "33",
-      "dg": "-10"
+      "lost": "7",
+      "gf": "24",
+      "ga": "35",
+      "dg": "-11"
     },
     {
-      "rank": "9",
+      "rank": "10",
       "team": "Athletic Club",
       "points": "19",
       "played": "13",
@@ -109,19 +121,31 @@
       "dg": "+4"
     },
     {
-      "rank": "10",
-      "team": "Villarreal",
+      "rank": "11",
+      "team": "RC Deportivo",
+      "points": "18",
+      "played": "15",
+      "won": "4",
+      "drawn": "6",
+      "lost": "5",
+      "gf": "19",
+      "ga": "23",
+      "dg": "-4"
+    },
+    {
+      "rank": "12",
+      "team": "Rayo Vallecano",
       "points": "18",
       "played": "14",
       "won": "5",
       "drawn": "3",
       "lost": "6",
-      "gf": "21",
-      "ga": "19",
-      "dg": "+2"
+      "gf": "18",
+      "ga": "23",
+      "dg": "-5"
     },
     {
-      "rank": "11",
+      "rank": "13",
       "team": "Espanyol",
       "points": "17",
       "played": "15",
@@ -133,7 +157,7 @@
       "dg": "0"
     },
     {
-      "rank": "12",
+      "rank": "14",
       "team": "Osasuna",
       "points": "16",
       "played": "14",
@@ -145,36 +169,12 @@
       "dg": "-10"
     },
     {
-      "rank": "13",
-      "team": "RC Deportivo",
-      "points": "15",
-      "played": "14",
-      "won": "3",
-      "drawn": "6",
-      "lost": "5",
-      "gf": "17",
-      "ga": "22",
-      "dg": "-5"
-    },
-    {
-      "rank": "14",
-      "team": "Rayo Vallecano",
-      "points": "15",
-      "played": "13",
-      "won": "4",
-      "drawn": "3",
-      "lost": "6",
-      "gf": "16",
-      "ga": "22",
-      "dg": "-6"
-    },
-    {
       "rank": "15",
       "team": "Celta",
-      "points": "13",
-      "played": "14",
+      "points": "14",
+      "played": "15",
       "won": "2",
-      "drawn": "7",
+      "drawn": "8",
       "lost": "5",
       "gf": "12",
       "ga": "14",
@@ -208,13 +208,13 @@
       "rank": "18",
       "team": "Levante",
       "points": "12",
-      "played": "14",
+      "played": "15",
       "won": "2",
       "drawn": "6",
-      "lost": "6",
-      "gf": "18",
-      "ga": "25",
-      "dg": "-7"
+      "lost": "7",
+      "gf": "19",
+      "ga": "27",
+      "dg": "-8"
     },
     {
       "rank": "19",
