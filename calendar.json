@@ -80,133 +80,133 @@
     "title": "Roma vs Sporting Portugal",
     "start_ts": 1796760000.0,
     "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 7",
+    "channel": "M+ Liga de Campeones 4 / M+ Liga de Campeones 7",
     "competition": "CHAMPIONS"
   },
   {
     "title": "Aston Villa vs PSG",
     "start_ts": 1796760000.0,
     "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 3",
+    "channel": "M+ Liga de Campeones 3 / M+ Liga de Campeones 4",
     "competition": "CHAMPIONS"
   },
   {
     "title": "Manchester United vs RB Leipzig",
     "start_ts": 1796760000.0,
     "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 5",
+    "channel": "M+ Liga de Campeones 4 / M+ Liga de Campeones 5",
     "competition": "CHAMPIONS"
   },
   {
     "title": "FC Bayern vs Slavia Praha",
     "start_ts": 1796760000.0,
     "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 6",
+    "channel": "M+ Liga de Campeones 4 / M+ Liga de Campeones 6",
     "competition": "CHAMPIONS"
   },
   {
     "title": "AEK F.C. vs Galatasaray",
     "start_ts": 1796760000.0,
     "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 9",
+    "channel": "M+ Liga de Campeones 4 / M+ Liga de Campeones 9",
     "competition": "CHAMPIONS"
   },
   {
     "title": "Barcelona vs Manchester City",
     "start_ts": 1796760000.0,
     "time_str": "21:00",
-    "channel": "M+ Liga de Campeones / Movistar Plus+ / Orange Fútbol 1",
+    "channel": "M+ Liga de Campeones / M+ Liga de Campeones 4 / Movistar Plus+ / Orange Fútbol 1",
     "competition": "CHAMPIONS"
   },
   {
     "title": "Nápoles vs Club Brugge",
     "start_ts": 1796760000.0,
     "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 8",
+    "channel": "M+ Liga de Campeones 4 / M+ Liga de Campeones 8",
     "competition": "CHAMPIONS"
   },
   {
     "title": "Betis vs Como 1907",
     "start_ts": 1796838300.0,
     "time_str": "18:45",
-    "channel": "TBD",
+    "channel": "M+ Liga de Campeones 3",
     "competition": "CHAMPIONS"
   },
   {
     "title": "Slovan Bratislava vs Shaktar Donetsk",
     "start_ts": 1796838300.0,
     "time_str": "18:45",
-    "channel": "TBD",
+    "channel": "M+ Liga de Campeones 5",
     "competition": "CHAMPIONS"
   },
   {
     "title": "Rayo Vallecano vs Athletic Club",
     "start_ts": 1796842800.0,
     "time_str": "20:00",
-    "channel": "DAZN LaLiga / DAZN",
+    "channel": "DAZN LaLiga / LaLiga TV Multi 2 / DAZN",
     "competition": "LALIGA"
   },
   {
     "title": "Arsenal vs Real Madrid",
     "start_ts": 1796846400.0,
     "time_str": "21:00",
-    "channel": "TBD",
+    "channel": "M+ Liga de Campeones / M+ Liga de Campeones 4",
     "competition": "CHAMPIONS"
   },
   {
     "title": "Borussia Dortmund vs Inter de Milan",
     "start_ts": 1796846400.0,
     "time_str": "21:00",
-    "channel": "TBD",
+    "channel": "M+ Liga de Campeones 4 / M+ Liga de Campeones 6",
     "competition": "CHAMPIONS"
   },
   {
     "title": "PSV Eindhoven vs Atlético de Madrid",
     "start_ts": 1796846400.0,
     "time_str": "21:00",
-    "channel": "TBD",
+    "channel": "M+ Liga de Campeones 2 / M+ Liga de Campeones 4",
     "competition": "CHAMPIONS"
   },
   {
     "title": "Lens vs Bodø/Glimt",
     "start_ts": 1796846400.0,
     "time_str": "21:00",
-    "channel": "TBD",
+    "channel": "M+ Liga de Campeones 4 / M+ Liga de Campeones 8",
     "competition": "CHAMPIONS"
   },
   {
     "title": "Liverpool vs Porto",
     "start_ts": 1796846400.0,
     "time_str": "21:00",
-    "channel": "TBD",
+    "channel": "M+ Liga de Campeones 4 / M+ Liga de Campeones 5",
     "competition": "CHAMPIONS"
   },
   {
     "title": "LASK Linz vs Fenerbahçe",
     "start_ts": 1796846400.0,
     "time_str": "21:00",
-    "channel": "TBD",
+    "channel": "M+ Liga de Campeones 4 / M+ Liga de Campeones 9",
     "competition": "CHAMPIONS"
   },
   {
     "title": "Stuttgart vs Lille",
     "start_ts": 1796846400.0,
     "time_str": "21:00",
-    "channel": "TBD",
+    "channel": "M+ Liga de Campeones 4 / M+ Liga de Campeones 7",
     "competition": "CHAMPIONS"
   },
   {
     "title": "O. Marsella vs Celta",
     "start_ts": 1796924700.0,
     "time_str": "18:45",
-    "channel": "M+ Liga de Campeones / Movistar Plus+",
+    "channel": "M+ Liga de Campeones / M+ Liga de Campeones 3 / Movistar Plus+",
     "competition": "EUROPA"
   },
   {
     "title": "Real Sociedad vs SCU Torreense",
     "start_ts": 1796932800.0,
     "time_str": "21:00",
-    "channel": "TBD",
+    "channel": "M+ Liga de Campeones / M+ Liga de Campeones 3",
     "competition": "EUROPA"
   },
   {
