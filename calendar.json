@@ -1,12 +1,5 @@
 [
   {
-    "title": "Alavés vs Espanyol",
-    "start_ts": 1796414400.0,
-    "time_str": "21:00",
-    "channel": "M+ LaLiga",
-    "competition": "LALIGA"
-  },
-  {
     "title": "Racing de Santander vs Deportivo",
     "start_ts": 1796475600.0,
     "time_str": "14:00",
@@ -215,6 +208,13 @@
     "time_str": "21:00",
     "channel": "TBD",
     "competition": "EUROPA"
+  },
+  {
+    "title": "Elche vs Sevilla",
+    "start_ts": 1797019200.0,
+    "time_str": "21:00",
+    "channel": "M+ LaLiga",
+    "competition": "LALIGA"
   },
   {
     "title": "Galatasaray vs Feyenoord",
