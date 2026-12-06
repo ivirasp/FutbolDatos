@@ -1021,29 +1021,29 @@
           "date": "05-12-2026",
           "home": "Racing de Santander",
           "away": "Deportivo de A Coruña",
-          "score": "vs",
-          "status": ""
+          "score": "1 - 2",
+          "status": "Fin"
         },
         {
           "date": "05-12-2026",
           "home": "Rayo Vallecano",
           "away": "Levante",
-          "score": "vs",
-          "status": ""
+          "score": "2 - 1",
+          "status": "Fin"
         },
         {
           "date": "05-12-2026",
           "home": "Villarreal",
           "away": "Real Sociedad",
-          "score": "vs",
-          "status": ""
+          "score": "3 - 1",
+          "status": "Fin"
         },
         {
           "date": "05-12-2026",
           "home": "FC Barcelona",
           "away": "Celta de Vigo",
-          "score": "vs",
-          "status": ""
+          "score": "4 - 1",
+          "status": "Fin"
         },
         {
           "date": "06-12-2026",
@@ -1227,23 +1227,44 @@
       ],
       "Jornada 18": [
         {
-          "date": "03-01-2027",
-          "home": "Real Madrid",
-          "away": "Getafe",
+          "date": "02-01-2027",
+          "home": "Rayo Vallecano",
+          "away": "Atlético de Madrid",
           "score": "vs",
           "status": ""
         },
         {
-          "date": "03-01-2027",
+          "date": "02-01-2027",
+          "home": "Levante",
+          "away": "Valencia CF",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "02-01-2027",
           "home": "Real Sociedad",
           "away": "Osasuna",
           "score": "vs",
           "status": ""
         },
         {
+          "date": "02-01-2027",
+          "home": "Espanyol",
+          "away": "FC Barcelona",
+          "score": "vs",
+          "status": ""
+        },
+        {
           "date": "03-01-2027",
-          "home": "Levante",
-          "away": "Valencia CF",
+          "home": "Villarreal",
+          "away": "Sevilla",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "03-01-2027",
+          "home": "Real Madrid",
+          "away": "Getafe",
           "score": "vs",
           "status": ""
         },
@@ -1263,36 +1284,15 @@
         },
         {
           "date": "03-01-2027",
-          "home": "Real Betis",
-          "away": "Alavés",
-          "score": "vs",
-          "status": ""
-        },
-        {
-          "date": "03-01-2027",
           "home": "Celta de Vigo",
           "away": "Deportivo de A Coruña",
           "score": "vs",
           "status": ""
         },
         {
-          "date": "03-01-2027",
-          "home": "Espanyol",
-          "away": "FC Barcelona",
-          "score": "vs",
-          "status": ""
-        },
-        {
-          "date": "03-01-2027",
-          "home": "Villarreal",
-          "away": "Sevilla",
-          "score": "vs",
-          "status": ""
-        },
-        {
-          "date": "03-01-2027",
-          "home": "Rayo Vallecano",
-          "away": "Atlético de Madrid",
+          "date": "04-01-2027",
+          "home": "Real Betis",
+          "away": "Alavés",
           "score": "vs",
           "status": ""
         }

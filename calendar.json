@@ -1,33 +1,5 @@
 [
   {
-    "title": "Racing de Santander vs Deportivo",
-    "start_ts": 1796475600.0,
-    "time_str": "14:00",
-    "channel": "M+ LaLiga",
-    "competition": "LALIGA"
-  },
-  {
-    "title": "Rayo Vallecano vs Levante",
-    "start_ts": 1796483700.0,
-    "time_str": "16:15",
-    "channel": "M+ LaLiga / M+ LaLiga 3",
-    "competition": "LALIGA"
-  },
-  {
-    "title": "Villarreal vs Real Sociedad",
-    "start_ts": 1796491800.0,
-    "time_str": "18:30",
-    "channel": "M+ LaLiga / M+ LaLiga 2",
-    "competition": "LALIGA"
-  },
-  {
-    "title": "Barcelona vs Celta",
-    "start_ts": 1796500800.0,
-    "time_str": "21:00",
-    "channel": "M+ LaLiga / LaLiga TV Multi 3 / Movistar Plus+ / Orange Fútbol 1",
-    "competition": "LALIGA"
-  },
-  {
     "title": "Osasuna vs Elche",
     "start_ts": 1796562000.0,
     "time_str": "14:00",
@@ -214,6 +186,34 @@
     "start_ts": 1797019200.0,
     "time_str": "21:00",
     "channel": "M+ LaLiga",
+    "competition": "LALIGA"
+  },
+  {
+    "title": "Levante vs Alavés",
+    "start_ts": 1797080400.0,
+    "time_str": "14:00",
+    "channel": "M+ LaLiga / DAZN",
+    "competition": "LALIGA"
+  },
+  {
+    "title": "Villarreal vs Rayo Vallecano",
+    "start_ts": 1797088500.0,
+    "time_str": "16:15",
+    "channel": "M+ LaLiga",
+    "competition": "LALIGA"
+  },
+  {
+    "title": "Málaga vs Barcelona",
+    "start_ts": 1797096600.0,
+    "time_str": "18:30",
+    "channel": "M+ LaLiga",
+    "competition": "LALIGA"
+  },
+  {
+    "title": "Betis vs Racing de Santander",
+    "start_ts": 1797105600.0,
+    "time_str": "21:00",
+    "channel": "DAZN LaLiga / DAZN",
     "competition": "LALIGA"
   },
   {
