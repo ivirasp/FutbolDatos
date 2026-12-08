@@ -51,14 +51,14 @@
     {
       "rank": "5",
       "team": "Sevilla",
-      "points": "22",
-      "played": "14",
-      "won": "6",
+      "points": "25",
+      "played": "15",
+      "won": "7",
       "drawn": "4",
       "lost": "4",
-      "gf": "22",
-      "ga": "22",
-      "dg": "0"
+      "gf": "28",
+      "ga": "23",
+      "dg": "+5"
     },
     {
       "rank": "6",
@@ -232,13 +232,13 @@
       "rank": "20",
       "team": "Málaga",
       "points": "5",
-      "played": "14",
+      "played": "15",
       "won": "0",
       "drawn": "5",
-      "lost": "9",
-      "gf": "12",
-      "ga": "28",
-      "dg": "-16"
+      "lost": "10",
+      "gf": "13",
+      "ga": "34",
+      "dg": "-21"
     }
   ],
   "CHAMPIONS": [

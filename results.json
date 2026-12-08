@@ -1077,8 +1077,8 @@
           "date": "07-12-2026",
           "home": "Sevilla",
           "away": "Málaga",
-          "score": "vs",
-          "status": ""
+          "score": "6 - 1",
+          "status": "Fin"
         }
       ],
       "Jornada 16": [
@@ -5235,7 +5235,7 @@
           "home": "CE Europa de Barcelona",
           "away": "Rayo Vallecano",
           "score": "4 - 4",
-          "status": "Directo"
+          "status": "Fin"
         },
         {
           "date": "01-12-2026",
@@ -5458,13 +5458,6 @@
         },
         {
           "date": "16-12-2026",
-          "home": "FC Andorra",
-          "away": "Tenerife",
-          "score": "vs",
-          "status": ""
-        },
-        {
-          "date": "16-12-2026",
           "home": "Mirandés",
           "away": "Deportivo de A Coruña",
           "score": "vs",
@@ -5488,6 +5481,13 @@
           "date": "17-12-2026",
           "home": "Cádiz",
           "away": "Sporting de Gijón",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "17-12-2026",
+          "home": "FC Andorra",
+          "away": "Tenerife",
           "score": "vs",
           "status": ""
         },
