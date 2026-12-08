@@ -1,12 +1,5 @@
 [
   {
-    "title": "Sevilla vs Málaga",
-    "start_ts": 1796673600.0,
-    "time_str": "21:00",
-    "channel": "M+ LaLiga / M+ LaLiga 2 / DAZN",
-    "competition": "LALIGA"
-  },
-  {
     "title": "Villarreal vs Sabah FK",
     "start_ts": 1796751900.0,
     "time_str": "18:45",
@@ -329,6 +322,13 @@
     "competition": "LALIGA"
   },
   {
+    "title": "Espanyol vs Celta",
+    "start_ts": 1797278400.0,
+    "time_str": "21:00",
+    "channel": "DAZN LaLiga / DAZN",
+    "competition": "LALIGA"
+  },
+  {
     "title": "Zamora C.F. vs Betis",
     "start_ts": 1797357600.0,
     "time_str": "19:00",
@@ -414,6 +414,13 @@
   },
   {
     "title": "Cádiz vs Sporting de Gijón",
+    "start_ts": 1797530400.0,
+    "time_str": "19:00",
+    "channel": "Movistar+",
+    "competition": "COPA"
+  },
+  {
+    "title": "F.C. Andorra vs Tenerife",
     "start_ts": 1797530400.0,
     "time_str": "19:00",
     "channel": "Movistar+",
