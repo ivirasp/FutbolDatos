@@ -573,8 +573,8 @@
           "date": "09-12-2026",
           "home": "Rayo Vallecano",
           "away": "Athletic Club",
-          "score": "vs",
-          "status": ""
+          "score": "0 - 5",
+          "status": "Fin"
         }
       ],
       "Jornada 9": [
@@ -3382,7 +3382,7 @@
           "status": "Fin"
         }
       ],
-      "Jornada 6 (Actual)": [
+      "Jornada 6": [
         {
           "date": "08-12-2026",
           "home": "Villarreal",
@@ -3450,67 +3450,67 @@
           "date": "09-12-2026",
           "home": "Real Betis",
           "away": "Como",
-          "score": "vs",
-          "status": ""
+          "score": "0 - 0",
+          "status": "Fin"
         },
         {
           "date": "09-12-2026",
           "home": "Slovan Bratislava",
           "away": "Shakhtar",
-          "score": "vs",
-          "status": ""
+          "score": "0 - 3",
+          "status": "Fin"
         },
         {
           "date": "09-12-2026",
           "home": "Arsenal",
           "away": "Real Madrid",
-          "score": "vs",
-          "status": ""
+          "score": "2 - 4",
+          "status": "Fin"
         },
         {
           "date": "09-12-2026",
           "home": "Borussia Dortmund",
           "away": "Inter",
-          "score": "vs",
-          "status": ""
+          "score": "2 - 1",
+          "status": "Fin"
         },
         {
           "date": "09-12-2026",
           "home": "PSV",
           "away": "Atlético de Madrid",
-          "score": "vs",
-          "status": ""
+          "score": "1 - 1",
+          "status": "Fin"
         },
         {
           "date": "09-12-2026",
           "home": "Liverpool",
           "away": "FC Porto",
-          "score": "vs",
-          "status": ""
+          "score": "1 - 2",
+          "status": "Fin"
         },
         {
           "date": "09-12-2026",
           "home": "Lens",
           "away": "Bodø/Glimt",
-          "score": "vs",
-          "status": ""
+          "score": "4 - 0",
+          "status": "Fin"
         },
         {
           "date": "09-12-2026",
           "home": "LASK",
           "away": "Fenerbahçe",
-          "score": "vs",
-          "status": ""
+          "score": "2 - 2",
+          "status": "Fin"
         },
         {
           "date": "09-12-2026",
           "home": "Stuttgart",
           "away": "Lille",
-          "score": "vs",
-          "status": ""
+          "score": "0 - 1",
+          "status": "Fin"
         }
       ],
-      "Jornada 7": [
+      "Jornada 7 (Actual)": [
         {
           "date": "19-01-2027",
           "home": "Bodø/Glimt",
@@ -3767,7 +3767,7 @@
         }
       ]
     },
-    "current": "Jornada 6 (Actual)"
+    "current": "Jornada 7 (Actual)"
   },
   "EUROPA": {
     "rounds": {

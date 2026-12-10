@@ -1,75 +1,5 @@
 [
   {
-    "title": "Betis vs Como 1907",
-    "start_ts": 1796838300.0,
-    "time_str": "18:45",
-    "channel": "M+ Liga de Campeones 3",
-    "competition": "CHAMPIONS"
-  },
-  {
-    "title": "Slovan Bratislava vs Shaktar Donetsk",
-    "start_ts": 1796838300.0,
-    "time_str": "18:45",
-    "channel": "M+ Liga de Campeones 5",
-    "competition": "CHAMPIONS"
-  },
-  {
-    "title": "Rayo Vallecano vs Athletic Club",
-    "start_ts": 1796842800.0,
-    "time_str": "20:00",
-    "channel": "DAZN LaLiga / LaLiga TV Multi 2 / DAZN",
-    "competition": "LALIGA"
-  },
-  {
-    "title": "Arsenal vs Real Madrid",
-    "start_ts": 1796846400.0,
-    "time_str": "21:00",
-    "channel": "M+ Liga de Campeones / M+ Liga de Campeones 4",
-    "competition": "CHAMPIONS"
-  },
-  {
-    "title": "Borussia Dortmund vs Inter de Milan",
-    "start_ts": 1796846400.0,
-    "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 4 / M+ Liga de Campeones 6",
-    "competition": "CHAMPIONS"
-  },
-  {
-    "title": "PSV Eindhoven vs Atlético de Madrid",
-    "start_ts": 1796846400.0,
-    "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 2 / M+ Liga de Campeones 4",
-    "competition": "CHAMPIONS"
-  },
-  {
-    "title": "Lens vs Bodø/Glimt",
-    "start_ts": 1796846400.0,
-    "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 4 / M+ Liga de Campeones 8",
-    "competition": "CHAMPIONS"
-  },
-  {
-    "title": "Liverpool vs Porto",
-    "start_ts": 1796846400.0,
-    "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 4 / M+ Liga de Campeones 5",
-    "competition": "CHAMPIONS"
-  },
-  {
-    "title": "LASK Linz vs Fenerbahçe",
-    "start_ts": 1796846400.0,
-    "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 4 / M+ Liga de Campeones 9",
-    "competition": "CHAMPIONS"
-  },
-  {
-    "title": "Stuttgart vs Lille",
-    "start_ts": 1796846400.0,
-    "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 4 / M+ Liga de Campeones 7",
-    "competition": "CHAMPIONS"
-  },
-  {
     "title": "O. Marsella vs Celta",
     "start_ts": 1796924700.0,
     "time_str": "18:45",
@@ -376,6 +306,34 @@
     "time_str": "21:00",
     "channel": "Movistar+",
     "competition": "COPA"
+  },
+  {
+    "title": "Sevilla vs Racing de Santander",
+    "start_ts": 1797685200.0,
+    "time_str": "14:00",
+    "channel": "DAZN LaLiga / DAZN",
+    "competition": "LALIGA"
+  },
+  {
+    "title": "Valencia vs Espanyol",
+    "start_ts": 1797693300.0,
+    "time_str": "16:15",
+    "channel": "M+ LaLiga",
+    "competition": "LALIGA"
+  },
+  {
+    "title": "Osasuna vs Villarreal",
+    "start_ts": 1797701400.0,
+    "time_str": "18:30",
+    "channel": "M+ LaLiga",
+    "competition": "LALIGA"
+  },
+  {
+    "title": "Barcelona vs Real Sociedad",
+    "start_ts": 1797710400.0,
+    "time_str": "21:00",
+    "channel": "M+ LaLiga",
+    "competition": "LALIGA"
   },
   {
     "title": "Galatasaray vs Feyenoord",
