@@ -56,6 +56,13 @@
     "competition": "EUROPA"
   },
   {
+    "title": "NK Celje vs Olympiacos",
+    "start_ts": 1796924700.0,
+    "time_str": "18:45",
+    "channel": "M+ Liga de Campeones 10 / M+ Liga de Campeones 3",
+    "competition": "EUROPA"
+  },
+  {
     "title": "Real Sociedad vs SCU Torreense",
     "start_ts": 1796932800.0,
     "time_str": "21:00",
@@ -102,13 +109,6 @@
     "start_ts": 1796932800.0,
     "time_str": "21:00",
     "channel": "M+ Liga de Campeones 3 / M+ Liga de Campeones 4",
-    "competition": "EUROPA"
-  },
-  {
-    "title": "NK Celje vs Olympiacos",
-    "start_ts": 1796932800.0,
-    "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 10 / M+ Liga de Campeones 3",
     "competition": "EUROPA"
   },
   {
@@ -297,7 +297,7 @@
     "title": "Real Ávila vs Real Madrid",
     "start_ts": 1797537600.0,
     "time_str": "21:00",
-    "channel": "Movistar+",
+    "channel": "Movistar Plus+",
     "competition": "COPA"
   },
   {
