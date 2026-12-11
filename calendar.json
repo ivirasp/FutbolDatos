@@ -1,131 +1,5 @@
 [
   {
-    "title": "O. Marsella vs Celta",
-    "start_ts": 1796924700.0,
-    "time_str": "18:45",
-    "channel": "M+ Liga de Campeones / M+ Liga de Campeones 3 / Movistar Plus+",
-    "competition": "EUROPA"
-  },
-  {
-    "title": "Ararat-Armenia vs NEC Nijmegen",
-    "start_ts": 1796924700.0,
-    "time_str": "18:45",
-    "channel": "M+ Liga de Campeones 13 / M+ Liga de Campeones 3",
-    "competition": "EUROPA"
-  },
-  {
-    "title": "Jagiellonia Bialystok vs Crystal Palace",
-    "start_ts": 1796924700.0,
-    "time_str": "18:45",
-    "channel": "M+ Liga de Campeones 3 / M+ Liga de Campeones 7",
-    "competition": "EUROPA"
-  },
-  {
-    "title": "AC Omonia vs Celtic FC",
-    "start_ts": 1796924700.0,
-    "time_str": "18:45",
-    "channel": "M+ Liga de Campeones 3 / M+ Liga de Campeones 8",
-    "competition": "EUROPA"
-  },
-  {
-    "title": "Hapoel Beer Sheva vs Juventus",
-    "start_ts": 1796924700.0,
-    "time_str": "18:45",
-    "channel": "M+ Liga de Campeones 3 / M+ Liga de Campeones 9",
-    "competition": "EUROPA"
-  },
-  {
-    "title": "Stade Rennais vs Dinamo Zagreb",
-    "start_ts": 1796924700.0,
-    "time_str": "18:45",
-    "channel": "M+ Liga de Campeones 3 / M+ Liga de Campeones 6",
-    "competition": "EUROPA"
-  },
-  {
-    "title": "Anderlecht vs Hoffenheim",
-    "start_ts": 1796924700.0,
-    "time_str": "18:45",
-    "channel": "M+ Liga de Campeones 3 / M+ Liga de Campeones 4",
-    "competition": "EUROPA"
-  },
-  {
-    "title": "AZ Alkmaar vs Sturm Graz",
-    "start_ts": 1796924700.0,
-    "time_str": "18:45",
-    "channel": "M+ Liga de Campeones 3 / M+ Liga de Campeones 5",
-    "competition": "EUROPA"
-  },
-  {
-    "title": "NK Celje vs Olympiacos",
-    "start_ts": 1796924700.0,
-    "time_str": "18:45",
-    "channel": "M+ Liga de Campeones 10 / M+ Liga de Campeones 3",
-    "competition": "EUROPA"
-  },
-  {
-    "title": "Real Sociedad vs SCU Torreense",
-    "start_ts": 1796932800.0,
-    "time_str": "21:00",
-    "channel": "M+ Liga de Campeones / M+ Liga de Campeones 3",
-    "competition": "EUROPA"
-  },
-  {
-    "title": "A.C. Milan vs Sunderland",
-    "start_ts": 1796932800.0,
-    "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 2 / M+ Liga de Campeones 3",
-    "competition": "EUROPA"
-  },
-  {
-    "title": "Olympique Lyon vs Union Saint-Gilloise",
-    "start_ts": 1796932800.0,
-    "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 3 / M+ Liga de Campeones 5",
-    "competition": "EUROPA"
-  },
-  {
-    "title": "Levski Sofia vs Lillestrøm SK",
-    "start_ts": 1796932800.0,
-    "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 3 / M+ Liga de Campeones 7",
-    "competition": "EUROPA"
-  },
-  {
-    "title": "Lech Poznan vs Ferencvaros",
-    "start_ts": 1796932800.0,
-    "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 12 / M+ Liga de Campeones 3",
-    "competition": "EUROPA"
-  },
-  {
-    "title": "Bournemouth vs Viktoria Plzen",
-    "start_ts": 1796932800.0,
-    "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 3 / M+ Liga de Campeones 9",
-    "competition": "EUROPA"
-  },
-  {
-    "title": "Bayer Leverkusen vs Besiktas",
-    "start_ts": 1796932800.0,
-    "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 3 / M+ Liga de Campeones 4",
-    "competition": "EUROPA"
-  },
-  {
-    "title": "Red Bull Salzburg vs Sparta Praga",
-    "start_ts": 1796932800.0,
-    "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 3 / M+ Liga de Campeones 6",
-    "competition": "EUROPA"
-  },
-  {
-    "title": "Benfica vs OFI Creta",
-    "start_ts": 1796932800.0,
-    "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 3 / M+ Liga de Campeones 8",
-    "competition": "EUROPA"
-  },
-  {
     "title": "Elche vs Sevilla",
     "start_ts": 1797019200.0,
     "time_str": "21:00",
@@ -136,21 +10,21 @@
     "title": "Levante vs Alavés",
     "start_ts": 1797080400.0,
     "time_str": "14:00",
-    "channel": "M+ LaLiga / DAZN",
+    "channel": "M+ LaLiga / M+ LaLiga 3 / DAZN",
     "competition": "LALIGA"
   },
   {
     "title": "Villarreal vs Rayo Vallecano",
     "start_ts": 1797088500.0,
     "time_str": "16:15",
-    "channel": "M+ LaLiga",
+    "channel": "M+ LaLiga / M+ LaLiga 2 / M+ LaLiga 3",
     "competition": "LALIGA"
   },
   {
     "title": "Málaga vs Barcelona",
     "start_ts": 1797096600.0,
     "time_str": "18:30",
-    "channel": "M+ LaLiga",
+    "channel": "M+ LaLiga / M+ LaLiga 3",
     "competition": "LALIGA"
   },
   {
@@ -171,7 +45,7 @@
     "title": "Deportivo vs Athletic Club",
     "start_ts": 1797174900.0,
     "time_str": "16:15",
-    "channel": "M+ LaLiga / Movistar Plus+ / Orange Fútbol 1",
+    "channel": "M+ LaLiga / M+ LaLiga 2 / Movistar Plus+ / Orange Fútbol 1",
     "competition": "LALIGA"
   },
   {
@@ -253,8 +127,8 @@
   },
   {
     "title": "Rayo Majadahonda vs Osasuna",
-    "start_ts": 1797447600.0,
-    "time_str": "20:00",
+    "start_ts": 1797451200.0,
+    "time_str": "21:00",
     "channel": "Movistar+",
     "competition": "COPA"
   },

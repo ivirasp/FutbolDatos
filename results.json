@@ -4411,135 +4411,135 @@
           "status": "Fin"
         }
       ],
-      "Jornada 6 (Actual)": [
+      "Jornada 6": [
         {
           "date": "10-12-2026",
           "home": "AZ",
           "away": "Sturm Graz",
-          "score": "vs",
-          "status": ""
+          "score": "1 - 0",
+          "status": "Fin"
         },
         {
           "date": "10-12-2026",
           "home": "RSC Anderlecht",
           "away": "TSG 1899 Hoffenheim",
-          "score": "vs",
-          "status": ""
+          "score": "1 - 4",
+          "status": "Fin"
         },
         {
           "date": "10-12-2026",
           "home": "Ararat-Armenia",
           "away": "NEC",
-          "score": "vs",
-          "status": ""
+          "score": "2 - 3",
+          "status": "Fin"
         },
         {
           "date": "10-12-2026",
           "home": "Celje",
           "away": "Olympiakos",
-          "score": "vs",
-          "status": ""
+          "score": "1 - 1",
+          "status": "Fin"
         },
         {
           "date": "10-12-2026",
           "home": "Hapoel Beer Sheva",
           "away": "Juventus",
-          "score": "vs",
-          "status": ""
+          "score": "1 - 5",
+          "status": "Fin"
         },
         {
           "date": "10-12-2026",
           "home": "Jagiellonia Bialystok",
           "away": "Crystal Palace",
-          "score": "vs",
-          "status": ""
+          "score": "2 - 2",
+          "status": "Fin"
         },
         {
           "date": "10-12-2026",
           "home": "Marseille",
           "away": "Celta de Vigo",
-          "score": "vs",
-          "status": ""
+          "score": "1 - 1",
+          "status": "Fin"
         },
         {
           "date": "10-12-2026",
           "home": "Omonia Nicosia",
           "away": "Celtic",
-          "score": "vs",
-          "status": ""
+          "score": "2 - 3",
+          "status": "Fin"
         },
         {
           "date": "10-12-2026",
           "home": "Rennes",
           "away": "Dinamo Zagreb",
-          "score": "vs",
-          "status": ""
+          "score": "2 - 1",
+          "status": "Fin"
         },
         {
           "date": "10-12-2026",
           "home": "Bayer Leverkusen",
           "away": "Besiktas",
-          "score": "vs",
-          "status": ""
+          "score": "4 - 0",
+          "status": "Fin"
         },
         {
           "date": "10-12-2026",
           "home": "Benfica",
           "away": "OFI",
-          "score": "vs",
-          "status": ""
+          "score": "6 - 1",
+          "status": "Fin"
         },
         {
           "date": "10-12-2026",
           "home": "Bournemouth",
           "away": "Viktoria Plzen",
-          "score": "vs",
-          "status": ""
+          "score": "2 - 3",
+          "status": "Fin"
         },
         {
           "date": "10-12-2026",
           "home": "Lech Poznan",
           "away": "Ferencvárosi TC",
-          "score": "vs",
-          "status": ""
+          "score": "2 - 1",
+          "status": "Fin"
         },
         {
           "date": "10-12-2026",
           "home": "Levski Sofia",
           "away": "Lillestrøm",
-          "score": "vs",
-          "status": ""
+          "score": "3 - 3",
+          "status": "Fin"
         },
         {
           "date": "10-12-2026",
           "home": "Lyon",
           "away": "Union Saint-Gilloise",
-          "score": "vs",
-          "status": ""
+          "score": "2 - 2",
+          "status": "Fin"
         },
         {
           "date": "10-12-2026",
           "home": "Milan",
           "away": "Sunderland",
-          "score": "vs",
-          "status": ""
+          "score": "3 - 0",
+          "status": "Fin"
         },
         {
           "date": "10-12-2026",
           "home": "Real Sociedad",
           "away": "Torreense",
-          "score": "vs",
-          "status": ""
+          "score": "3 - 2",
+          "status": "Fin"
         },
         {
           "date": "10-12-2026",
           "home": "RB Salzburgo",
           "away": "Sparta Praga",
-          "score": "vs",
-          "status": ""
+          "score": "1 - 0",
+          "status": "Fin"
         }
       ],
-      "Jornada 7": [
+      "Jornada 7 (Actual)": [
         {
           "date": "21-01-2027",
           "home": "Ararat-Armenia",
@@ -4796,7 +4796,7 @@
         }
       ]
     },
-    "current": "Jornada 6 (Actual)"
+    "current": "Jornada 7 (Actual)"
   },
   "COPA": {
     "rounds": {
