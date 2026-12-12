@@ -1,12 +1,5 @@
 [
   {
-    "title": "Elche vs Sevilla",
-    "start_ts": 1797019200.0,
-    "time_str": "21:00",
-    "channel": "M+ LaLiga",
-    "competition": "LALIGA"
-  },
-  {
     "title": "Levante vs Alavés",
     "start_ts": 1797080400.0,
     "time_str": "14:00",
@@ -207,6 +200,41 @@
     "start_ts": 1797710400.0,
     "time_str": "21:00",
     "channel": "M+ LaLiga",
+    "competition": "LALIGA"
+  },
+  {
+    "title": "Rayo Vallecano vs Málaga",
+    "start_ts": 1797771600.0,
+    "time_str": "14:00",
+    "channel": "DAZN LaLiga / DAZN",
+    "competition": "LALIGA"
+  },
+  {
+    "title": "Celta vs Atlético de Madrid",
+    "start_ts": 1797779700.0,
+    "time_str": "16:15",
+    "channel": "M+ LaLiga / Movistar Plus+ / Orange Fútbol 1",
+    "competition": "LALIGA"
+  },
+  {
+    "title": "Getafe vs Levante",
+    "start_ts": 1797787800.0,
+    "time_str": "18:30",
+    "channel": "DAZN LaLiga / DAZN",
+    "competition": "LALIGA"
+  },
+  {
+    "title": "Alavés vs Elche",
+    "start_ts": 1797787800.0,
+    "time_str": "18:30",
+    "channel": "M+ LaLiga",
+    "competition": "LALIGA"
+  },
+  {
+    "title": "Deportivo vs Real Madrid",
+    "start_ts": 1797796800.0,
+    "time_str": "21:00",
+    "channel": "DAZN LaLiga / DAZN",
     "competition": "LALIGA"
   },
   {
