@@ -3,14 +3,14 @@
     {
       "rank": "1",
       "team": "FC Barcelona",
-      "points": "45",
-      "played": "16",
-      "won": "15",
+      "points": "48",
+      "played": "17",
+      "won": "16",
       "drawn": "0",
       "lost": "1",
-      "gf": "62",
+      "gf": "65",
       "ga": "18",
-      "dg": "+44"
+      "dg": "+47"
     },
     {
       "rank": "2",
@@ -62,6 +62,18 @@
     },
     {
       "rank": "6",
+      "team": "Villarreal",
+      "points": "24",
+      "played": "16",
+      "won": "7",
+      "drawn": "3",
+      "lost": "6",
+      "gf": "26",
+      "ga": "20",
+      "dg": "+6"
+    },
+    {
+      "rank": "7",
       "team": "Athletic Club",
       "points": "23",
       "played": "15",
@@ -73,7 +85,7 @@
       "dg": "+9"
     },
     {
-      "rank": "7",
+      "rank": "8",
       "team": "Real Sociedad",
       "points": "22",
       "played": "16",
@@ -85,27 +97,15 @@
       "dg": "-8"
     },
     {
-      "rank": "8",
-      "team": "Villarreal",
-      "points": "21",
-      "played": "15",
-      "won": "6",
-      "drawn": "3",
-      "lost": "6",
-      "gf": "24",
-      "ga": "20",
-      "dg": "+4"
-    },
-    {
       "rank": "9",
       "team": "Deportivo Alavés",
-      "points": "20",
-      "played": "15",
+      "points": "21",
+      "played": "16",
       "won": "5",
-      "drawn": "5",
+      "drawn": "6",
       "lost": "5",
-      "gf": "22",
-      "ga": "21",
+      "gf": "25",
+      "ga": "24",
       "dg": "+1"
     },
     {
@@ -148,13 +148,13 @@
       "rank": "13",
       "team": "Rayo Vallecano",
       "points": "18",
-      "played": "15",
+      "played": "16",
       "won": "5",
       "drawn": "3",
-      "lost": "7",
+      "lost": "8",
       "gf": "18",
-      "ga": "28",
-      "dg": "-10"
+      "ga": "30",
+      "dg": "-12"
     },
     {
       "rank": "14",
@@ -194,6 +194,18 @@
     },
     {
       "rank": "17",
+      "team": "Levante",
+      "points": "13",
+      "played": "16",
+      "won": "2",
+      "drawn": "7",
+      "lost": "7",
+      "gf": "22",
+      "ga": "30",
+      "dg": "-8"
+    },
+    {
+      "rank": "18",
       "team": "Getafe",
       "points": "13",
       "played": "15",
@@ -203,18 +215,6 @@
       "gf": "8",
       "ga": "24",
       "dg": "-16"
-    },
-    {
-      "rank": "18",
-      "team": "Levante",
-      "points": "12",
-      "played": "15",
-      "won": "2",
-      "drawn": "6",
-      "lost": "7",
-      "gf": "19",
-      "ga": "27",
-      "dg": "-8"
     },
     {
       "rank": "19",
@@ -232,13 +232,13 @@
       "rank": "20",
       "team": "Málaga",
       "points": "5",
-      "played": "15",
+      "played": "16",
       "won": "0",
       "drawn": "5",
-      "lost": "10",
+      "lost": "11",
       "gf": "13",
-      "ga": "34",
-      "dg": "-21"
+      "ga": "37",
+      "dg": "-24"
     }
   ],
   "CHAMPIONS": [
