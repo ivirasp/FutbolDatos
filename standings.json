@@ -27,13 +27,13 @@
     {
       "rank": "3",
       "team": "Atlético de Madrid",
-      "points": "34",
-      "played": "16",
+      "points": "35",
+      "played": "17",
       "won": "11",
-      "drawn": "1",
+      "drawn": "2",
       "lost": "4",
-      "gf": "35",
-      "ga": "20",
+      "gf": "37",
+      "ga": "22",
       "dg": "+15"
     },
     {
@@ -62,6 +62,30 @@
     },
     {
       "rank": "6",
+      "team": "Real Sociedad",
+      "points": "25",
+      "played": "17",
+      "won": "8",
+      "drawn": "1",
+      "lost": "8",
+      "gf": "27",
+      "ga": "34",
+      "dg": "-7"
+    },
+    {
+      "rank": "7",
+      "team": "Athletic Club",
+      "points": "24",
+      "played": "16",
+      "won": "6",
+      "drawn": "6",
+      "lost": "4",
+      "gf": "26",
+      "ga": "17",
+      "dg": "+9"
+    },
+    {
+      "rank": "8",
       "team": "Villarreal",
       "points": "24",
       "played": "16",
@@ -71,30 +95,6 @@
       "gf": "26",
       "ga": "20",
       "dg": "+6"
-    },
-    {
-      "rank": "7",
-      "team": "Athletic Club",
-      "points": "23",
-      "played": "15",
-      "won": "6",
-      "drawn": "5",
-      "lost": "4",
-      "gf": "25",
-      "ga": "16",
-      "dg": "+9"
-    },
-    {
-      "rank": "8",
-      "team": "Real Sociedad",
-      "points": "22",
-      "played": "16",
-      "won": "7",
-      "drawn": "1",
-      "lost": "8",
-      "gf": "26",
-      "ga": "34",
-      "dg": "-8"
     },
     {
       "rank": "9",
@@ -122,6 +122,18 @@
     },
     {
       "rank": "11",
+      "team": "RC Deportivo",
+      "points": "19",
+      "played": "16",
+      "won": "4",
+      "drawn": "7",
+      "lost": "5",
+      "gf": "20",
+      "ga": "24",
+      "dg": "-4"
+    },
+    {
+      "rank": "12",
       "team": "Osasuna",
       "points": "19",
       "played": "15",
@@ -131,18 +143,6 @@
       "gf": "16",
       "ga": "24",
       "dg": "-8"
-    },
-    {
-      "rank": "12",
-      "team": "RC Deportivo",
-      "points": "18",
-      "played": "15",
-      "won": "4",
-      "drawn": "6",
-      "lost": "5",
-      "gf": "19",
-      "ga": "23",
-      "dg": "-4"
     },
     {
       "rank": "13",
@@ -171,13 +171,13 @@
     {
       "rank": "15",
       "team": "Valencia",
-      "points": "16",
-      "played": "15",
+      "points": "17",
+      "played": "16",
       "won": "4",
-      "drawn": "4",
+      "drawn": "5",
       "lost": "7",
-      "gf": "13",
-      "ga": "21",
+      "gf": "15",
+      "ga": "23",
       "dg": "-8"
     },
     {
@@ -208,13 +208,13 @@
       "rank": "18",
       "team": "Getafe",
       "points": "13",
-      "played": "15",
+      "played": "16",
       "won": "3",
       "drawn": "4",
-      "lost": "8",
+      "lost": "9",
       "gf": "8",
-      "ga": "24",
-      "dg": "-16"
+      "ga": "25",
+      "dg": "-17"
     },
     {
       "rank": "19",
