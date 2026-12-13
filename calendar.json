@@ -1,33 +1,5 @@
 [
   {
-    "title": "Levante vs Alavés",
-    "start_ts": 1797080400.0,
-    "time_str": "14:00",
-    "channel": "M+ LaLiga / M+ LaLiga 3 / DAZN",
-    "competition": "LALIGA"
-  },
-  {
-    "title": "Villarreal vs Rayo Vallecano",
-    "start_ts": 1797088500.0,
-    "time_str": "16:15",
-    "channel": "M+ LaLiga / M+ LaLiga 2 / M+ LaLiga 3",
-    "competition": "LALIGA"
-  },
-  {
-    "title": "Málaga vs Barcelona",
-    "start_ts": 1797096600.0,
-    "time_str": "18:30",
-    "channel": "M+ LaLiga / M+ LaLiga 3",
-    "competition": "LALIGA"
-  },
-  {
-    "title": "Betis vs Racing de Santander",
-    "start_ts": 1797105600.0,
-    "time_str": "21:00",
-    "channel": "DAZN LaLiga / DAZN",
-    "competition": "LALIGA"
-  },
-  {
     "title": "Atlético de Madrid vs Valencia",
     "start_ts": 1797166800.0,
     "time_str": "14:00",
@@ -233,6 +205,13 @@
   {
     "title": "Deportivo vs Real Madrid",
     "start_ts": 1797796800.0,
+    "time_str": "21:00",
+    "channel": "DAZN LaLiga / DAZN",
+    "competition": "LALIGA"
+  },
+  {
+    "title": "Athletic Club vs Betis",
+    "start_ts": 1797883200.0,
     "time_str": "21:00",
     "channel": "DAZN LaLiga / DAZN",
     "competition": "LALIGA"

@@ -1086,8 +1086,8 @@
           "date": "11-12-2026",
           "home": "Elche",
           "away": "Sevilla",
-          "score": "vs",
-          "status": ""
+          "score": "0 - 0",
+          "status": "Fin"
         },
         {
           "date": "12-12-2026",
@@ -1107,15 +1107,15 @@
           "date": "12-12-2026",
           "home": "Málaga",
           "away": "FC Barcelona",
-          "score": "0 - 3",
-          "status": ""
+          "score": "0 - 6",
+          "status": "Fin"
         },
         {
           "date": "12-12-2026",
           "home": "Real Betis",
           "away": "Racing de Santander",
-          "score": "vs",
-          "status": ""
+          "score": "1 - 1",
+          "status": "Fin"
         },
         {
           "date": "13-12-2026",
