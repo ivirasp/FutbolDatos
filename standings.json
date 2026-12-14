@@ -146,6 +146,18 @@
     },
     {
       "rank": "13",
+      "team": "Espanyol",
+      "points": "18",
+      "played": "16",
+      "won": "4",
+      "drawn": "6",
+      "lost": "6",
+      "gf": "16",
+      "ga": "16",
+      "dg": "0"
+    },
+    {
+      "rank": "14",
       "team": "Rayo Vallecano",
       "points": "18",
       "played": "16",
@@ -155,18 +167,6 @@
       "gf": "18",
       "ga": "30",
       "dg": "-12"
-    },
-    {
-      "rank": "14",
-      "team": "Espanyol",
-      "points": "17",
-      "played": "15",
-      "won": "4",
-      "drawn": "5",
-      "lost": "6",
-      "gf": "16",
-      "ga": "16",
-      "dg": "0"
     },
     {
       "rank": "15",
@@ -183,10 +183,10 @@
     {
       "rank": "16",
       "team": "Celta",
-      "points": "13",
-      "played": "15",
+      "points": "14",
+      "played": "16",
       "won": "2",
-      "drawn": "7",
+      "drawn": "8",
       "lost": "6",
       "gf": "13",
       "ga": "18",
