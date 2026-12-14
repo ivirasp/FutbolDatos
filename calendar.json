@@ -1,33 +1,5 @@
 [
   {
-    "title": "Atlético de Madrid vs Valencia",
-    "start_ts": 1797166800.0,
-    "time_str": "14:00",
-    "channel": "DAZN LaLiga / DAZN",
-    "competition": "LALIGA"
-  },
-  {
-    "title": "Deportivo vs Athletic Club",
-    "start_ts": 1797174900.0,
-    "time_str": "16:15",
-    "channel": "M+ LaLiga / M+ LaLiga 2 / Movistar Plus+ / Orange Fútbol 1",
-    "competition": "LALIGA"
-  },
-  {
-    "title": "Real Sociedad vs Getafe",
-    "start_ts": 1797183000.0,
-    "time_str": "18:30",
-    "channel": "DAZN LaLiga 2 / DAZN",
-    "competition": "LALIGA"
-  },
-  {
-    "title": "Real Madrid vs Osasuna",
-    "start_ts": 1797192000.0,
-    "time_str": "21:00",
-    "channel": "DAZN LaLiga / LaLiga TV Multi 3 / DAZN",
-    "competition": "LALIGA"
-  },
-  {
     "title": "Espanyol vs Celta",
     "start_ts": 1797278400.0,
     "time_str": "21:00",
@@ -212,6 +184,34 @@
   {
     "title": "Athletic Club vs Betis",
     "start_ts": 1797883200.0,
+    "time_str": "21:00",
+    "channel": "DAZN LaLiga / DAZN",
+    "competition": "LALIGA"
+  },
+  {
+    "title": "Rayo Vallecano vs Atlético de Madrid",
+    "start_ts": 1798894800.0,
+    "time_str": "14:00",
+    "channel": "DAZN LaLiga / DAZN",
+    "competition": "LALIGA"
+  },
+  {
+    "title": "Levante vs Valencia",
+    "start_ts": 1798902900.0,
+    "time_str": "16:15",
+    "channel": "DAZN LaLiga / DAZN",
+    "competition": "LALIGA"
+  },
+  {
+    "title": "Real Sociedad vs Osasuna",
+    "start_ts": 1798911000.0,
+    "time_str": "18:30",
+    "channel": "M+ LaLiga",
+    "competition": "LALIGA"
+  },
+  {
+    "title": "Espanyol vs Barcelona",
+    "start_ts": 1798920000.0,
     "time_str": "21:00",
     "channel": "DAZN LaLiga / DAZN",
     "competition": "LALIGA"
