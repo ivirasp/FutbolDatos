@@ -1149,8 +1149,8 @@
           "date": "14-12-2026",
           "home": "Espanyol",
           "away": "Celta de Vigo",
-          "score": "1 - 1",
-          "status": "Fin"
+          "score": "vs",
+          "status": ""
         }
       ],
       "Jornada 17": [
@@ -5397,15 +5397,15 @@
           "date": "15-12-2026",
           "home": "CE Europa de Barcelona",
           "away": "Málaga",
-          "score": "vs",
-          "status": ""
+          "score": "1 - 0",
+          "status": "Directo"
         },
         {
           "date": "15-12-2026",
           "home": "Zamora",
           "away": "Real Betis",
-          "score": "vs",
-          "status": ""
+          "score": "0 - 3",
+          "status": "Directo"
         },
         {
           "date": "15-12-2026",
@@ -5425,8 +5425,8 @@
           "date": "15-12-2026",
           "home": "Real Zaragoza",
           "away": "FC Barcelona",
-          "score": "vs",
-          "status": ""
+          "score": "0 - 3",
+          "status": "Directo"
         },
         {
           "date": "16-12-2026",
