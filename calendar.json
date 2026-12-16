@@ -1,44 +1,9 @@
 [
   {
-    "title": "Zamora C.F. vs Betis",
-    "start_ts": 1797357600.0,
-    "time_str": "19:00",
-    "channel": "M+ LaLiga 2",
-    "competition": "COPA"
-  },
-  {
-    "title": "C.E. Europa vs Málaga",
-    "start_ts": 1797357600.0,
-    "time_str": "19:00",
-    "channel": "M+ Liga de Campeones 2 / LaLiga TV Multi 2",
-    "competition": "COPA"
-  },
-  {
-    "title": "Real Zaragoza vs Barcelona",
-    "start_ts": 1797364800.0,
-    "time_str": "21:00",
-    "channel": "La 1 / TV3 / rtve Play",
-    "competition": "COPA"
-  },
-  {
-    "title": "Antequera vs Villarreal",
-    "start_ts": 1797364800.0,
-    "time_str": "21:00",
-    "channel": "LaLiga TV Multi 3 / Movistar+",
-    "competition": "COPA"
-  },
-  {
-    "title": "Cartagena vs Sevilla",
-    "start_ts": 1797364800.0,
-    "time_str": "21:00",
-    "channel": "M+ LaLiga",
-    "competition": "COPA"
-  },
-  {
     "title": "Reus FC Reddis vs Real Sociedad",
     "start_ts": 1797444000.0,
     "time_str": "19:00",
-    "channel": "Movistar+",
+    "channel": "M+ Liga de Campeones",
     "competition": "COPA"
   },
   {
@@ -73,7 +38,7 @@
     "title": "Sant Andreu vs Valencia",
     "start_ts": 1797451200.0,
     "time_str": "21:00",
-    "channel": "M+ LaLiga 2 / LaLiga TV Multi 4",
+    "channel": "Teledeporte / rtve Play / M+ LaLiga 2 / LaLiga TV Multi 4",
     "competition": "COPA"
   },
   {
@@ -122,21 +87,21 @@
     "title": "Valencia vs Espanyol",
     "start_ts": 1797693300.0,
     "time_str": "16:15",
-    "channel": "M+ LaLiga",
+    "channel": "M+ LaLiga / M+ LaLiga 3",
     "competition": "LALIGA"
   },
   {
     "title": "Osasuna vs Villarreal",
     "start_ts": 1797701400.0,
     "time_str": "18:30",
-    "channel": "M+ LaLiga",
+    "channel": "M+ LaLiga / M+ LaLiga 2",
     "competition": "LALIGA"
   },
   {
     "title": "Barcelona vs Real Sociedad",
     "start_ts": 1797710400.0,
     "time_str": "21:00",
-    "channel": "M+ LaLiga",
+    "channel": "M+ LaLiga / M+ LaLiga 3 / LaLiga TV Multi 4",
     "competition": "LALIGA"
   },
   {
@@ -150,21 +115,21 @@
     "title": "Celta vs Atlético de Madrid",
     "start_ts": 1797779700.0,
     "time_str": "16:15",
-    "channel": "M+ LaLiga / Movistar Plus+ / Orange Fútbol 1",
+    "channel": "M+ LaLiga / M+ LaLiga 3 / Movistar Plus+ / Orange Fútbol 1",
     "competition": "LALIGA"
   },
   {
     "title": "Getafe vs Levante",
     "start_ts": 1797787800.0,
     "time_str": "18:30",
-    "channel": "DAZN LaLiga / DAZN",
+    "channel": "DAZN LaLiga / LaLiga TV Multi 2 / DAZN",
     "competition": "LALIGA"
   },
   {
     "title": "Alavés vs Elche",
     "start_ts": 1797787800.0,
     "time_str": "18:30",
-    "channel": "M+ LaLiga",
+    "channel": "M+ LaLiga / M+ LaLiga 3",
     "competition": "LALIGA"
   },
   {
@@ -381,7 +346,7 @@
     "title": "Hapoel Beer Sheva vs Celta",
     "start_ts": 1800561600.0,
     "time_str": "21:00",
-    "channel": "TBD",
+    "channel": "M+ Liga de Campeones / Movistar Plus+",
     "competition": "EUROPA"
   },
   {
