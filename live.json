@@ -1,9 +1,94 @@
 {
   "date": "17-12-2026",
-  "fetched": false,
-  "updated": "2026-12-17T00:59:11Z",
-  "updated_ts": 1797469151.684303,
+  "fetched": true,
+  "updated": "2026-12-17T20:00:17Z",
+  "updated_ts": 1797537617.120982,
   "requests_remaining": 99,
-  "matches": [],
+  "matches": [
+    {
+      "home_st": null,
+      "away_st": null,
+      "base": {
+        "home": null,
+        "away": null
+      },
+      "id": 1654369,
+      "competition": "COPA",
+      "round": "Round of 32",
+      "date": "17-12-2026",
+      "kickoff_ts": 1797530400,
+      "home": "FC Andorra",
+      "away": "Tenerife",
+      "home_api": "FC Andorra",
+      "away_api": "Tenerife",
+      "score": "1 - 1",
+      "status": "BT",
+      "minute": null,
+      "ht_since": null
+    },
+    {
+      "home_st": null,
+      "away_st": null,
+      "base": {
+        "home": null,
+        "away": null
+      },
+      "id": 1654374,
+      "competition": "COPA",
+      "round": "Round of 32",
+      "date": "17-12-2026",
+      "kickoff_ts": 1797530400,
+      "home": "Cádiz",
+      "away": "Sporting de Gijón",
+      "home_api": "Cadiz",
+      "away_api": "Sporting Gijon",
+      "score": "2 - 1",
+      "status": "ET",
+      "minute": 97,
+      "ht_since": null
+    },
+    {
+      "home_st": null,
+      "away_st": null,
+      "base": {
+        "home": null,
+        "away": null
+      },
+      "id": 1654375,
+      "competition": "COPA",
+      "round": "Round of 32",
+      "date": "17-12-2026",
+      "kickoff_ts": 1797537600,
+      "home": "Granada CF",
+      "away": "Athletic Club",
+      "home_api": "Granada CF",
+      "away_api": "Athletic Club",
+      "score": "vs",
+      "status": "NS",
+      "minute": null,
+      "ht_since": null
+    },
+    {
+      "home_st": null,
+      "away_st": null,
+      "base": {
+        "home": null,
+        "away": null
+      },
+      "id": 1654376,
+      "competition": "COPA",
+      "round": "Round of 32",
+      "date": "17-12-2026",
+      "kickoff_ts": 1797537600,
+      "home": "Real Ávila",
+      "away": "Real Madrid",
+      "home_api": "Real Ávila",
+      "away_api": "Real Madrid",
+      "score": "vs",
+      "status": "NS",
+      "minute": null,
+      "ht_since": null
+    }
+  ],
   "standings": {}
 }
