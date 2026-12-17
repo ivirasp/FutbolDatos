@@ -1299,44 +1299,37 @@
       ],
       "Jornada 19": [
         {
-          "date": "10-01-2027",
-          "home": "Athletic Club",
-          "away": "Villarreal",
-          "score": "vs",
-          "status": ""
-        },
-        {
-          "date": "10-01-2027",
+          "date": "08-01-2027",
           "home": "Elche",
           "away": "Getafe",
           "score": "vs",
           "status": ""
         },
         {
-          "date": "10-01-2027",
-          "home": "Real Madrid",
-          "away": "Levante",
+          "date": "09-01-2027",
+          "home": "Atlético de Madrid",
+          "away": "Racing de Santander",
           "score": "vs",
           "status": ""
         },
         {
-          "date": "10-01-2027",
-          "home": "Osasuna",
-          "away": "FC Barcelona",
-          "score": "vs",
-          "status": ""
-        },
-        {
-          "date": "10-01-2027",
+          "date": "09-01-2027",
           "home": "Deportivo de A Coruña",
           "away": "Rayo Vallecano",
           "score": "vs",
           "status": ""
         },
         {
-          "date": "10-01-2027",
-          "home": "Atlético de Madrid",
-          "away": "Racing de Santander",
+          "date": "09-01-2027",
+          "home": "Valencia CF",
+          "away": "Málaga",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "09-01-2027",
+          "home": "Real Madrid",
+          "away": "Levante",
           "score": "vs",
           "status": ""
         },
@@ -1349,13 +1342,6 @@
         },
         {
           "date": "10-01-2027",
-          "home": "Sevilla",
-          "away": "Celta de Vigo",
-          "score": "vs",
-          "status": ""
-        },
-        {
-          "date": "10-01-2027",
           "home": "Espanyol",
           "away": "Real Betis",
           "score": "vs",
@@ -1363,8 +1349,22 @@
         },
         {
           "date": "10-01-2027",
-          "home": "Valencia CF",
-          "away": "Málaga",
+          "home": "Athletic Club",
+          "away": "Villarreal",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "10-01-2027",
+          "home": "Osasuna",
+          "away": "FC Barcelona",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "11-01-2027",
+          "home": "Sevilla",
+          "away": "Celta de Vigo",
           "score": "vs",
           "status": ""
         }
@@ -5433,49 +5433,49 @@
           "home": "Castellón",
           "away": "Albacete",
           "score": "3 - 1",
-          "status": "Directo"
+          "status": "Fin"
         },
         {
           "date": "16-12-2026",
           "home": "Girona",
           "away": "Alavés",
           "score": "0 - 3",
-          "status": "Directo"
+          "status": "Fin"
         },
         {
           "date": "16-12-2026",
           "home": "Reus Reddis",
           "away": "Real Sociedad",
           "score": "1 - 2",
-          "status": "Directo"
+          "status": "Fin"
         },
         {
           "date": "16-12-2026",
           "home": "Arosa",
           "away": "Atlético de Madrid",
-          "score": "0 - 1",
-          "status": "Directo"
+          "score": "0 - 5",
+          "status": "Fin"
         },
         {
           "date": "16-12-2026",
           "home": "Mirandés",
           "away": "Deportivo de A Coruña",
-          "score": "0 - 0",
-          "status": "Directo"
+          "score": "1 - 2",
+          "status": "Fin"
         },
         {
           "date": "16-12-2026",
           "home": "Rayo Majadahonda",
           "away": "Osasuna",
-          "score": "0 - 0",
-          "status": "Directo"
+          "score": "2 - 1",
+          "status": "Fin"
         },
         {
           "date": "16-12-2026",
           "home": "Sant Andreu",
           "away": "Valencia CF",
-          "score": "1 - 0",
-          "status": "Directo"
+          "score": "1 - 2",
+          "status": "Fin"
         },
         {
           "date": "17-12-2026",

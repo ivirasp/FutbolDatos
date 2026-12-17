@@ -1,54 +1,5 @@
 [
   {
-    "title": "Reus FC Reddis vs Real Sociedad",
-    "start_ts": 1797444000.0,
-    "time_str": "19:00",
-    "channel": "M+ Liga de Campeones",
-    "competition": "COPA"
-  },
-  {
-    "title": "Girona vs Alavés",
-    "start_ts": 1797444000.0,
-    "time_str": "19:00",
-    "channel": "M+ Liga de Campeones 2 / LaLiga TV Multi 2",
-    "competition": "COPA"
-  },
-  {
-    "title": "C.D. Castellón vs Albacete",
-    "start_ts": 1797444000.0,
-    "time_str": "19:00",
-    "channel": "M+ LaLiga 4 / LaLiga TV Multi 3",
-    "competition": "COPA"
-  },
-  {
-    "title": "Rayo Majadahonda vs Osasuna",
-    "start_ts": 1797451200.0,
-    "time_str": "21:00",
-    "channel": "M+ Liga de Campeones 3 / LaLiga TV Multi 2",
-    "competition": "COPA"
-  },
-  {
-    "title": "Mirandés vs Deportivo",
-    "start_ts": 1797451200.0,
-    "time_str": "21:00",
-    "channel": "M+ LaLiga 3 / LaLiga TV Multi 3",
-    "competition": "COPA"
-  },
-  {
-    "title": "Sant Andreu vs Valencia",
-    "start_ts": 1797451200.0,
-    "time_str": "21:00",
-    "channel": "Teledeporte / rtve Play / M+ LaLiga 2 / LaLiga TV Multi 4",
-    "competition": "COPA"
-  },
-  {
-    "title": "Arosa S.C. vs Atlético de Madrid",
-    "start_ts": 1797451200.0,
-    "time_str": "21:00",
-    "channel": "M+ LaLiga",
-    "competition": "COPA"
-  },
-  {
     "title": "Cádiz vs Sporting de Gijón",
     "start_ts": 1797530400.0,
     "time_str": "19:00",
