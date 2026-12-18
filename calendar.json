@@ -1,33 +1,5 @@
 [
   {
-    "title": "Cádiz vs Sporting de Gijón",
-    "start_ts": 1797530400.0,
-    "time_str": "19:00",
-    "channel": "M+ LaLiga 3 / LaLiga TV Multi 4",
-    "competition": "COPA"
-  },
-  {
-    "title": "F.C. Andorra vs Tenerife",
-    "start_ts": 1797530400.0,
-    "time_str": "19:00",
-    "channel": "M+ LaLiga 4 / LaLiga TV Multi 5",
-    "competition": "COPA"
-  },
-  {
-    "title": "Real Ávila vs Real Madrid",
-    "start_ts": 1797537600.0,
-    "time_str": "21:00",
-    "channel": "M+ LaLiga / Movistar Plus+",
-    "competition": "COPA"
-  },
-  {
-    "title": "Granada C.F. vs Athletic Club",
-    "start_ts": 1797537600.0,
-    "time_str": "21:00",
-    "channel": "M+ LaLiga 2 / LaLiga TV Multi 2",
-    "competition": "COPA"
-  },
-  {
     "title": "Sevilla vs Racing de Santander",
     "start_ts": 1797685200.0,
     "time_str": "14:00",

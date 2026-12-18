@@ -5392,7 +5392,7 @@
           "status": "Fin"
         }
       ],
-      "Dieciseisavos de final (Actual)": [
+      "Dieciseisavos de final": [
         {
           "date": "15-12-2026",
           "home": "CE Europa de Barcelona",
@@ -5482,31 +5482,31 @@
           "home": "Cádiz",
           "away": "Sporting de Gijón",
           "score": "2 - 4",
-          "status": "Directo"
+          "status": "Fin"
         },
         {
           "date": "17-12-2026",
           "home": "FC Andorra",
           "away": "Tenerife",
-          "score": "vs",
-          "status": ""
+          "score": "1 - 1",
+          "status": "Fin"
         },
         {
           "date": "17-12-2026",
           "home": "Granada CF",
           "away": "Athletic Club",
           "score": "0 - 6",
-          "status": "Directo"
+          "status": "Fin"
         },
         {
           "date": "17-12-2026",
           "home": "Real Ávila",
           "away": "Real Madrid",
           "score": "1 - 3",
-          "status": "Directo"
+          "status": "Fin"
         }
       ]
     },
-    "current": "Dieciseisavos de final (Actual)"
+    "current": "Dieciseisavos de final"
   }
 }
