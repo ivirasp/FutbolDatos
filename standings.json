@@ -51,14 +51,14 @@
     {
       "rank": "5",
       "team": "Sevilla",
-      "points": "26",
-      "played": "16",
-      "won": "7",
+      "points": "29",
+      "played": "17",
+      "won": "8",
       "drawn": "5",
       "lost": "4",
-      "gf": "28",
+      "gf": "32",
       "ga": "23",
-      "dg": "+5"
+      "dg": "+9"
     },
     {
       "rank": "6",
@@ -112,13 +112,13 @@
       "rank": "10",
       "team": "Racing",
       "points": "21",
-      "played": "16",
+      "played": "17",
       "won": "6",
       "drawn": "3",
-      "lost": "7",
+      "lost": "8",
       "gf": "25",
-      "ga": "36",
-      "dg": "-11"
+      "ga": "40",
+      "dg": "-15"
     },
     {
       "rank": "11",
