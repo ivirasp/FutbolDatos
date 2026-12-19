@@ -38,7 +38,7 @@
     "title": "Celta vs Atlético de Madrid",
     "start_ts": 1797779700.0,
     "time_str": "16:15",
-    "channel": "M+ LaLiga / M+ LaLiga 3 / Movistar Plus+ / Orange Fútbol 1",
+    "channel": "M+ LaLiga / M+ LaLiga 2 / M+ LaLiga 3 / Movistar Plus+ / Orange Fútbol 1",
     "competition": "LALIGA"
   },
   {
@@ -52,7 +52,7 @@
     "title": "Alavés vs Elche",
     "start_ts": 1797787800.0,
     "time_str": "18:30",
-    "channel": "M+ LaLiga / M+ LaLiga 3",
+    "channel": "M+ LaLiga / M+ LaLiga 2 / M+ LaLiga 3",
     "competition": "LALIGA"
   },
   {
@@ -131,6 +131,62 @@
     "time_str": "21:00",
     "channel": "M+ LaLiga",
     "competition": "LALIGA"
+  },
+  {
+    "title": "Athletic Club vs Deportivo",
+    "start_ts": 1799265600.0,
+    "time_str": "21:00",
+    "channel": "TBD",
+    "competition": "COPA"
+  },
+  {
+    "title": "Antequera vs Real Sociedad",
+    "start_ts": 1799265600.0,
+    "time_str": "21:00",
+    "channel": "TBD",
+    "competition": "COPA"
+  },
+  {
+    "title": "Tenerife vs Sevilla",
+    "start_ts": 1799265600.0,
+    "time_str": "21:00",
+    "channel": "TBD",
+    "competition": "COPA"
+  },
+  {
+    "title": "Valencia vs Alavés",
+    "start_ts": 1799265600.0,
+    "time_str": "21:00",
+    "channel": "TBD",
+    "competition": "COPA"
+  },
+  {
+    "title": "Sporting de Gijón vs Barcelona",
+    "start_ts": 1799265600.0,
+    "time_str": "21:00",
+    "channel": "TBD",
+    "competition": "COPA"
+  },
+  {
+    "title": "Rayo Majadahonda vs Atlético de Madrid",
+    "start_ts": 1799265600.0,
+    "time_str": "21:00",
+    "channel": "TBD",
+    "competition": "COPA"
+  },
+  {
+    "title": "C.E. Europa vs Real Madrid",
+    "start_ts": 1799265600.0,
+    "time_str": "21:00",
+    "channel": "TBD",
+    "competition": "COPA"
+  },
+  {
+    "title": "C.D. Castellón vs Betis",
+    "start_ts": 1799352000.0,
+    "time_str": "21:00",
+    "channel": "TBD",
+    "competition": "COPA"
   },
   {
     "title": "Galatasaray vs Feyenoord",
