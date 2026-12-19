@@ -98,6 +98,18 @@
     },
     {
       "rank": "9",
+      "team": "Espanyol",
+      "points": "21",
+      "played": "17",
+      "won": "5",
+      "drawn": "6",
+      "lost": "6",
+      "gf": "19",
+      "ga": "17",
+      "dg": "+2"
+    },
+    {
+      "rank": "10",
       "team": "Deportivo Alavés",
       "points": "21",
       "played": "16",
@@ -109,7 +121,7 @@
       "dg": "+1"
     },
     {
-      "rank": "10",
+      "rank": "11",
       "team": "Racing",
       "points": "21",
       "played": "17",
@@ -121,7 +133,7 @@
       "dg": "-15"
     },
     {
-      "rank": "11",
+      "rank": "12",
       "team": "RC Deportivo",
       "points": "19",
       "played": "16",
@@ -133,7 +145,7 @@
       "dg": "-4"
     },
     {
-      "rank": "12",
+      "rank": "13",
       "team": "Osasuna",
       "points": "19",
       "played": "16",
@@ -143,18 +155,6 @@
       "gf": "16",
       "ga": "29",
       "dg": "-13"
-    },
-    {
-      "rank": "13",
-      "team": "Espanyol",
-      "points": "18",
-      "played": "16",
-      "won": "4",
-      "drawn": "6",
-      "lost": "6",
-      "gf": "17",
-      "ga": "17",
-      "dg": "0"
     },
     {
       "rank": "14",
@@ -172,13 +172,13 @@
       "rank": "15",
       "team": "Valencia",
       "points": "17",
-      "played": "16",
+      "played": "17",
       "won": "4",
       "drawn": "5",
-      "lost": "7",
+      "lost": "8",
       "gf": "15",
-      "ga": "23",
-      "dg": "-8"
+      "ga": "25",
+      "dg": "-10"
     },
     {
       "rank": "16",
