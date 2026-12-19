@@ -3,14 +3,14 @@
     {
       "rank": "1",
       "team": "FC Barcelona",
-      "points": "48",
-      "played": "17",
-      "won": "16",
+      "points": "51",
+      "played": "18",
+      "won": "17",
       "drawn": "0",
       "lost": "1",
-      "gf": "68",
+      "gf": "71",
       "ga": "18",
-      "dg": "+50"
+      "dg": "+53"
     },
     {
       "rank": "2",
@@ -76,13 +76,13 @@
       "rank": "7",
       "team": "Real Sociedad",
       "points": "25",
-      "played": "17",
+      "played": "18",
       "won": "8",
       "drawn": "1",
-      "lost": "8",
+      "lost": "9",
       "gf": "28",
-      "ga": "34",
-      "dg": "-6"
+      "ga": "37",
+      "dg": "-9"
     },
     {
       "rank": "8",
