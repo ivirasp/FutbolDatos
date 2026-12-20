@@ -99,14 +99,14 @@
     {
       "rank": "9",
       "team": "Deportivo Alavés",
-      "points": "22",
+      "points": "24",
       "played": "17",
-      "won": "5",
-      "drawn": "7",
+      "won": "6",
+      "drawn": "6",
       "lost": "5",
-      "gf": "25",
+      "gf": "27",
       "ga": "24",
-      "dg": "+1"
+      "dg": "+3"
     },
     {
       "rank": "10",
@@ -219,14 +219,14 @@
     {
       "rank": "19",
       "team": "Elche",
-      "points": "13",
+      "points": "12",
       "played": "17",
       "won": "2",
-      "drawn": "7",
-      "lost": "8",
+      "drawn": "6",
+      "lost": "9",
       "gf": "17",
-      "ga": "26",
-      "dg": "-9"
+      "ga": "28",
+      "dg": "-11"
     },
     {
       "rank": "20",
