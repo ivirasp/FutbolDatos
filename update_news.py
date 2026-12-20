@@ -150,6 +150,20 @@ def item_link(it):
     return guid if guid.startswith("http") else ""
 
 
+def item_image(it):
+    """Miniatura de la noticia si el feed la trae: News:Image (Bing), media:thumbnail/content, enclosure."""
+    for c in it.iter():
+        tag = local(c.tag)
+        if tag in ("image", "thumbnail", "content", "enclosure"):
+            url = c.get("url") or (c.text or "").strip()
+            if url.startswith("http") and (tag != "enclosure" or c.get("type", "image").startswith("image")):
+                if "bing.com/th" in url and "&w=" not in url:
+                    url += "&w=300&h=200&c=7"   # Bing sirve la miniatura al tamaño pedido
+                url = re.sub(r"/s72-c/", "/w400-h260-c/", url)  # Blogger: miniatura de 72 px -> 400 px
+                return url
+    return ""
+
+
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", norm(s)).strip("-")
 
@@ -243,7 +257,8 @@ def fetch_feed(name, url, query_team, team_only_site, teams):
             continue
         source = name if team_only_site else (child_text(it, "source") or domain(url_))
         ts = parse_date(child_text(it, "pubdate", "published", "updated", "date")) or time.time()
-        out.append({"title": title, "url": url_, "source": source, "ts": int(ts), "teams": sorted(found)})
+        out.append({"title": title, "url": url_, "source": source, "ts": int(ts), "teams": sorted(found),
+                    "img": item_image(it)})
     return out
 
 
@@ -290,9 +305,12 @@ def merge(stories, articles):
                 target["related"].append({k: a[k] for k in ("title", "url", "source", "ts")})
                 tok_cache.pop(target["id"], None)
             target["teams"] = sorted(set(target["teams"]) | set(a["teams"]))
+            if not target.get("img") and a.get("img"):
+                target["img"] = a["img"]
         else:
             stories.append({"id": story_id(a["url"]), "title": a["title"], "url": a["url"],
-                            "source": a["source"], "ts": a["ts"], "teams": a["teams"], "related": []})
+                            "source": a["source"], "ts": a["ts"], "teams": a["teams"], "img": a.get("img", ""),
+                            "related": []})
         known.add(a["url"])
         added += 1
     return added

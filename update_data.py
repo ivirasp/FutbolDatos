@@ -128,7 +128,7 @@ FD_ALIASES = {
 }
 
 # --- 2c. ESPN (clasificación de Europa League; API pública no oficial, sin clave) ---
-ESPN_STANDINGS = {"EUROPA": "uefa.europa"}
+ESPN_STANDINGS = {"EUROPA": "uefa.europa", "HYPERMOTION": "esp.2"}  # Segunda: para seguir al Celta Fortuna
 
 def _norm(s):
     s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
