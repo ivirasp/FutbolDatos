@@ -1232,6 +1232,18 @@
     },
     {
       "rank": "11",
+      "team": "Real Oviedo",
+      "points": "26",
+      "played": "19",
+      "won": "7",
+      "drawn": "5",
+      "lost": "7",
+      "gf": "24",
+      "ga": "25",
+      "dg": "-1"
+    },
+    {
+      "rank": "12",
       "team": "CE Sabadell",
       "points": "25",
       "played": "19",
@@ -1241,18 +1253,6 @@
       "gf": "17",
       "ga": "17",
       "dg": "0"
-    },
-    {
-      "rank": "12",
-      "team": "Real Oviedo",
-      "points": "25",
-      "played": "18",
-      "won": "7",
-      "drawn": "4",
-      "lost": "7",
-      "gf": "24",
-      "ga": "25",
-      "dg": "-1"
     },
     {
       "rank": "13",
@@ -1269,10 +1269,10 @@
     {
       "rank": "14",
       "team": "CD Tenerife",
-      "points": "23",
-      "played": "18",
+      "points": "24",
+      "played": "19",
       "won": "5",
-      "drawn": "8",
+      "drawn": "9",
       "lost": "5",
       "gf": "21",
       "ga": "24",
