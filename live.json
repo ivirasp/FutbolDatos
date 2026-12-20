@@ -1,9 +1,9 @@
 {
   "date": "20-12-2026",
   "fetched": true,
-  "updated": "2026-12-20T17:41:13Z",
-  "updated_ts": 1797788473.005357,
-  "requests_remaining": 97,
+  "updated": "2026-12-20T17:46:00Z",
+  "updated_ts": 1797788760.95549,
+  "requests_remaining": 96,
   "matches": [
     {
       "home_st": "Rayo Vallecano",
@@ -65,7 +65,7 @@
       "away_api": "Elche",
       "score": "0 - 0",
       "status": "1H",
-      "minute": 10,
+      "minute": 15,
       "ht_since": null
     },
     {
@@ -86,7 +86,7 @@
       "away_api": "Levante",
       "score": "0 - 0",
       "status": "1H",
-      "minute": 9,
+      "minute": 14,
       "ht_since": null
     },
     {
