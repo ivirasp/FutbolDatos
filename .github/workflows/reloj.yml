@@ -1,0 +1,42 @@
+name: Reloj
+# Lo lanza cada 5 minutos un servicio externo (cron-job.org), porque GitHub se salta muchas de las
+# ejecuciones programadas. Decide qué bots tocan y los lanza. Los 'schedule' de cada bot siguen de respaldo.
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+concurrency:
+  group: reloj
+  cancel-in-progress: true
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Lanzar los bots que tocan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          H=$(TZ=Europe/Madrid date +%-H)   # hora de España
+          M=$(date +%-M)
+          CUARTO=$(( M % 15 < 5 ))          # minutos 00, 15, 30, 45
+          EN_PUNTO=$(( M < 5 ))             # minuto 00
+
+          # Marcador en vivo: cada 5 min de 10:00 a 23:59 (el propio bot decide si hay partidos que seguir)
+          if [ "$H" -ge 10 ]; then
+            gh workflow run live.yml -R "$REPO" && echo "→ Marcador"
+          fi
+
+          # Noticias: cada 15 min de 6:00 a 0:59; de madrugada, cada hora
+          if { [ "$H" -ge 6 ] || [ "$H" -eq 0 ]; } && [ "$CUARTO" -eq 1 ] || [ "$EN_PUNTO" -eq 1 ]; then
+            gh workflow run news.yml -R "$REPO" && echo "→ Noticias"
+          fi
+
+          # Agenda, clasificaciones y resultados: cada 15 min de 12:00 a 0:59; el resto del día, cada hora
+          if { [ "$H" -ge 12 ] || [ "$H" -eq 0 ]; } && [ "$CUARTO" -eq 1 ] || [ "$EN_PUNTO" -eq 1 ]; then
+            gh workflow run update.yml -R "$REPO" && echo "→ Datos"
+          fi
