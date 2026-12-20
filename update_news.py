@@ -45,6 +45,10 @@ GROUP_WINDOW_H = 48        # dos noticias solo se agrupan si están a menos de 4
 TEAMS_PER_RUN = 10         # equipos (aparte de Celta/Fortuna) que se buscan en cada ejecución
 TEAMS_REFRESH_H = 24       # cada cuánto se consulta a ESPN la lista de equipos
 SKIP_DOMAINS = ("msn.com",)  # copias sindicadas de otros medios
+# Webs bloqueadas (poca calidad, caídas o noticias generadas en serie). Para bloquear otra, añádela aquí.
+BLOCKED_DOMAINS = (
+    "nuevaradio.org",
+)
 DEFAULT_COLOR = "#90A4AE"
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (FutbolTV news bot; +https://github.com/ivirasp/FutbolDatos)"}
@@ -248,7 +252,7 @@ def fetch_feed(name, url, query_team, team_only_site, teams):
             continue
         desc = clean_html(child_text(it, "description", "summary"))
         url_ = normalize_url(real_url(link))
-        if domain(url_).endswith(SKIP_DOMAINS):
+        if domain(url_).endswith(SKIP_DOMAINS + BLOCKED_DOMAINS):
             continue
         found = detect_teams(title, desc, teams, query_team)
         if not found and team_only_site:
@@ -316,6 +320,21 @@ def merge(stories, articles):
     return added
 
 
+def purge_blocked(stories):
+    """Quita de lo ya guardado las noticias de webs bloqueadas. Si la principal estaba bloqueada
+    pero la historia tiene otros medios, el primero de ellos pasa a ser la principal."""
+    out = []
+    for s in stories:
+        s["related"] = [r for r in s.get("related", []) if not domain(r["url"]).endswith(BLOCKED_DOMAINS)]
+        if domain(s["url"]).endswith(BLOCKED_DOMAINS):
+            if not s["related"]:
+                continue
+            first = s["related"].pop(0)
+            s.update({k: first[k] for k in ("title", "url", "source", "ts")})
+        out.append(s)
+    return out
+
+
 # ------------------------------------------------------------------ main
 def main():
     now = time.time()
@@ -367,6 +386,7 @@ def main():
             s["teams"] = s.get("teams") or [s.get("team", "celta")]
             s.pop("team", None)
     stories = [s for s in stories if s.get("url", "").startswith("http")]
+    stories = purge_blocked(stories)
 
     articles = [a for a in articles if a["ts"] <= now + 3600]
     added = merge(stories, articles)
