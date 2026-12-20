@@ -322,7 +322,7 @@ def main():
     others = sorted((t for t in active if t["id"] not in ("celta", "fortuna")),
                     key=lambda t: last_fetch.get(t["id"], 0))[:TEAMS_PER_RUN]
     feeds = [f for f in CELTA_FEEDS if any(t["id"] == f[2] for t in active)]
-    feeds += [("Bing", bing(f'"{t["query"]}"'), t["id"], False) for t in others]
+    feeds += [("Bing", bing(f'{t["query"]} fútbol'), t["id"], False) for t in others]
 
     articles, ok = [], 0
     for name, url, team, only_site in feeds:
