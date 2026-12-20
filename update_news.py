@@ -38,7 +38,12 @@ FEEDS = [
     ("Bing", bing('Celta fútbol'), False),
     ("Bing", bing('"Celta Fortuna"'), False),
     ("Bing", bing('"Celta B"'), False),
-    ("Moi Celeste", "https://www.moiceleste.com/feed/", True),
+    ("Bing", bing('Celta Giráldez'), False),
+    ("Bing", bing('Celta Balaídos'), False),
+    ("Bing", bing('Celta fichaje'), False),
+    # Moi Celeste está en Blogger: feed propio y, de respaldo, lo que Bing tenga de esa web
+    ("Moi Celeste", "https://www.moiceleste.com/feeds/posts/default?alt=rss", True),
+    ("Moi Celeste", bing('site:moiceleste.com'), True),
 ]
 
 MAX_AGE_DAYS = 10       # se guardan las noticias de los últimos 10 días
@@ -145,7 +150,7 @@ def fetch_feed(name, url, celta_only):
             continue
         if not celta_only and "celta" not in strip_accents((title + " " + desc).lower()):
             continue
-        source = child_text(it, "source") or (name if name != "Bing" else domain(url))
+        source = name if celta_only else (child_text(it, "source") or domain(url))
         ts = parse_date(child_text(it, "pubdate", "published", "updated", "date")) or time.time()
         out.append({"title": title, "url": url, "source": source, "ts": ts,
                     "team": team_of(title + " " + desc)})
