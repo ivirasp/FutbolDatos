@@ -15,14 +15,14 @@
     {
       "rank": "2",
       "team": "Real Madrid",
-      "points": "41",
+      "points": "43",
       "played": "18",
-      "won": "13",
-      "drawn": "2",
+      "won": "14",
+      "drawn": "1",
       "lost": "3",
-      "gf": "44",
+      "gf": "45",
       "ga": "14",
-      "dg": "+30"
+      "dg": "+31"
     },
     {
       "rank": "3",
@@ -147,14 +147,14 @@
     {
       "rank": "13",
       "team": "RC Deportivo",
-      "points": "20",
+      "points": "19",
       "played": "17",
       "won": "4",
-      "drawn": "8",
-      "lost": "5",
+      "drawn": "7",
+      "lost": "6",
       "gf": "20",
-      "ga": "24",
-      "dg": "-4"
+      "ga": "25",
+      "dg": "-5"
     },
     {
       "rank": "14",
