@@ -1,9 +1,9 @@
 {
   "date": "20-12-2026",
   "fetched": true,
-  "updated": "2026-12-20T19:25:56Z",
-  "updated_ts": 1797794756.326948,
-  "requests_remaining": 77,
+  "updated": "2026-12-20T19:31:07Z",
+  "updated_ts": 1797795067.914623,
+  "requests_remaining": 76,
   "matches": [
     {
       "home_st": "Rayo Vallecano",
@@ -85,7 +85,7 @@
       "home_api": "Getafe",
       "away_api": "Levante",
       "score": "1 - 0",
-      "status": "2H",
+      "status": "FT",
       "minute": 90,
       "ht_since": null
     },
