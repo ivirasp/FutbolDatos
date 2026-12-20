@@ -1,94 +1,9 @@
 {
-  "date": "19-12-2026",
-  "fetched": true,
-  "updated": "2026-12-19T19:01:44Z",
-  "updated_ts": 1797706904.299891,
+  "date": "20-12-2026",
+  "fetched": false,
+  "updated": "2026-12-20T00:51:45Z",
+  "updated_ts": 1797727905.619656,
   "requests_remaining": 99,
-  "matches": [
-    {
-      "home_st": "Sevilla",
-      "away_st": "Racing",
-      "base": {
-        "home": 16,
-        "away": 16
-      },
-      "id": 1570501,
-      "competition": "LALIGA",
-      "round": "Regular Season - 17",
-      "date": "19-12-2026",
-      "kickoff_ts": 1797685200,
-      "home": "Sevilla",
-      "away": "Racing de Santander",
-      "home_api": "Sevilla",
-      "away_api": "Racing Santander",
-      "score": "4 - 0",
-      "status": "FT",
-      "minute": 90,
-      "ht_since": null
-    },
-    {
-      "home_st": "Valencia",
-      "away_st": "Espanyol",
-      "base": {
-        "home": 16,
-        "away": 16
-      },
-      "id": 1570502,
-      "competition": "LALIGA",
-      "round": "Regular Season - 17",
-      "date": "19-12-2026",
-      "kickoff_ts": 1797693300,
-      "home": "Valencia CF",
-      "away": "Espanyol",
-      "home_api": "Valencia",
-      "away_api": "Espanyol",
-      "score": "vs",
-      "status": "NS",
-      "minute": null,
-      "ht_since": null
-    },
-    {
-      "home_st": "Osasuna",
-      "away_st": "Villarreal",
-      "base": {
-        "home": 16,
-        "away": 16
-      },
-      "id": 1570499,
-      "competition": "LALIGA",
-      "round": "Regular Season - 17",
-      "date": "19-12-2026",
-      "kickoff_ts": 1797701400,
-      "home": "Osasuna",
-      "away": "Villarreal",
-      "home_api": "Osasuna",
-      "away_api": "Villarreal",
-      "score": "vs",
-      "status": "NS",
-      "minute": null,
-      "ht_since": null
-    },
-    {
-      "home_st": "FC Barcelona",
-      "away_st": "Real Sociedad",
-      "base": {
-        "home": 17,
-        "away": 17
-      },
-      "id": 1570495,
-      "competition": "LALIGA",
-      "round": "Regular Season - 17",
-      "date": "19-12-2026",
-      "kickoff_ts": 1797710400,
-      "home": "FC Barcelona",
-      "away": "Real Sociedad",
-      "home_api": "Barcelona",
-      "away_api": "Real Sociedad",
-      "score": "vs",
-      "status": "NS",
-      "minute": null,
-      "ht_since": null
-    }
-  ],
+  "matches": [],
   "standings": {}
 }
