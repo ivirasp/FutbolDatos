@@ -1,33 +1,5 @@
 [
   {
-    "title": "Sevilla vs Racing de Santander",
-    "start_ts": 1797685200.0,
-    "time_str": "14:00",
-    "channel": "DAZN LaLiga / DAZN",
-    "competition": "LALIGA"
-  },
-  {
-    "title": "Valencia vs Espanyol",
-    "start_ts": 1797693300.0,
-    "time_str": "16:15",
-    "channel": "M+ LaLiga / M+ LaLiga 3",
-    "competition": "LALIGA"
-  },
-  {
-    "title": "Osasuna vs Villarreal",
-    "start_ts": 1797701400.0,
-    "time_str": "18:30",
-    "channel": "M+ LaLiga / M+ LaLiga 2",
-    "competition": "LALIGA"
-  },
-  {
-    "title": "Barcelona vs Real Sociedad",
-    "start_ts": 1797710400.0,
-    "time_str": "21:00",
-    "channel": "M+ LaLiga / M+ LaLiga 3 / LaLiga TV Multi 4",
-    "competition": "LALIGA"
-  },
-  {
     "title": "Rayo Vallecano vs Málaga",
     "start_ts": 1797771600.0,
     "time_str": "14:00",
@@ -130,6 +102,13 @@
     "start_ts": 1799006400.0,
     "time_str": "21:00",
     "channel": "M+ LaLiga",
+    "competition": "LALIGA"
+  },
+  {
+    "title": "Betis vs Alavés",
+    "start_ts": 1799092800.0,
+    "time_str": "21:00",
+    "channel": "DAZN LaLiga / DAZN",
     "competition": "LALIGA"
   },
   {
