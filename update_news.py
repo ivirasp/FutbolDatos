@@ -48,6 +48,14 @@ SKIP_DOMAINS = ("msn.com",)  # copias sindicadas de otros medios
 # Webs bloqueadas (poca calidad, caídas o noticias generadas en serie). Para bloquear otra, añádela aquí.
 BLOCKED_DOMAINS = (
     "nuevaradio.org",
+    # Apuestas y comerciales
+    "betbrothers.es", "selectra.es",
+    # Copias y webs de relleno
+    "headtopics.com", "razonysaber.com", "atlas-news.com", "elnuevoobservador.com", "diarioversionfinal.com",
+    "espaciodiario.com", "agentelibredigital.com", "elperiodico.digital",
+    # Latinoamérica (suelen hablar de su liga)
+    "lanacion.com.ar", "r24n.com", "uruguayaldia.com.uy", "extra.ec", "cronica.com.mx", "sdpnoticias.com",
+    "ovacion.pe", "elcomercio.pe", "abc.com.py", "tycsports.com",
 )
 DEFAULT_COLOR = "#90A4AE"
 
@@ -73,6 +81,8 @@ CELTA_FEEDS = [
     ("Bing", bing('Celta fichaje'), "celta", False),
     ("Bing", bing('"Celta Fortuna"'), "fortuna", False),
     ("Bing", bing('"Celta B"'), "fortuna", False),
+    # Web oficial del club (sección Actualidad)
+    ("RC Celta", "https://rccelta.es/club/actualidad/feed/", "celta", True),
     # Moi Celeste está en Blogger: feed propio y, de respaldo, lo que Bing tenga de esa web
     ("Moi Celeste", "https://www.moiceleste.com/feeds/posts/default?alt=rss", "celta", True),
     ("Moi Celeste", bing('site:moiceleste.com'), "celta", True),
@@ -165,6 +175,12 @@ def item_image(it):
                     url += "&w=300&h=200&c=7"   # Bing sirve la miniatura al tamaño pedido
                 url = re.sub(r"/s72-c/", "/w400-h260-c/", url)  # Blogger: miniatura de 72 px -> 400 px
                 return url
+    # WordPress (p. ej. rccelta.es): la foto va como <img> dentro del contenido de la noticia
+    for c in it:
+        if local(c.tag) in ("encoded", "description", "summary", "content"):
+            m = re.search(r'<img[^>]+src=["\']([^"\']+)', c.text or "")
+            if m and m.group(1).startswith("http"):
+                return m.group(1)
     return ""
 
 
