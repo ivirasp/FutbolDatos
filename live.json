@@ -1,9 +1,9 @@
 {
   "date": "20-12-2026",
   "fetched": true,
-  "updated": "2026-12-20T21:50:52Z",
-  "updated_ts": 1797803452.264555,
-  "requests_remaining": 55,
+  "updated": "2026-12-20T21:55:54Z",
+  "updated_ts": 1797803754.052115,
+  "requests_remaining": 54,
   "matches": [
     {
       "home_st": "Rayo Vallecano",
@@ -106,7 +106,7 @@
       "home_api": "Deportivo La Coruna",
       "away_api": "Real Madrid",
       "score": "0 - 3",
-      "status": "2H",
+      "status": "FT",
       "minute": 90,
       "ht_since": null
     }
