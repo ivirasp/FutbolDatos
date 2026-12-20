@@ -182,6 +182,18 @@
     },
     {
       "rank": "16",
+      "team": "Getafe",
+      "points": "16",
+      "played": "17",
+      "won": "4",
+      "drawn": "4",
+      "lost": "9",
+      "gf": "9",
+      "ga": "26",
+      "dg": "-17"
+    },
+    {
+      "rank": "17",
       "team": "Celta",
       "points": "14",
       "played": "17",
@@ -193,28 +205,16 @@
       "dg": "-7"
     },
     {
-      "rank": "17",
+      "rank": "18",
       "team": "Levante",
-      "points": "14",
+      "points": "13",
       "played": "17",
       "won": "2",
-      "drawn": "8",
-      "lost": "7",
+      "drawn": "7",
+      "lost": "8",
       "gf": "22",
-      "ga": "30",
-      "dg": "-8"
-    },
-    {
-      "rank": "18",
-      "team": "Getafe",
-      "points": "14",
-      "played": "17",
-      "won": "3",
-      "drawn": "5",
-      "lost": "9",
-      "gf": "8",
-      "ga": "26",
-      "dg": "-18"
+      "ga": "31",
+      "dg": "-9"
     },
     {
       "rank": "19",
@@ -1220,6 +1220,18 @@
     },
     {
       "rank": "10",
+      "team": "Sporting de Gijón",
+      "points": "28",
+      "played": "19",
+      "won": "8",
+      "drawn": "4",
+      "lost": "7",
+      "gf": "19",
+      "ga": "20",
+      "dg": "-1"
+    },
+    {
+      "rank": "11",
       "team": "UD Las Palmas",
       "points": "27",
       "played": "19",
@@ -1231,7 +1243,7 @@
       "dg": "-2"
     },
     {
-      "rank": "11",
+      "rank": "12",
       "team": "Real Oviedo",
       "points": "26",
       "played": "19",
@@ -1243,7 +1255,7 @@
       "dg": "-1"
     },
     {
-      "rank": "12",
+      "rank": "13",
       "team": "CE Sabadell",
       "points": "25",
       "played": "19",
@@ -1253,18 +1265,6 @@
       "gf": "17",
       "ga": "17",
       "dg": "0"
-    },
-    {
-      "rank": "13",
-      "team": "Sporting de Gijón",
-      "points": "25",
-      "played": "18",
-      "won": "7",
-      "drawn": "4",
-      "lost": "7",
-      "gf": "16",
-      "ga": "20",
-      "dg": "-4"
     },
     {
       "rank": "14",
@@ -1280,6 +1280,18 @@
     },
     {
       "rank": "15",
+      "team": "FC Andorra",
+      "points": "23",
+      "played": "19",
+      "won": "7",
+      "drawn": "2",
+      "lost": "10",
+      "gf": "25",
+      "ga": "32",
+      "dg": "-7"
+    },
+    {
+      "rank": "16",
       "team": "CD Eldense",
       "points": "21",
       "played": "18",
@@ -1291,28 +1303,16 @@
       "dg": "-6"
     },
     {
-      "rank": "16",
-      "team": "FC Andorra",
-      "points": "20",
-      "played": "18",
-      "won": "6",
-      "drawn": "2",
-      "lost": "10",
-      "gf": "24",
-      "ga": "32",
-      "dg": "-8"
-    },
-    {
       "rank": "17",
       "team": "CD Leganés",
       "points": "20",
-      "played": "18",
+      "played": "19",
       "won": "5",
       "drawn": "5",
-      "lost": "8",
+      "lost": "9",
       "gf": "20",
-      "ga": "30",
-      "dg": "-10"
+      "ga": "33",
+      "dg": "-13"
     },
     {
       "rank": "18",
@@ -1354,13 +1354,13 @@
       "rank": "21",
       "team": "Cádiz CF",
       "points": "15",
-      "played": "18",
+      "played": "19",
       "won": "3",
       "drawn": "6",
-      "lost": "9",
+      "lost": "10",
       "gf": "26",
-      "ga": "28",
-      "dg": "-2"
+      "ga": "29",
+      "dg": "-3"
     },
     {
       "rank": "22",
