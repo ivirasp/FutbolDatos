@@ -1,9 +1,9 @@
 {
   "date": "20-12-2026",
   "fetched": true,
-  "updated": "2026-12-20T20:25:44Z",
-  "updated_ts": 1797798344.761367,
-  "requests_remaining": 70,
+  "updated": "2026-12-20T20:31:08Z",
+  "updated_ts": 1797798668.657898,
+  "requests_remaining": 69,
   "matches": [
     {
       "home_st": "Rayo Vallecano",
@@ -107,7 +107,7 @@
       "away_api": "Real Madrid",
       "score": "0 - 1",
       "status": "1H",
-      "minute": 25,
+      "minute": 31,
       "ht_since": null
     }
   ],
