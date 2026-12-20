@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-20T12:05:33+00:00",
- "updated_ts": 1797768333,
+ "updated": "2026-12-20T12:06:53+00:00",
+ "updated_ts": 1797768412,
  "stories": [
   {
-   "id": "df5de56e4809",
+   "id": "5ff8edee04de",
    "title": "Ranking MoiCeleste | El imparable Radu",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-7838788934442878375",
+   "url": "http://www.moiceleste.com/2026/12/ranking-moiceleste-el-imparable-radu.html",
    "source": "Moi Celeste",
    "ts": 1797764400.0,
    "team": "celta",
    "related": []
   },
   {
-   "id": "c80825dbcd99",
+   "id": "c56836170c56",
    "title": "Previa | El Celta busca alivio antes de las vacaciones",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-1572612225288572378",
+   "url": "http://www.moiceleste.com/2026/12/previa-el-celta-busca-alivio-antes-de.html",
    "source": "Moi Celeste",
    "ts": 1797757200.0,
    "team": "celta",
    "related": []
   },
   {
-   "id": "11a5a978751c",
+   "id": "27adc618460c",
    "title": "Radu, el mejor del Celta ante el Espanyol",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-6087163895549885006",
+   "url": "http://www.moiceleste.com/2026/12/radu-el-mejor-del-celta-ante-el-espanyol.html",
    "source": "Moi Celeste",
    "ts": 1797750000.0,
    "team": "celta",
@@ -36,7 +36,14 @@
    "source": "Europa Press",
    "ts": 1797736500.0,
    "team": "celta",
-   "related": []
+   "related": [
+    {
+     "title": "Celta-Atlético de Madrid: Alineaciones probables, previa, estadísticas y cómo ver por TV (16:15)",
+     "url": "https://www.eurosport.es/futbol/la-liga/2026-2027/celta-atletico-de-madrid-alineaciones-probables-previa-estadisticas-horario-donde-ver-tv-online_sto23365996/story.shtml",
+     "source": "Eurosport",
+     "ts": 1797725460.0
+    }
+   ]
   },
   {
    "id": "a4486e24cb9f",
@@ -109,6 +116,15 @@
    "related": []
   },
   {
+   "id": "e7a5cceb8a6e",
+   "title": "Última hora: Mercado de Fichajes y rumores del Celta - Invierno 2025/26 - LaLiga",
+   "url": "https://www.futbolfantasy.com/laliga/equipos/celta/mercado-fichajes/invierno-2026",
+   "source": "FútbolFantasy",
+   "ts": 1797723780.0,
+   "team": "celta",
+   "related": []
+  },
+  {
    "id": "849a700228a0",
    "title": "Celta vs Atlético de Madrid en vivo: canales, streaming y horarios de LaLiga 2026/27 para México, Latinoamérica y USA",
    "url": "https://www.dazn.com/es-MX/news/f%C3%BAtbol/celta-vs-atletico-de-madrid-vivo-canales-streaming-horarios-laliga/13p380dnxsq111uwfb07khhdq5",
@@ -118,18 +134,18 @@
    "related": []
   },
   {
-   "id": "24534f0eab5d",
+   "id": "0edef414a82f",
    "title": "Eduardo Coudet, nuevo entrenador del Elche",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-2127232325563823895",
+   "url": "http://www.moiceleste.com/2026/12/eduardo-coudet-nuevo-entrenador-del.html",
    "source": "Moi Celeste",
    "ts": 1797717600.0,
    "team": "celta",
    "related": []
   },
   {
-   "id": "242d3e5a0c0a",
+   "id": "56cb504946ce",
    "title": "Previa | As Celtas sueñan con hacer historia ante el Granada",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-5627269683042779245",
+   "url": "http://www.moiceleste.com/2026/12/previa-as-celtas-suenan-con-hacer.html",
    "source": "Moi Celeste",
    "ts": 1797712200.0,
    "team": "celta",
@@ -145,27 +161,27 @@
    "related": []
   },
   {
-   "id": "c4724a37ad12",
+   "id": "c4d4f87e26dd",
    "title": "Fredi Álvarez dice que el partido con Eldense es \"tremendamente importante\" para su equipo",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-1307077480745007285",
+   "url": "http://www.moiceleste.com/2026/12/fredi-alvarez-dice-que-el-partido-con.html",
    "source": "Moi Celeste",
    "ts": 1797707700.0,
    "team": "fortuna",
    "related": []
   },
   {
-   "id": "634ed2728a79",
+   "id": "7b4cc9053189",
    "title": "El Celta y La Iguana Club se unen en una colección que rinde homenaje a la cultura musical de Vigo",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-1618441432286540565",
+   "url": "http://www.moiceleste.com/2026/12/el-celta-y-la-iguana-club-se-unen-en.html",
    "source": "Moi Celeste",
    "ts": 1797705000.0,
    "team": "celta",
    "related": []
   },
   {
-   "id": "baa4bc19a3e4",
+   "id": "057e684ea4e9",
    "title": "Martínez Munuera, árbitro talismán para Celta y Atlético, arbitrará mañana en Balaídos",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-5948330618671560472",
+   "url": "http://www.moiceleste.com/2026/12/martinez-munuera-arbitro-talisman-para.html",
    "source": "Moi Celeste",
    "ts": 1797701400.0,
    "team": "celta",
@@ -206,9 +222,9 @@
    ]
   },
   {
-   "id": "6c020bd564c2",
+   "id": "4f00d7433d2f",
    "title": "Claudio Giráldez: \"Trabajo igual que cuando ganaba\"",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-68339277847753155",
+   "url": "http://www.moiceleste.com/2026/12/claudio-giraldez-trabajo-igual-que.html",
    "source": "Moi Celeste",
    "ts": 1797696900.0,
    "team": "celta",
@@ -224,36 +240,36 @@
    "related": []
   },
   {
-   "id": "dc990f13e24c",
+   "id": "7a03440f8e40",
    "title": "Un nuevo salto en la fulgurante carrera de Aldrine Kibet",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-4604934243573170679",
+   "url": "http://www.moiceleste.com/2026/12/un-nuevo-salto-en-la-fulgurante-carrera.html",
    "source": "Moi Celeste",
    "ts": 1797692400.0,
    "team": "celta",
    "related": []
   },
   {
-   "id": "b576c12318c9",
+   "id": "c586b8cd64e2",
    "title": "Claudio Giráldez explica la baja de Borja Iglesias",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-4994469844856124360",
+   "url": "http://www.moiceleste.com/2026/12/claudio-giraldez-explica-la-baja-de.html",
    "source": "Moi Celeste",
    "ts": 1797688800.0,
    "team": "celta",
    "related": []
   },
   {
-   "id": "caef45382223",
+   "id": "dda9202ba744",
    "title": "Oficial | El As Celtas - Granada de Copa se jugará mañana a las 12:00",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-6314130815703921135",
+   "url": "http://www.moiceleste.com/2026/12/oficial-el-as-celtas-granada-de-copa-se.html",
    "source": "Moi Celeste",
    "ts": 1797687000.0,
    "team": "celta",
    "related": []
   },
   {
-   "id": "ff60d50136aa",
+   "id": "3fa3cf167693",
    "title": "Aldrine Kibet entra en una convocatoria de la que vuelve a caerse Borja Iglesias",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-8916501577328500912",
+   "url": "http://www.moiceleste.com/2026/12/aldrine-kibet-entra-en-una-convocatoria.html",
    "source": "Moi Celeste",
    "ts": 1797685200.0,
    "team": "celta",
@@ -269,9 +285,9 @@
    "related": []
   },
   {
-   "id": "64f854c0e820",
+   "id": "efdf2683abd4",
    "title": "Directo | Rueda de prensa de Claudio Giráldez antes del Celta - Atlético de Madrid",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-6234202818810233575",
+   "url": "http://www.moiceleste.com/2026/12/directo-rueda-de-prensa-de-claudio_01168086552.html",
    "source": "Moi Celeste",
    "ts": 1797682500.0,
    "team": "celta",
@@ -287,18 +303,18 @@
    "related": []
   },
   {
-   "id": "a6667eeda9ce",
+   "id": "4b7710f4b8f0",
    "title": "Ofrecen a Romelu Lukaku al Celta",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-9195057498538578080",
+   "url": "http://www.moiceleste.com/2026/12/ofrecen-romelu-lukaku-al-celta.html",
    "source": "Moi Celeste",
    "ts": 1797678000.0,
    "team": "celta",
    "related": []
   },
   {
-   "id": "c0588226c7bb",
+   "id": "ee21b8f239f0",
    "title": "Calma en la renovación de Javi Rueda",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-6733739220317835881",
+   "url": "http://www.moiceleste.com/2026/12/calma-en-la-renovacion-de-javi-rueda.html",
    "source": "Moi Celeste",
    "ts": 1797670800.0,
    "team": "celta",
@@ -333,9 +349,9 @@
    ]
   },
   {
-   "id": "d19bc85694e6",
+   "id": "414fe5e89e3f",
    "title": "El partido de As Celtas sigue pendiente de Diane",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-6907737317199212493",
+   "url": "http://www.moiceleste.com/2026/12/el-partido-de-as-celtas-sigue-pendiente.html",
    "source": "Moi Celeste",
    "ts": 1797663600.0,
    "team": "celta",
@@ -369,36 +385,36 @@
    "related": []
   },
   {
-   "id": "32d61775419c",
+   "id": "f044f18b2afd",
    "title": "Sergio Carreira, a un partido de su centenario como jugador del Celta",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-8221015415010853113",
+   "url": "http://www.moiceleste.com/2026/12/sergio-carreira-un-partido-de-su.html",
    "source": "Moi Celeste",
    "ts": 1797624000.0,
    "team": "celta",
    "related": []
   },
   {
-   "id": "46ced8c66014",
+   "id": "d734b7d9623d",
    "title": "El Celta ofrece una renovación a la baja a Miguel Román",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-1543178947108931902",
+   "url": "http://www.moiceleste.com/2026/12/el-celta-ofrece-una-renovacion-la-baja.html",
    "source": "Moi Celeste",
    "ts": 1797618600.0,
    "team": "celta",
    "related": []
   },
   {
-   "id": "32b48f9290fe",
+   "id": "be2d891d8961",
    "title": "En peligro el partido de Copa de As Celtas ante el Granada",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-1351602703396245542",
+   "url": "http://www.moiceleste.com/2026/12/en-peligro-el-partido-de-copa-de-as.html",
    "source": "Moi Celeste",
    "ts": 1797615000.0,
    "team": "celta",
    "related": []
   },
   {
-   "id": "cc807afbff50",
+   "id": "a56d8153113c",
    "title": "Julián Álvarez, casi descartado para medirse al Celta",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-4825833619708831404",
+   "url": "http://www.moiceleste.com/2026/12/julian-alvarez-casi-descartado-para.html",
    "source": "Moi Celeste",
    "ts": 1797611400.0,
    "team": "celta",
@@ -414,9 +430,9 @@
    "related": []
   },
   {
-   "id": "69fbc54a2739",
+   "id": "9240fcde60fe",
    "title": "Berizzo será el nuevo entrenador de Newell's Old Boys",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-7020434533137274628",
+   "url": "http://www.moiceleste.com/2026/12/berizzo-sera-el-nuevo-entrenador-de.html",
    "source": "Moi Celeste",
    "ts": 1797606000.0,
    "team": "celta",
@@ -432,9 +448,9 @@
    "related": []
   },
   {
-   "id": "4988e19fd5b2",
+   "id": "376696d124ac",
    "title": "Horario y cómo ver el Atlético - Celta por televisión",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-5042229848558962291",
+   "url": "http://www.moiceleste.com/2026/12/horario-y-como-ver-el-atletico-celta.html",
    "source": "Moi Celeste",
    "ts": 1797598800.0,
    "team": "celta",
@@ -450,9 +466,9 @@
    "related": []
   },
   {
-   "id": "8831f698cafa",
+   "id": "2e437084ec9f",
    "title": "Arnau Ortiz, objetivo del Celta a largo plazo",
-   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-2577298696745901509",
+   "url": "http://www.moiceleste.com/2026/12/arnau-ortiz-objetivo-del-celta-largo.html",
    "source": "Moi Celeste",
    "ts": 1797591600.0,
    "team": "celta",
