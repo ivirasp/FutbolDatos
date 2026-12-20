@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-20T12:04:44+00:00",
- "updated_ts": 1797768284,
+ "updated": "2026-12-20T12:05:33+00:00",
+ "updated_ts": 1797768333,
  "stories": [
+  {
+   "id": "df5de56e4809",
+   "title": "Ranking MoiCeleste | El imparable Radu",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-7838788934442878375",
+   "source": "Moi Celeste",
+   "ts": 1797764400.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "c80825dbcd99",
+   "title": "Previa | El Celta busca alivio antes de las vacaciones",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-1572612225288572378",
+   "source": "Moi Celeste",
+   "ts": 1797757200.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "11a5a978751c",
+   "title": "Radu, el mejor del Celta ante el Espanyol",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-6087163895549885006",
+   "source": "Moi Celeste",
+   "ts": 1797750000.0,
+   "team": "celta",
+   "related": []
+  },
   {
    "id": "8fd588b9ff51",
    "title": "Celta de Vigo - Atlético de Madrid, en directo hoy: estadísticas previas y alineaciones probables",
@@ -12,13 +39,29 @@
    "related": []
   },
   {
+   "id": "a4486e24cb9f",
+   "title": "Arnau Ortiz llega a Balaídos tras su póker en la Copa ante un Celta que solo ha ganado dos partidos de Liga",
+   "url": "https://www.elgoldigital.com/futbol/atletico-de-madrid/celta-atletico-previa-arnau-ortiz-balaidos-jornada-17/",
+   "source": "ElGolDigital",
+   "ts": 1797732840.0,
+   "team": "celta",
+   "related": []
+  },
+  {
    "id": "a15a89e82be0",
    "title": "A qué hora es el Celta – Atlético de Madrid: horario y canal de televisión para ver en directo y en streaming gratis el partido de la Liga",
    "url": "https://okdiario.com/deportes/celta-atletico-madrid-horario-canal-television-ver-directo-streaming-gratis-partido-liga-video-21424478",
    "source": "Okdiario",
    "ts": 1797730920.0,
    "team": "celta",
-   "related": []
+   "related": [
+    {
+     "title": "Celta - Atlético de Madrid: horario y dónde ver en televisión y online en directo el partido de LaLiga hoy",
+     "url": "https://www.abc.es/deportes/atletico-madrid/celta-atletico-madrid-horario-ver-television-online-20261220060000-nt.html",
+     "source": "ABC",
+     "ts": 1797714000.0
+    }
+   ]
   },
   {
    "id": "3f7cd0c77474",
@@ -26,6 +69,42 @@
    "url": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261220/1004265177/posible-once-atletico-madrid-celta-vigo.html",
    "source": "Mundo Deportivo",
    "ts": 1797730380.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "2ed213a3ed98",
+   "title": "Pronóstico Celta vs Atlético: Balaídos recibe al mejor Atlético, el que juega fuera",
+   "url": "https://betbrothers.es/pronosticos-deportivos/celta-atletico-madrid-laliga-20-12-2026/",
+   "source": "betbrothers.es",
+   "ts": 1797730080.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "66efebfba033",
+   "title": "LaLiga FC Futures: Real Betis - RC Celta de Vigo",
+   "url": "https://www.mundodeportivo.com/guia-tv/programa/laliga-fc-futures-real-betis-rc-celta-de-vigo-replay",
+   "source": "Mundo Deportivo",
+   "ts": 1797728760.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "5546f9662171",
+   "title": "Celta – Atlético de Madrid: dos malas rachas buscan un buen resultado | OneFootball",
+   "url": "https://onefootball.com/es/noticias/celta-atletico-de-madrid-dos-malas-rachas-buscan-un-buen-resultado-43995164",
+   "source": "OneFootball",
+   "ts": 1797726300.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "678e4c498bb2",
+   "title": "El Atleti busca recuperar el rumbo en Liga ante un Celta en apuros",
+   "url": "https://nekodeportes.com/el-atleti-busca-recuperar-el-rumbo-en-liga-ante-un-celta-en-apuros/",
+   "source": "nekodeportes",
+   "ts": 1797724800.0,
    "team": "celta",
    "related": []
   },
@@ -39,12 +118,57 @@
    "related": []
   },
   {
+   "id": "24534f0eab5d",
+   "title": "Eduardo Coudet, nuevo entrenador del Elche",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-2127232325563823895",
+   "source": "Moi Celeste",
+   "ts": 1797717600.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "242d3e5a0c0a",
+   "title": "Previa | As Celtas sueñan con hacer historia ante el Granada",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-5627269683042779245",
+   "source": "Moi Celeste",
+   "ts": 1797712200.0,
+   "team": "celta",
+   "related": []
+  },
+  {
    "id": "915a252ab1f9",
    "title": "Resúmenes LaLiga HyperMotion: RC Celta Fortuna - CD Eldense",
    "url": "https://www.mundodeportivo.com/guia-tv/programa/resumenes-laliga-hypermotion-rc-celta-fortuna-cd-eldense-replay",
    "source": "Mundo Deportivo",
    "ts": 1797708720.0,
    "team": "fortuna",
+   "related": []
+  },
+  {
+   "id": "c4724a37ad12",
+   "title": "Fredi Álvarez dice que el partido con Eldense es \"tremendamente importante\" para su equipo",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-1307077480745007285",
+   "source": "Moi Celeste",
+   "ts": 1797707700.0,
+   "team": "fortuna",
+   "related": []
+  },
+  {
+   "id": "634ed2728a79",
+   "title": "El Celta y La Iguana Club se unen en una colección que rinde homenaje a la cultura musical de Vigo",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-1618441432286540565",
+   "source": "Moi Celeste",
+   "ts": 1797705000.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "baa4bc19a3e4",
+   "title": "Martínez Munuera, árbitro talismán para Celta y Atlético, arbitrará mañana en Balaídos",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-5948330618671560472",
+   "source": "Moi Celeste",
+   "ts": 1797701400.0,
+   "team": "celta",
    "related": []
   },
   {
@@ -66,8 +190,92 @@
      "url": "https://www.lavanguardia.com/deportes/futbol/20261220/24695/horario-partido-ca-celta-atletico-de-madrid-ctx.html",
      "source": "La Vanguardia",
      "ts": 1797700500.0
+    },
+    {
+     "title": "Celta - Atlético de Madrid de LaLiga, en directo: última hora, goles y resultado de la jornada 17",
+     "url": "https://www.20minutos.es/deportes/futbol/celta-atletico-madrid-laliga-directo-ultima-hora-goles-resultado-jornada-17_7075564_6.html",
+     "source": "20 minutos",
+     "ts": 1797704100.0
+    },
+    {
+     "title": "Celta de Vigo vs. Atlético de Madrid: fecha, hora y dónde seguir en directo la jornada 17 de LaLiga",
+     "url": "https://teleceuta.com/celta-de-vigo-vs-atletico-de-madrid-fecha-hora-y-donde-seguir-en-directo-la-jornada-17-de-laliga/",
+     "source": "teleceuta",
+     "ts": 1797728100.0
     }
    ]
+  },
+  {
+   "id": "6c020bd564c2",
+   "title": "Claudio Giráldez: \"Trabajo igual que cuando ganaba\"",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-68339277847753155",
+   "source": "Moi Celeste",
+   "ts": 1797696900.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "46c1f382d5c7",
+   "title": "El Celta afila la espada contra un escudo mellado",
+   "url": "https://www.farodevigo.es/celta-de-vigo/2026/12/20/celta-afila-espada-escudo-mellado-137673344.html",
+   "source": "Faro de Vigo",
+   "ts": 1797696000.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "dc990f13e24c",
+   "title": "Un nuevo salto en la fulgurante carrera de Aldrine Kibet",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-4604934243573170679",
+   "source": "Moi Celeste",
+   "ts": 1797692400.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "b576c12318c9",
+   "title": "Claudio Giráldez explica la baja de Borja Iglesias",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-4994469844856124360",
+   "source": "Moi Celeste",
+   "ts": 1797688800.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "caef45382223",
+   "title": "Oficial | El As Celtas - Granada de Copa se jugará mañana a las 12:00",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-6314130815703921135",
+   "source": "Moi Celeste",
+   "ts": 1797687000.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "ff60d50136aa",
+   "title": "Aldrine Kibet entra en una convocatoria de la que vuelve a caerse Borja Iglesias",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-8916501577328500912",
+   "source": "Moi Celeste",
+   "ts": 1797685200.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "688535d1edf0",
+   "title": "El Celta afronta el duelo ante el Atleti sin Borja Iglesias y con la novedad de Kibet",
+   "url": "https://www.farodevigo.es/videos/celta-de-vigo/2026/12/19/celta-vigo-atletico-madrid-previa-137673466.html",
+   "source": "Faro de Vigo",
+   "ts": 1797683400.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "64f854c0e820",
+   "title": "Directo | Rueda de prensa de Claudio Giráldez antes del Celta - Atlético de Madrid",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-6234202818810233575",
+   "source": "Moi Celeste",
+   "ts": 1797682500.0,
+   "team": "celta",
+   "related": []
   },
   {
    "id": "a1beb53a9982",
@@ -76,6 +284,24 @@
    "source": "rcdm.es",
    "ts": 1797681480.0,
    "team": "fortuna",
+   "related": []
+  },
+  {
+   "id": "a6667eeda9ce",
+   "title": "Ofrecen a Romelu Lukaku al Celta",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-9195057498538578080",
+   "source": "Moi Celeste",
+   "ts": 1797678000.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "c0588226c7bb",
+   "title": "Calma en la renovación de Javi Rueda",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-6733739220317835881",
+   "source": "Moi Celeste",
+   "ts": 1797670800.0,
+   "team": "celta",
    "related": []
   },
   {
@@ -107,11 +333,137 @@
    ]
   },
   {
+   "id": "d19bc85694e6",
+   "title": "El partido de As Celtas sigue pendiente de Diane",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-6907737317199212493",
+   "source": "Moi Celeste",
+   "ts": 1797663600.0,
+   "team": "celta",
+   "related": []
+  },
+  {
    "id": "fbdbec7d6368",
    "title": "Claudio Giráldez, entrenador del Celta de Vigo: \"Me siento el máximo responsable de que no estemos encontrando los resultados y quiero que así todo el mundo lo sienta\"",
    "url": "https://www.estadiodeportivo.com/futbol/celta/claudio-giraldez-entrenador-del-celta-de-vigo-me-siento-el-maximo-responsable-de-que-no-estemos-encontrando-los-resultados-y-quiero-que-asi-todo-el-mundo-lo-sienta-20261219-552628.html",
    "source": "Estadio Deportivo",
    "ts": 1797661800.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "e4cfb00a6ad7",
+   "title": "El sueldo de nueve millones que aleja a Lukaku del Celta",
+   "url": "https://www.democrata.es/deportes/el-sueldo-de-nueve-millones-que-aleja-a-lukaku-del-celta/",
+   "source": "Demócrata",
+   "ts": 1797655140.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "fbcfbedab38c",
+   "title": "¿Bombazo en el mercado de fichajes? El Celta podría ir a por Romelu Lukaku",
+   "url": "https://www.mundiario.com/deportes/celta-vigo-protagonizara-bombazo-mercado-fichajes/20261219052301459374.html",
+   "source": "Mundiario",
+   "ts": 1797629040.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "32d61775419c",
+   "title": "Sergio Carreira, a un partido de su centenario como jugador del Celta",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-8221015415010853113",
+   "source": "Moi Celeste",
+   "ts": 1797624000.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "46ced8c66014",
+   "title": "El Celta ofrece una renovación a la baja a Miguel Román",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-1543178947108931902",
+   "source": "Moi Celeste",
+   "ts": 1797618600.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "32b48f9290fe",
+   "title": "En peligro el partido de Copa de As Celtas ante el Granada",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-1351602703396245542",
+   "source": "Moi Celeste",
+   "ts": 1797615000.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "cc807afbff50",
+   "title": "Julián Álvarez, casi descartado para medirse al Celta",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-4825833619708831404",
+   "source": "Moi Celeste",
+   "ts": 1797611400.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "c69130e3d16f",
+   "title": "El Celta ya ha tomado una decisión sobre el ofrecimiento del fichaje de Lukaku",
+   "url": "https://www.analiticafantasy.com/noticias/el-celta-ya-ha-tomado-una-decision-sobre-el-ofrecimiento-del-fichaje-de-lukaku",
+   "source": "analiticafantasy.com",
+   "ts": 1797609600.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "69fbc54a2739",
+   "title": "Berizzo será el nuevo entrenador de Newell's Old Boys",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-7020434533137274628",
+   "source": "Moi Celeste",
+   "ts": 1797606000.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "5b805c2b3fe9",
+   "title": "Locura en el mercado invernal: Romelu Lukaku, ofrecido al Celta",
+   "url": "https://www.estadiodeportivo.com/futbol/celta/locura-en-el-mercado-invernal-romelu-lukaku-ofrecido-al-celta-20261218-552611.html",
+   "source": "Estadio Deportivo",
+   "ts": 1797604620.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "4988e19fd5b2",
+   "title": "Horario y cómo ver el Atlético - Celta por televisión",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-5042229848558962291",
+   "source": "Moi Celeste",
+   "ts": 1797598800.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "9ccf8db52e75",
+   "title": "Lukaku, ofrecido al Celta",
+   "url": "https://as.com/futbol/primera/lukaku-ofrecido-al-celta-f202612-n/",
+   "source": "Diario AS",
+   "ts": 1797597120.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "8831f698cafa",
+   "title": "Arnau Ortiz, objetivo del Celta a largo plazo",
+   "url": "tag:blogger.com,1999:blog-5941147468618313677.post-2577298696745901509",
+   "source": "Moi Celeste",
+   "ts": 1797591600.0,
+   "team": "celta",
+   "related": []
+  },
+  {
+   "id": "58003ead2707",
+   "title": "El Celta, en caída libre...menos en su valoración: su columna vertebral se revaloriza; sus fichajes no",
+   "url": "https://www.galiciapress.es/articulo/deportes/2026-12-17/6135974-celta-caida-libremenos-valoracion-columna-vertebral-revaloriza-fichajes-no",
+   "source": "Galiciapress",
+   "ts": 1797482040.0,
    "team": "celta",
    "related": []
   },
@@ -122,6 +474,15 @@
    "source": "MARCA",
    "ts": 1797477240.0,
    "team": "fortuna",
+   "related": []
+  },
+  {
+   "id": "813f9e942641",
+   "title": "Los fichajes del Celta, lejos de la expectativas",
+   "url": "https://www.farodevigo.es/celta-de-vigo/2026/12/16/fichajes-celta-lejos-expectativas-137553746.html",
+   "source": "Faro de Vigo",
+   "ts": 1797410280.0,
+   "team": "celta",
    "related": []
   },
   {
@@ -174,7 +535,48 @@
    "source": "elDiario.es",
    "ts": 1797138480.0,
    "team": "fortuna",
+   "related": [
+    {
+     "title": "El Celta Fortuna regala dos puntos en Las Palmas",
+     "url": "https://www.atlantico.net/celtismo/celta-fortuna-regala-puntos-palmas_1_20261213-4529535.html",
+     "source": "Atlántico",
+     "ts": 1797121320.0
+    }
+   ]
+  },
+  {
+   "id": "a6e307785462",
+   "title": "Ángel Arcos firma una obra de arte en Gran Canaria | UD Las Palmas 1-1 Celta Fortuna",
+   "url": "https://xornalgalicia.com/agenda/angel-arcos-firma-una-obra-de-arte-en-gran-canaria-ud-las-palmas-1-1-celta-fortuna",
+   "source": "Xornal Galicia",
+   "ts": 1797128280.0,
+   "team": "fortuna",
    "related": []
+  },
+  {
+   "id": "68e4afd6e3d2",
+   "title": "Jefté rescata un punto 'in extremis' para Las Palmas frente a un valiente Celta Fortuna",
+   "url": "https://www.cope.es/programas/tiempo-de-juego/noticias/jefte-rescata-punto-in-extremis-palmas-frente-valiente-celta-fortuna-20261212_3492879.html",
+   "source": "COPE",
+   "ts": 1797086460.0,
+   "team": "fortuna",
+   "related": []
+  },
+  {
+   "id": "21bd6a64c323",
+   "title": "UD Las Palmas – Celta Fortuna: horario y dónde ver hoy por TV el partido de fútbol de LaLiga Hypermotion",
+   "url": "https://www.lavanguardia.com/deportes/futbol/20261212/25423/horario-partido-ca-ud-las-palmas-celta-fortuna-ctx.html",
+   "source": "La Vanguardia",
+   "ts": 1797026400.0,
+   "team": "fortuna",
+   "related": [
+    {
+     "title": "UD Las Palmas - Celta Fortuna: fecha, horario y dónde ver el partido por TV y en streaming",
+     "url": "https://www.laprovincia.es/ud-las-palmas/2026/12/12/ud-palmas-celta-b-fecha-dv-137273624.html",
+     "source": "La Provincia - Diario de Las Palmas",
+     "ts": 1797030060.0
+    }
+   ]
   },
   {
    "id": "d3555b2c8746",
