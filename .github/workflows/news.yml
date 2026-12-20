@@ -1,4 +1,4 @@
-name: Noticias Celta
+name: Noticias
 on:
   schedule:
     # Cada 15 min de 06:00 a 00:59 (hora de España, invierno). Por la noche, cada hora.
@@ -11,13 +11,13 @@ permissions:
   contents: write
 
 concurrency:
-  group: noticias-celta
+  group: noticias
   cancel-in-progress: false
 
 jobs:
   news:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
 
@@ -30,17 +30,25 @@ jobs:
       - name: Instalar librerías
         run: pip install -r requirements.txt
 
-      - name: Buscar noticias
-        run: python update_news.py
-
-      - name: Guardar cambios
+      # Las noticias viven en la rama 'noticias', que se sobrescribe en cada ejecución (sin historial)
+      - name: Traer las noticias anteriores
         run: |
-          git config --global user.name 'github-actions[bot]'
-          git config --global user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add news.json 2>/dev/null || exit 0
-          git commit -m "Noticias: $(date -u +%H:%M) UTC" || exit 0
-          for i in 1 2 3; do
-            git pull --rebase && git push && exit 0
-            sleep 5
-          done
-          exit 1
+          mkdir -p noticias
+          if git fetch --depth=1 origin noticias 2>/dev/null; then
+            git archive FETCH_HEAD | tar -x -C noticias
+          fi
+
+      - name: Buscar noticias
+        run: python update_news.py noticias
+
+      - name: Publicar en la rama noticias
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd noticias
+          git init -q -b noticias
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -qm "Noticias: $(date -u +%H:%M) UTC"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" noticias

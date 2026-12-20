@@ -1,0 +1,789 @@
+{
+ "season": "2026-27",
+ "leagues": {
+  "EA": "LALIGA EA SPORTS",
+  "HM": "LALIGA HYPERMOTION"
+ },
+ "teams": [
+  {
+   "id": "celta",
+   "name": "Celta",
+   "short": "Celta",
+   "league": "EA",
+   "query": "Celta de Vigo",
+   "aliases": [
+    "\\bcelta\\b(?! fortuna)(?! b\\b)(?! vigo b\\b)(?! de vigo b\\b)"
+   ],
+   "weak": [],
+   "color": "#8AC3EE"
+  },
+  {
+   "id": "barcelona",
+   "name": "FC Barcelona",
+   "short": "Barça",
+   "league": "EA",
+   "query": "FC Barcelona",
+   "aliases": [
+    "\\bbarcelona\\b",
+    "\\bbarca\\b"
+   ],
+   "weak": [],
+   "color": "#A50044"
+  },
+  {
+   "id": "real-madrid",
+   "name": "Real Madrid",
+   "short": "R. Madrid",
+   "league": "EA",
+   "query": "Real Madrid",
+   "aliases": [
+    "\\breal madrid\\b(?! castilla)"
+   ],
+   "weak": [],
+   "color": "#FEBE10"
+  },
+  {
+   "id": "atletico",
+   "name": "Atlético de Madrid",
+   "short": "Atlético",
+   "league": "EA",
+   "query": "Atlético de Madrid",
+   "aliases": [
+    "\\batletico de madrid\\b",
+    "\\batleti\\b",
+    "\\batletico madrid\\b"
+   ],
+   "weak": [
+    "\\batletico\\b"
+   ],
+   "color": "#CB3524"
+  },
+  {
+   "id": "betis",
+   "name": "Real Betis",
+   "short": "Betis",
+   "league": "EA",
+   "query": "Real Betis",
+   "aliases": [
+    "\\bbetis\\b"
+   ],
+   "weak": [],
+   "color": "#00954C"
+  },
+  {
+   "id": "sevilla",
+   "name": "Sevilla FC",
+   "short": "Sevilla",
+   "league": "EA",
+   "query": "Sevilla FC",
+   "aliases": [
+    "\\bsevilla fc\\b"
+   ],
+   "weak": [
+    "\\bsevilla\\b"
+   ],
+   "color": "#D71920"
+  },
+  {
+   "id": "villarreal",
+   "name": "Villarreal",
+   "short": "Villarreal",
+   "league": "EA",
+   "query": "Villarreal CF",
+   "aliases": [
+    "\\bvillarreal\\b"
+   ],
+   "weak": [],
+   "color": "#FFE667"
+  },
+  {
+   "id": "real-sociedad",
+   "name": "Real Sociedad",
+   "short": "R. Sociedad",
+   "league": "EA",
+   "query": "Real Sociedad",
+   "aliases": [
+    "\\breal sociedad\\b(?! b\\b)(?! ii\\b)"
+   ],
+   "weak": [],
+   "color": "#0067B1"
+  },
+  {
+   "id": "athletic",
+   "name": "Athletic Club",
+   "short": "Athletic",
+   "league": "EA",
+   "query": "Athletic Club",
+   "aliases": [
+    "\\bathletic club\\b",
+    "\\bathletic\\b"
+   ],
+   "weak": [],
+   "color": "#EE2523"
+  },
+  {
+   "id": "espanyol",
+   "name": "Espanyol",
+   "short": "Espanyol",
+   "league": "EA",
+   "query": "RCD Espanyol",
+   "aliases": [
+    "\\bespanyol\\b"
+   ],
+   "weak": [],
+   "color": "#007FC8"
+  },
+  {
+   "id": "alaves",
+   "name": "Deportivo Alavés",
+   "short": "Alavés",
+   "league": "EA",
+   "query": "Deportivo Alavés",
+   "aliases": [
+    "\\balaves\\b"
+   ],
+   "weak": [],
+   "color": "#0761AF"
+  },
+  {
+   "id": "racing",
+   "name": "Racing de Santander",
+   "short": "Racing",
+   "league": "EA",
+   "query": "Racing de Santander",
+   "aliases": [
+    "\\bracing de santander\\b",
+    "\\bracing santander\\b",
+    "\\breal racing\\b"
+   ],
+   "weak": [
+    "\\bracing\\b(?! de ferrol)"
+   ],
+   "color": "#00A650"
+  },
+  {
+   "id": "deportivo",
+   "name": "RC Deportivo",
+   "short": "Depor",
+   "league": "EA",
+   "query": "Deportivo de La Coruña",
+   "aliases": [
+    "\\bdeportivo de la coruna\\b",
+    "\\bdeportivo coruna\\b",
+    "\\bdepor\\b",
+    "\\brc deportivo\\b",
+    "\\bdeportivo la coruna\\b"
+   ],
+   "weak": [
+    "\\bdeportivo\\b(?! alaves)"
+   ],
+   "color": "#0055A4"
+  },
+  {
+   "id": "osasuna",
+   "name": "Osasuna",
+   "short": "Osasuna",
+   "league": "EA",
+   "query": "CA Osasuna",
+   "aliases": [
+    "\\bosasuna\\b"
+   ],
+   "weak": [],
+   "color": "#D91A21"
+  },
+  {
+   "id": "rayo",
+   "name": "Rayo Vallecano",
+   "short": "Rayo",
+   "league": "EA",
+   "query": "Rayo Vallecano",
+   "aliases": [
+    "\\brayo vallecano\\b"
+   ],
+   "weak": [
+    "\\brayo\\b"
+   ],
+   "color": "#E53027"
+  },
+  {
+   "id": "valencia",
+   "name": "Valencia CF",
+   "short": "Valencia",
+   "league": "EA",
+   "query": "Valencia CF",
+   "aliases": [
+    "\\bvalencia cf\\b"
+   ],
+   "weak": [
+    "\\bvalencia\\b"
+   ],
+   "color": "#F18E00"
+  },
+  {
+   "id": "levante",
+   "name": "Levante",
+   "short": "Levante",
+   "league": "EA",
+   "query": "Levante UD",
+   "aliases": [
+    "\\blevante\\b"
+   ],
+   "weak": [],
+   "color": "#B4053F"
+  },
+  {
+   "id": "getafe",
+   "name": "Getafe",
+   "short": "Getafe",
+   "league": "EA",
+   "query": "Getafe CF",
+   "aliases": [
+    "\\bgetafe\\b"
+   ],
+   "weak": [],
+   "color": "#005999"
+  },
+  {
+   "id": "elche",
+   "name": "Elche",
+   "short": "Elche",
+   "league": "EA",
+   "query": "Elche CF",
+   "aliases": [
+    "\\belche\\b"
+   ],
+   "weak": [],
+   "color": "#05642C"
+  },
+  {
+   "id": "malaga",
+   "name": "Málaga CF",
+   "short": "Málaga",
+   "league": "EA",
+   "query": "Málaga CF",
+   "aliases": [
+    "\\bmalaga cf\\b"
+   ],
+   "weak": [
+    "\\bmalaga\\b"
+   ],
+   "color": "#0066B3"
+  },
+  {
+   "id": "fortuna",
+   "name": "Celta Fortuna",
+   "short": "Fortuna",
+   "league": "HM",
+   "query": "Celta Fortuna",
+   "aliases": [
+    "\\bcelta fortuna\\b",
+    "\\bcelta b\\b",
+    "\\bfilial (celeste|del celta)\\b",
+    "\\bcelta vigo b\\b",
+    "\\bcelta de vigo b\\b"
+   ],
+   "weak": [],
+   "color": "#4FC3F7"
+  },
+  {
+   "id": "albacete",
+   "name": "Albacete",
+   "short": "Albacete",
+   "league": "HM",
+   "query": "Albacete Balompié",
+   "aliases": [
+    "\\balbacete balompie\\b"
+   ],
+   "weak": [
+    "\\balbacete\\b"
+   ],
+   "color": "#E5E5E5"
+  },
+  {
+   "id": "almeria",
+   "name": "Almería",
+   "short": "Almería",
+   "league": "HM",
+   "query": "UD Almería",
+   "aliases": [
+    "\\bud almeria\\b"
+   ],
+   "weak": [
+    "\\balmeria\\b"
+   ],
+   "color": "#EE1119"
+  },
+  {
+   "id": "andorra",
+   "name": "FC Andorra",
+   "short": "Andorra",
+   "league": "HM",
+   "query": "FC Andorra",
+   "aliases": [
+    "\\bfc andorra\\b"
+   ],
+   "weak": [
+    "\\bandorra\\b"
+   ],
+   "color": "#1B2A6B"
+  },
+  {
+   "id": "burgos",
+   "name": "Burgos CF",
+   "short": "Burgos",
+   "league": "HM",
+   "query": "Burgos CF",
+   "aliases": [
+    "\\bburgos cf\\b"
+   ],
+   "weak": [
+    "\\bburgos\\b"
+   ],
+   "color": "#5A5A5A"
+  },
+  {
+   "id": "cadiz",
+   "name": "Cádiz CF",
+   "short": "Cádiz",
+   "league": "HM",
+   "query": "Cádiz CF",
+   "aliases": [
+    "\\bcadiz cf\\b"
+   ],
+   "weak": [
+    "\\bcadiz\\b"
+   ],
+   "color": "#FFE500"
+  },
+  {
+   "id": "castellon",
+   "name": "CD Castellón",
+   "short": "Castellón",
+   "league": "HM",
+   "query": "CD Castellón",
+   "aliases": [
+    "\\bcd castellon\\b"
+   ],
+   "weak": [
+    "\\bcastellon\\b"
+   ],
+   "color": "#5A5A5A"
+  },
+  {
+   "id": "ceuta",
+   "name": "AD Ceuta",
+   "short": "Ceuta",
+   "league": "HM",
+   "query": "AD Ceuta FC",
+   "aliases": [
+    "\\bad ceuta\\b"
+   ],
+   "weak": [
+    "\\bceuta\\b"
+   ],
+   "color": "#E5E5E5"
+  },
+  {
+   "id": "cordoba",
+   "name": "Córdoba CF",
+   "short": "Córdoba",
+   "league": "HM",
+   "query": "Córdoba CF",
+   "aliases": [
+    "\\bcordoba cf\\b"
+   ],
+   "weak": [
+    "\\bcordoba\\b"
+   ],
+   "color": "#009A44"
+  },
+  {
+   "id": "eibar",
+   "name": "SD Eibar",
+   "short": "Eibar",
+   "league": "HM",
+   "query": "SD Eibar",
+   "aliases": [
+    "\\beibar\\b"
+   ],
+   "weak": [],
+   "color": "#A50044"
+  },
+  {
+   "id": "eldense",
+   "name": "CD Eldense",
+   "short": "Eldense",
+   "league": "HM",
+   "query": "CD Eldense",
+   "aliases": [
+    "\\beldense\\b"
+   ],
+   "weak": [],
+   "color": "#C8102E"
+  },
+  {
+   "id": "girona",
+   "name": "Girona FC",
+   "short": "Girona",
+   "league": "HM",
+   "query": "Girona FC",
+   "aliases": [
+    "\\bgirona fc\\b"
+   ],
+   "weak": [
+    "\\bgirona\\b"
+   ],
+   "color": "#E2001A"
+  },
+  {
+   "id": "granada",
+   "name": "Granada CF",
+   "short": "Granada",
+   "league": "HM",
+   "query": "Granada CF",
+   "aliases": [
+    "\\bgranada cf\\b"
+   ],
+   "weak": [
+    "\\bgranada\\b"
+   ],
+   "color": "#C8102E"
+  },
+  {
+   "id": "las-palmas",
+   "name": "UD Las Palmas",
+   "short": "Las Palmas",
+   "league": "HM",
+   "query": "UD Las Palmas",
+   "aliases": [
+    "\\bud las palmas\\b"
+   ],
+   "weak": [
+    "\\blas palmas\\b"
+   ],
+   "color": "#FFE500"
+  },
+  {
+   "id": "leganes",
+   "name": "CD Leganés",
+   "short": "Leganés",
+   "league": "HM",
+   "query": "CD Leganés",
+   "aliases": [
+    "\\bleganes\\b"
+   ],
+   "weak": [],
+   "color": "#0072CE"
+  },
+  {
+   "id": "mallorca",
+   "name": "RCD Mallorca",
+   "short": "Mallorca",
+   "league": "HM",
+   "query": "RCD Mallorca",
+   "aliases": [
+    "\\brcd mallorca\\b"
+   ],
+   "weak": [
+    "\\bmallorca\\b"
+   ],
+   "color": "#E20613"
+  },
+  {
+   "id": "oviedo",
+   "name": "Real Oviedo",
+   "short": "Oviedo",
+   "league": "HM",
+   "query": "Real Oviedo",
+   "aliases": [
+    "\\breal oviedo\\b"
+   ],
+   "weak": [
+    "\\boviedo\\b"
+   ],
+   "color": "#004E9A"
+  },
+  {
+   "id": "sanse",
+   "name": "Real Sociedad B",
+   "short": "Sanse",
+   "league": "HM",
+   "query": "Real Sociedad B",
+   "aliases": [
+    "\\breal sociedad b\\b",
+    "\\bsanse\\b",
+    "\\breal sociedad ii\\b"
+   ],
+   "weak": [],
+   "color": "#0067B1"
+  },
+  {
+   "id": "sabadell",
+   "name": "CE Sabadell",
+   "short": "Sabadell",
+   "league": "HM",
+   "query": "CE Sabadell",
+   "aliases": [
+    "\\bce sabadell\\b"
+   ],
+   "weak": [
+    "\\bsabadell\\b"
+   ],
+   "color": "#0055A4"
+  },
+  {
+   "id": "sporting",
+   "name": "Sporting de Gijón",
+   "short": "Sporting",
+   "league": "HM",
+   "query": "Sporting de Gijón",
+   "aliases": [
+    "\\bsporting de gijon\\b",
+    "\\bsporting gijon\\b",
+    "\\breal sporting\\b",
+    "\\bsporting gijon\\b"
+   ],
+   "weak": [
+    "\\bsporting\\b"
+   ],
+   "color": "#E2001A"
+  },
+  {
+   "id": "tenerife",
+   "name": "CD Tenerife",
+   "short": "Tenerife",
+   "league": "HM",
+   "query": "CD Tenerife",
+   "aliases": [
+    "\\bcd tenerife\\b"
+   ],
+   "weak": [
+    "\\btenerife\\b"
+   ],
+   "color": "#0055A4"
+  },
+  {
+   "id": "valladolid",
+   "name": "Real Valladolid",
+   "short": "Valladolid",
+   "league": "HM",
+   "query": "Real Valladolid",
+   "aliases": [
+    "\\breal valladolid\\b"
+   ],
+   "weak": [
+    "\\bvalladolid\\b"
+   ],
+   "color": "#6A1F7A"
+  },
+  {
+   "id": "zaragoza",
+   "name": "Real Zaragoza",
+   "short": "Zaragoza",
+   "league": "",
+   "query": "Real Zaragoza",
+   "aliases": [
+    "\\breal zaragoza\\b"
+   ],
+   "weak": [
+    "\\bzaragoza\\b"
+   ],
+   "color": "#0047AB"
+  },
+  {
+   "id": "huesca",
+   "name": "SD Huesca",
+   "short": "Huesca",
+   "league": "",
+   "query": "SD Huesca",
+   "aliases": [
+    "\\bsd huesca\\b"
+   ],
+   "weak": [
+    "\\bhuesca\\b"
+   ],
+   "color": "#8B1E3F"
+  },
+  {
+   "id": "mirandes",
+   "name": "CD Mirandés",
+   "short": "Mirandés",
+   "league": "",
+   "query": "CD Mirandés",
+   "aliases": [
+    "\\bmirandes\\b"
+   ],
+   "weak": [],
+   "color": "#C8102E"
+  },
+  {
+   "id": "racing-ferrol",
+   "name": "Racing de Ferrol",
+   "short": "R. Ferrol",
+   "league": "",
+   "query": "Racing de Ferrol",
+   "aliases": [
+    "\\bracing de ferrol\\b",
+    "\\bracing ferrol\\b"
+   ],
+   "weak": [],
+   "color": "#00A650"
+  },
+  {
+   "id": "cultural",
+   "name": "Cultural Leonesa",
+   "short": "Cultural",
+   "league": "",
+   "query": "Cultural Leonesa",
+   "aliases": [
+    "\\bcultural leonesa\\b",
+    "\\bcultural y deportiva leonesa\\b"
+   ],
+   "weak": [],
+   "color": "#E5E5E5"
+  },
+  {
+   "id": "ponferradina",
+   "name": "SD Ponferradina",
+   "short": "Ponferradina",
+   "league": "",
+   "query": "SD Ponferradina",
+   "aliases": [
+    "\\bponferradina\\b"
+   ],
+   "weak": [],
+   "color": "#0055A4"
+  },
+  {
+   "id": "lugo",
+   "name": "CD Lugo",
+   "short": "Lugo",
+   "league": "",
+   "query": "CD Lugo",
+   "aliases": [
+    "\\bcd lugo\\b"
+   ],
+   "weak": [
+    "\\blugo\\b"
+   ],
+   "color": "#D71920"
+  },
+  {
+   "id": "alcorcon",
+   "name": "AD Alcorcón",
+   "short": "Alcorcón",
+   "league": "",
+   "query": "AD Alcorcón",
+   "aliases": [
+    "\\balcorcon\\b"
+   ],
+   "weak": [],
+   "color": "#FFE500"
+  },
+  {
+   "id": "murcia",
+   "name": "Real Murcia",
+   "short": "Murcia",
+   "league": "",
+   "query": "Real Murcia",
+   "aliases": [
+    "\\breal murcia\\b"
+   ],
+   "weak": [
+    "\\bmurcia\\b"
+   ],
+   "color": "#C8102E"
+  },
+  {
+   "id": "ibiza",
+   "name": "UD Ibiza",
+   "short": "Ibiza",
+   "league": "",
+   "query": "UD Ibiza",
+   "aliases": [
+    "\\bud ibiza\\b"
+   ],
+   "weak": [
+    "\\bibiza\\b"
+   ],
+   "color": "#00A3E0"
+  },
+  {
+   "id": "gimnastic",
+   "name": "Gimnàstic de Tarragona",
+   "short": "Nàstic",
+   "league": "",
+   "query": "Gimnàstic de Tarragona",
+   "aliases": [
+    "\\bgimnastic\\b",
+    "\\bnastic\\b"
+   ],
+   "weak": [],
+   "color": "#C8102E"
+  },
+  {
+   "id": "hercules",
+   "name": "Hércules CF",
+   "short": "Hércules",
+   "league": "",
+   "query": "Hércules CF",
+   "aliases": [
+    "\\bhercules cf\\b"
+   ],
+   "weak": [
+    "\\bhercules\\b"
+   ],
+   "color": "#0055A4"
+  },
+  {
+   "id": "castilla",
+   "name": "Real Madrid Castilla",
+   "short": "Castilla",
+   "league": "",
+   "query": "Real Madrid Castilla",
+   "aliases": [
+    "\\breal madrid castilla\\b",
+    "\\bcastilla\\b"
+   ],
+   "weak": [],
+   "color": "#FEBE10"
+  },
+  {
+   "id": "arenteiro",
+   "name": "CD Arenteiro",
+   "short": "Arenteiro",
+   "league": "",
+   "query": "CD Arenteiro",
+   "aliases": [
+    "\\barenteiro\\b"
+   ],
+   "weak": [],
+   "color": "#0055A4"
+  },
+  {
+   "id": "barakaldo",
+   "name": "Barakaldo CF",
+   "short": "Barakaldo",
+   "league": "",
+   "query": "Barakaldo CF",
+   "aliases": [
+    "\\bbarakaldo\\b"
+   ],
+   "weak": [],
+   "color": "#FFE500"
+  },
+  {
+   "id": "tarazona",
+   "name": "SD Tarazona",
+   "short": "Tarazona",
+   "league": "",
+   "query": "SD Tarazona",
+   "aliases": [
+    "\\bsd tarazona\\b"
+   ],
+   "weak": [],
+   "color": "#C8102E"
+  }
+ ],
+ "_info": "Catálogo de equipos. 'league' es solo el valor inicial: el bot de noticias consulta cada día a ESPN qué equipos juegan en Primera (esp.1) y Segunda (esp.2) y publica la lista activa en la rama 'noticias'. Si sube un club que no está aquí, se crea solo con color neutro; añadirlo aquí mejora sus alias y color."
+}

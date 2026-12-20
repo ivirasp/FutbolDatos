@@ -1,13 +1,24 @@
 """
-Bot de noticias del Celta y del Celta Fortuna -> news.json
+Bot de noticias de los equipos de LALIGA EA SPORTS y LALIGA HYPERMOTION.
 
-- Busca en varias fuentes RSS (Bing News reúne decenas de medios + webs celestes directas).
-- Saca la URL real del artículo (para que iNews la abra directamente).
-- Agrupa las noticias que cuentan lo mismo en distintos medios ("historias").
-- Mezcla con lo que ya había en news.json, así no se pierde nada entre ejecuciones.
-- Solo reescribe news.json si hay algo nuevo (evita commits vacíos).
+Uso:  python update_news.py <carpeta_salida>     (por defecto: noticias/)
 
-Para añadir una fuente: añade una línea en FEEDS.
+La carpeta de salida es el contenido de la rama 'noticias' del repo (se sobrescribe en cada
+ejecución, sin historial, para que el repo no crezca cada 15 minutos):
+
+  teams.json        equipos activos esta temporada (los lee la app para el selector)
+  news/<id>.json    noticias de cada equipo (la app descarga solo los que sigue el usuario)
+  all.json          todas las historias (memoria del bot para agrupar y no repetir)
+  state.json        cuándo se buscó cada equipo por última vez, etc.
+
+Cómo trabaja:
+- Equipos de la temporada: una vez al día pregunta a ESPN quién juega en Primera (esp.1) y
+  Segunda (esp.2) y los empareja con teams_catalog.json. Si sube un club nuevo que no está en el
+  catálogo, se crea solo (color neutro). Si ESPN falla, se mantiene la lista anterior.
+- Celta y Celta Fortuna se buscan en cada ejecución (varias búsquedas + Moi Celeste).
+  El resto de equipos va por turnos: TEAMS_PER_RUN por ejecución (~1 vez por hora cada uno).
+- Cada noticia se etiqueta con los equipos que aparecen en el titular.
+- Las noticias que cuentan lo mismo en varios medios se agrupan en una "historia".
 """
 import difflib
 import hashlib
@@ -18,57 +29,61 @@ import sys
 import time
 import unicodedata
 import xml.etree.ElementTree as ET
-from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from urllib.parse import urlparse, parse_qs, urlunparse, urlencode, quote_plus
 
 import requests
 
-OUT = "news.json"
+OUT_DIR = sys.argv[1] if len(sys.argv) > 1 else "noticias"
+CATALOG_FILE = "teams_catalog.json"
 
-def bing(q):
-    return f"https://www.bing.com/news/search?q={quote_plus(q)}&format=rss&setlang=es&cc=ES&mkt=es-ES"
-
-# (nombre, url, solo_celta)
-#   solo_celta=True  -> web dedicada al Celta: se acepta todo lo que publique
-#   solo_celta=False -> fuente general: solo noticias que mencionen al Celta
-FEEDS = [
-    ("Bing", bing('"Celta de Vigo"'), False),
-    ("Bing", bing('"RC Celta"'), False),
-    ("Bing", bing('Celta fútbol'), False),
-    ("Bing", bing('"Celta Fortuna"'), False),
-    ("Bing", bing('"Celta B"'), False),
-    ("Bing", bing('Celta Giráldez'), False),
-    ("Bing", bing('Celta Balaídos'), False),
-    ("Bing", bing('Celta fichaje'), False),
-    # Moi Celeste está en Blogger: feed propio y, de respaldo, lo que Bing tenga de esa web
-    ("Moi Celeste", "https://www.moiceleste.com/feeds/posts/default?alt=rss", True),
-    ("Moi Celeste", bing('site:moiceleste.com'), True),
-]
-
-MAX_AGE_DAYS = 10       # se guardan las noticias de los últimos 10 días
-MAX_STORIES = 400       # tope de historias en el fichero
-GROUP_WINDOW_H = 48     # dos noticias solo se agrupan si están a menos de 48 h
-SKIP_DOMAINS = {"msn.com"}  # copias sindicadas de otros medios (ya salen con su medio original)
+MAX_AGE_DAYS = 10          # se guardan las noticias de los últimos 10 días
+MAX_STORIES = 6000         # tope total de historias (todos los equipos)
+MAX_PER_TEAM = 150         # tope por fichero de equipo
+GROUP_WINDOW_H = 48        # dos noticias solo se agrupan si están a menos de 48 h
+TEAMS_PER_RUN = 10         # equipos (aparte de Celta/Fortuna) que se buscan en cada ejecución
+TEAMS_REFRESH_H = 24       # cada cuánto se consulta a ESPN la lista de equipos
+SKIP_DOMAINS = ("msn.com",)  # copias sindicadas de otros medios
+DEFAULT_COLOR = "#90A4AE"
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (FutbolTV news bot; +https://github.com/ivirasp/FutbolDatos)"}
 
 STOPWORDS = set("""
 a al ante con contra de del desde el en entre es este esta esto ha han hasta la las le les lo los
-mas más mi no o para pero por que qué se sin sobre su sus un una uno y ya
-celta vigo rc vs como cómo hoy así
+mas mi no o para pero por que se sin sobre su sus un una uno y ya vs como hoy asi
 """.split())
 
 
+def bing(q):
+    return f"https://www.bing.com/news/search?q={quote_plus(q)}&format=rss&setlang=es&cc=ES&mkt=es-ES"
+
+
+# Fuentes fijas del Celta y del Fortuna: (nombre, url, equipo_buscado, web_solo_de_ese_equipo)
+CELTA_FEEDS = [
+    ("Bing", bing('"Celta de Vigo"'), "celta", False),
+    ("Bing", bing('"RC Celta"'), "celta", False),
+    ("Bing", bing('Celta fútbol'), "celta", False),
+    ("Bing", bing('Celta Giráldez'), "celta", False),
+    ("Bing", bing('Celta Balaídos'), "celta", False),
+    ("Bing", bing('Celta fichaje'), "celta", False),
+    ("Bing", bing('"Celta Fortuna"'), "fortuna", False),
+    ("Bing", bing('"Celta B"'), "fortuna", False),
+    # Moi Celeste está en Blogger: feed propio y, de respaldo, lo que Bing tenga de esa web
+    ("Moi Celeste", "https://www.moiceleste.com/feeds/posts/default?alt=rss", "celta", True),
+    ("Moi Celeste", bing('site:moiceleste.com'), "celta", True),
+]
+
+
 # ------------------------------------------------------------------ utilidades
-def strip_accents(s):
-    return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
+def norm(s):
+    s = "".join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn")
+    s = re.sub(r"[^a-z0-9ñ]+", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
 
 
 def tokens(title):
-    t = strip_accents(title.lower())
-    t = re.sub(r"[^a-z0-9ñ ]+", " ", t)
-    return [w for w in t.split() if w not in STOPWORDS and len(w) > 1]
+    return [w for w in norm(title).split() if w not in STOPWORDS and len(w) > 1]
 
 
 def clean_html(s):
@@ -119,8 +134,6 @@ def local(tag):
 def child_text(el, *names):
     for c in el:
         if local(c.tag) in names:
-            if local(c.tag) == "link" and c.get("href"):
-                return c.get("href")
             return (c.text or "").strip()
     return ""
 
@@ -137,84 +150,149 @@ def item_link(it):
     return guid if guid.startswith("http") else ""
 
 
-def team_of(text):
-    t = strip_accents(text.lower())
-    if "fortuna" in t or re.search(r"\bcelta b\b", t) or "filial celeste" in t or "filial del celta" in t:
-        return "fortuna"
-    return "celta"
+def slug(s):
+    return re.sub(r"[^a-z0-9]+", "-", norm(s)).strip("-")
+
+
+def load_json(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return default
+
+
+def save_json(path, data, indent=None):
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=indent, separators=None if indent else (",", ":"))
+
+
+# ------------------------------------------------------------------ equipos
+def longest_match(team, text):
+    """Longitud del alias más largo del equipo que aparece en el texto (0 si ninguno)."""
+    best = 0
+    for pat in team.get("aliases", []) + team.get("weak", []):
+        m = re.search(pat, text)
+        if m:
+            best = max(best, len(m.group(0)))
+    return best
+
+
+def refresh_active_teams(catalog):
+    """Pregunta a ESPN qué equipos juegan esta temporada en Primera y Segunda."""
+    active = []
+    for league, slug_ in (("EA", "esp.1"), ("HM", "esp.2")):
+        r = requests.get(f"https://site.api.espn.com/apis/v2/sports/soccer/{slug_}/standings", headers=HEADERS, timeout=15)
+        r.raise_for_status()
+        entries = r.json()["children"][0]["standings"]["entries"]
+        if len(entries) < 18:
+            raise ValueError(f"{slug_}: solo {len(entries)} equipos")
+        for e in entries:
+            name = e["team"]["displayName"]
+            n = norm(name)
+            scored = sorted(((longest_match(t, n), t) for t in catalog), key=lambda x: -x[0])
+            if scored and scored[0][0] > 0 and all(a["id"] != scored[0][1]["id"] for a in active):
+                t = dict(scored[0][1])
+            else:
+                # Club nuevo que no está en el catálogo: se crea con lo básico
+                print(f"  Equipo nuevo fuera del catálogo: {name}")
+                t = {"id": slug(name), "name": name, "short": e["team"].get("shortDisplayName") or name,
+                     "query": name, "aliases": [r"\b" + re.escape(n) + r"\b"], "weak": [], "color": DEFAULT_COLOR}
+            t["league"] = league
+            active.append(t)
+    return active
+
+
+def detect_teams(title, desc, teams, query_team):
+    """Equipos de una noticia: los que salen en el titular.
+    Los alias 'débiles' (p. ej. 'Valencia', que también es una ciudad) solo cuentan si el titular ya es
+    claramente de fútbol (tiene un alias fuerte) o si es el equipo que se estaba buscando."""
+    t = norm(title)
+    strong = {tm["id"] for tm in teams if any(re.search(p, t) for p in tm.get("aliases", []))}
+    weak = {tm["id"] for tm in teams if any(re.search(p, t) for p in tm.get("weak", []))}
+    # Si el titular ya es de fútbol (alias fuerte o el equipo buscado), cuentan también los débiles
+    football = bool(strong) or query_team in weak
+    found = strong | (weak if football else set())
+    if not found and query_team:
+        qt = next((tm for tm in teams if tm["id"] == query_team), None)
+        if qt and longest_match(qt, norm(title + " " + desc)) > 0:
+            found = {query_team}
+    return found
 
 
 # ------------------------------------------------------------------ descarga
-def fetch_feed(name, url, celta_only):
+def fetch_feed(name, url, query_team, team_only_site, teams):
     r = requests.get(url, headers=HEADERS, timeout=20)
     r.raise_for_status()
     root = ET.fromstring(r.content)
-    items = [e for e in root.iter() if local(e.tag) in ("item", "entry")]
     out = []
-    for it in items:
+    for it in (e for e in root.iter() if local(e.tag) in ("item", "entry")):
         title = clean_html(child_text(it, "title"))
         link = item_link(it)
         if not title or not link:
             continue
         desc = clean_html(child_text(it, "description", "summary"))
-        url = normalize_url(real_url(link))
-        if domain(url).endswith(tuple(SKIP_DOMAINS)):
+        url_ = normalize_url(real_url(link))
+        if domain(url_).endswith(SKIP_DOMAINS):
             continue
-        if not celta_only and "celta" not in strip_accents((title + " " + desc).lower()):
+        found = detect_teams(title, desc, teams, query_team)
+        if not found and team_only_site:
+            found = {query_team}
+        if not found:
             continue
-        source = name if celta_only else (child_text(it, "source") or domain(url))
+        source = name if team_only_site else (child_text(it, "source") or domain(url_))
         ts = parse_date(child_text(it, "pubdate", "published", "updated", "date")) or time.time()
-        out.append({"title": title, "url": url, "source": source, "ts": ts,
-                    "team": team_of(title + " " + desc)})
+        out.append({"title": title, "url": url_, "source": source, "ts": int(ts), "teams": sorted(found)})
     return out
 
 
 # ------------------------------------------------------------------ agrupado
-def similar(a_title, b_title):
-    ta, tb = set(tokens(a_title)), set(tokens(b_title))
+def similar(ta, tb):
     if not ta or not tb:
         return False
-    jacc = len(ta & tb) / len(ta | tb)
-    if jacc >= 0.5:
+    if len(ta & tb) / len(ta | tb) >= 0.5:
         return True
-    ratio = difflib.SequenceMatcher(None, " ".join(sorted(ta)), " ".join(sorted(tb))).ratio()
-    return ratio >= 0.75
+    return difflib.SequenceMatcher(None, " ".join(sorted(ta)), " ".join(sorted(tb))).ratio() >= 0.75
 
 
 def story_id(url):
     return hashlib.sha1(url.encode()).hexdigest()[:12]
 
 
-def all_urls(story):
-    return {story["url"]} | {r["url"] for r in story.get("related", [])}
-
-
 def merge(stories, articles):
-    """Mete cada artículo nuevo en una historia existente parecida, o crea una nueva."""
+    """Mete cada artículo en una historia parecida (mismo equipo, < 48 h) o crea una nueva."""
     known = set()
     for s in stories:
-        known |= all_urls(s)
+        known.add(s["url"])
+        known.update(r["url"] for r in s.get("related", []))
+    tok_cache = {}
+
+    def story_tokens(s):
+        if s["id"] not in tok_cache:
+            tok_cache[s["id"]] = [set(tokens(s["title"]))] + [set(tokens(r["title"])) for r in s["related"]]
+        return tok_cache[s["id"]]
+
     added = 0
     for a in sorted(articles, key=lambda x: x["ts"]):
         if a["url"] in known:
             continue
+        ta = set(tokens(a["title"]))
         target = None
         for s in stories:
-            if abs(s["ts"] - a["ts"]) > GROUP_WINDOW_H * 3600:
+            if abs(s["ts"] - a["ts"]) > GROUP_WINDOW_H * 3600 or not set(s["teams"]) & set(a["teams"]):
                 continue
-            titles = [s["title"]] + [r["title"] for r in s.get("related", [])]
-            if any(similar(a["title"], t) for t in titles):
+            if any(similar(ta, t) for t in story_tokens(s)):
                 target = s
                 break
         if target:
-            # No repetir el mismo medio dentro de una historia
             if a["source"] != target["source"] and all(a["source"] != r["source"] for r in target["related"]):
                 target["related"].append({k: a[k] for k in ("title", "url", "source", "ts")})
-            if a["team"] == "fortuna":
-                target["team"] = "fortuna"
+                tok_cache.pop(target["id"], None)
+            target["teams"] = sorted(set(target["teams"]) | set(a["teams"]))
         else:
             stories.append({"id": story_id(a["url"]), "title": a["title"], "url": a["url"],
-                            "source": a["source"], "ts": a["ts"], "team": a["team"], "related": []})
+                            "source": a["source"], "ts": a["ts"], "teams": a["teams"], "related": []})
         known.add(a["url"])
         added += 1
     return added
@@ -222,52 +300,76 @@ def merge(stories, articles):
 
 # ------------------------------------------------------------------ main
 def main():
-    try:
-        with open(OUT, encoding="utf-8") as f:
-            prev = json.load(f)
-        # Fuera entradas sin enlace web válido (p. ej. identificadores internos de Blogger)
-        stories = [s for s in prev.get("stories", []) if s.get("url", "").startswith("http")]
-        for s in stories:
-            s["related"] = [r for r in s.get("related", []) if r.get("url", "").startswith("http")]
-    except Exception:
-        prev, stories = {}, []
+    now = time.time()
+    catalog = load_json(CATALOG_FILE, {}).get("teams", [])
+    state = load_json(os.path.join(OUT_DIR, "state.json"), {})
+    last_fetch = state.get("last_fetch", {})
 
-    articles, ok, failed = [], 0, []
-    for name, url, celta_only in FEEDS:
+    # --- Equipos de la temporada (ESPN, una vez al día) ---
+    active = load_json(os.path.join(OUT_DIR, "teams.json"), {}).get("teams_full")
+    if not active or now - state.get("teams_checked", 0) > TEAMS_REFRESH_H * 3600:
         try:
-            got = fetch_feed(name, url, celta_only)
+            active = refresh_active_teams(catalog)
+            state["teams_checked"] = int(now)
+            print(f"Equipos actualizados desde ESPN: {sum(t['league'] == 'EA' for t in active)} EA, "
+                  f"{sum(t['league'] == 'HM' for t in active)} HM")
+        except Exception as e:
+            print(f"ESPN no disponible ({type(e).__name__}: {e}); se usa la lista anterior")
+            if not active:
+                active = [t for t in catalog if t.get("league") in ("EA", "HM")]
+
+    # --- Fuentes de esta ejecución: Celta/Fortuna siempre + los equipos que más tiempo llevan sin buscarse ---
+    others = sorted((t for t in active if t["id"] not in ("celta", "fortuna")),
+                    key=lambda t: last_fetch.get(t["id"], 0))[:TEAMS_PER_RUN]
+    feeds = [f for f in CELTA_FEEDS if any(t["id"] == f[2] for t in active)]
+    feeds += [("Bing", bing(f'"{t["query"]}"'), t["id"], False) for t in others]
+
+    articles, ok = [], 0
+    for name, url, team, only_site in feeds:
+        try:
+            got = fetch_feed(name, url, team, only_site, active)
             articles += got
             ok += 1
-            print(f"OK   {name:12} {len(got):3} noticias  {url[:90]}")
+            last_fetch[team] = int(now)
+            print(f"OK   {team:14} {name:12} {len(got):3}")
         except Exception as e:
-            failed.append(name)
-            print(f"FAIL {name:12} {type(e).__name__}: {e}  {url[:90]}")
+            print(f"FAIL {team:14} {name:12} {type(e).__name__}: {str(e)[:120]}")
 
-    if ok == 0:
-        print("Ninguna fuente respondió; no se toca news.json")
-        sys.exit(0)
+    # --- Memoria de historias ---
+    stories = load_json(os.path.join(OUT_DIR, "all.json"), {}).get("stories")
+    if stories is None:
+        # Primera vez: se aprovecha el news.json antiguo (solo Celta/Fortuna) si existe
+        stories = load_json("news.json", {}).get("stories", [])
+        for s in stories:
+            s["teams"] = s.get("teams") or [s.get("team", "celta")]
+            s.pop("team", None)
+    stories = [s for s in stories if s.get("url", "").startswith("http")]
 
-    now = time.time()
-    articles = [a for a in articles if a["ts"] <= now + 3600]  # fechas futuras raras fuera
+    articles = [a for a in articles if a["ts"] <= now + 3600]
     added = merge(stories, articles)
 
-    limit = now - MAX_AGE_DAYS * 86400
-    stories = [s for s in stories if s["ts"] >= limit]
+    stories = [s for s in stories if s["ts"] >= now - MAX_AGE_DAYS * 86400]
     stories.sort(key=lambda s: s["ts"], reverse=True)
     stories = stories[:MAX_STORIES]
 
-    if added == 0 and stories == sorted(prev.get("stories", []), key=lambda s: s["ts"], reverse=True)[:MAX_STORIES]:
-        print("Sin noticias nuevas")
-        return
-
-    data = {
-        "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "updated_ts": int(now),
-        "stories": stories,
-    }
-    with open(OUT, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=1)
-    print(f"news.json: {len(stories)} historias ({added} artículos nuevos)")
+    # --- Salida ---
+    updated = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    order = {"EA": 0, "HM": 1}
+    active_sorted = sorted(active, key=lambda t: (order.get(t["league"], 2), norm(t["short"])))
+    save_json(os.path.join(OUT_DIR, "teams.json"), {
+        "updated": updated,
+        "leagues": {"EA": "LALIGA EA SPORTS", "HM": "LALIGA HYPERMOTION"},
+        "teams": [{k: t[k] for k in ("id", "name", "short", "league", "color")} for t in active_sorted],
+        "teams_full": active_sorted,  # con alias, para el propio bot
+    }, indent=1)
+    for t in active_sorted:
+        mine = [s for s in stories if t["id"] in s["teams"]][:MAX_PER_TEAM]
+        save_json(os.path.join(OUT_DIR, "news", f"{t['id']}.json"),
+                  {"updated": updated, "team": t["id"], "stories": mine})
+    save_json(os.path.join(OUT_DIR, "all.json"), {"updated": updated, "stories": stories})
+    state["last_fetch"] = last_fetch
+    save_json(os.path.join(OUT_DIR, "state.json"), state, indent=1)
+    print(f"{len(stories)} historias en total ({added} artículos nuevos, {ok}/{len(feeds)} fuentes OK)")
 
 
 if __name__ == "__main__":
