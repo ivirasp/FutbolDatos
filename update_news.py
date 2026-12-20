@@ -125,6 +125,18 @@ def child_text(el, *names):
     return ""
 
 
+def item_link(it):
+    """Enlace a la noticia: <link> (RSS) o <link rel="alternate" href> (Atom); el <guid> solo si es una URL."""
+    for c in it:
+        if local(c.tag) == "link":
+            if c.get("href") and c.get("rel", "alternate") == "alternate":
+                return c.get("href")
+            if (c.text or "").strip().startswith("http"):
+                return c.text.strip()
+    guid = child_text(it, "guid", "id")
+    return guid if guid.startswith("http") else ""
+
+
 def team_of(text):
     t = strip_accents(text.lower())
     if "fortuna" in t or re.search(r"\bcelta b\b", t) or "filial celeste" in t or "filial del celta" in t:
@@ -141,7 +153,7 @@ def fetch_feed(name, url, celta_only):
     out = []
     for it in items:
         title = clean_html(child_text(it, "title"))
-        link = child_text(it, "link", "guid")
+        link = item_link(it)
         if not title or not link:
             continue
         desc = clean_html(child_text(it, "description", "summary"))
@@ -213,7 +225,10 @@ def main():
     try:
         with open(OUT, encoding="utf-8") as f:
             prev = json.load(f)
-        stories = prev.get("stories", [])
+        # Fuera entradas sin enlace web válido (p. ej. identificadores internos de Blogger)
+        stories = [s for s in prev.get("stories", []) if s.get("url", "").startswith("http")]
+        for s in stories:
+            s["related"] = [r for r in s.get("related", []) if r.get("url", "").startswith("http")]
     except Exception:
         prev, stories = {}, []
 
@@ -241,7 +256,7 @@ def main():
     stories.sort(key=lambda s: s["ts"], reverse=True)
     stories = stories[:MAX_STORIES]
 
-    if added == 0 and len(stories) == len(prev.get("stories", [])):
+    if added == 0 and stories == sorted(prev.get("stories", []), key=lambda s: s["ts"], reverse=True)[:MAX_STORIES]:
         print("Sin noticias nuevas")
         return
 
