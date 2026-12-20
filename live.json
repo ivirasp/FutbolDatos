@@ -1,9 +1,9 @@
 {
   "date": "20-12-2026",
   "fetched": true,
-  "updated": "2026-12-20T18:20:50Z",
-  "updated_ts": 1797790850.074378,
-  "requests_remaining": 88,
+  "updated": "2026-12-20T18:35:57Z",
+  "updated_ts": 1797791757.593432,
+  "requests_remaining": 87,
   "matches": [
     {
       "home_st": "Rayo Vallecano",
@@ -64,9 +64,9 @@
       "home_api": "Alaves",
       "away_api": "Elche",
       "score": "0 - 0",
-      "status": "HT",
-      "minute": 45,
-      "ht_since": 1797790850.074378
+      "status": "2H",
+      "minute": 48,
+      "ht_since": null
     },
     {
       "home_st": "Getafe",
