@@ -336,6 +336,11 @@ def main():
             if not active:
                 active = [t for t in catalog if t.get("league") in ("EA", "HM")]
 
+    # Los cambios del catálogo (alias, colores, nombres) se aplican ya, sin esperar a la consulta diaria a ESPN
+    by_id = {t["id"]: t for t in catalog}
+    active = [{**t, **{k: by_id[t["id"]][k] for k in ("name", "short", "query", "aliases", "weak", "color")
+                       if t["id"] in by_id and k in by_id[t["id"]]}} for t in active]
+
     # --- Fuentes de esta ejecución: Celta/Fortuna siempre + los equipos que más tiempo llevan sin buscarse ---
     others = sorted((t for t in active if t["id"] not in ("celta", "fortuna")),
                     key=lambda t: last_fetch.get(t["id"], 0))[:TEAMS_PER_RUN]

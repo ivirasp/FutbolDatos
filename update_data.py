@@ -220,6 +220,28 @@ def fetch_standings_fd():
         print(f"  ✅ {label}: {len(rows)} equipos", flush=True)
     return out
 
+def _catalog_names(rows):
+    """Nombres del catálogo de equipos ("Sporting de Gijón" en vez de "Gijón", como los muestra ESPN)."""
+    try:
+        with open("teams_catalog.json", encoding="utf-8") as f:
+            cat = json.load(f)["teams"]
+    except Exception:
+        return rows
+    def norm(s):
+        s = unicodedata.normalize("NFD", s.lower())
+        s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
+        return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9ñ]+", " ", s)).strip()
+    for r in rows:
+        n, best, blen = norm(r["team"]), None, 0
+        for t in cat:
+            for pat in t.get("aliases", []) + t.get("weak", []):
+                m = re.search(pat, n)
+                if m and len(m.group(0)) > blen:
+                    best, blen = t["name"], len(m.group(0))
+        if best:
+            r["team"] = best
+    return rows
+
 def fetch_standings_espn():
     print("\n📊 Clasificaciones (ESPN)...", flush=True)
     out = {}
@@ -249,6 +271,8 @@ def fetch_standings_espn():
                              "played": str(v["gamesPlayed"]), "won": str(v["wins"]), "drawn": str(v["ties"]),
                              "lost": str(v["losses"]), "gf": str(gf), "ga": str(ga),
                              "dg": f"+{gf - ga}" if gf - ga > 0 else str(gf - ga)})
+            if label == "HYPERMOTION":
+                rows = _catalog_names(rows)
             out[label] = rows
             print(f"  ✅ {label}: {len(rows)} equipos", flush=True)
         except Exception as e:

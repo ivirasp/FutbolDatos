@@ -544,7 +544,8 @@
     "\\bsporting gijon\\b"
    ],
    "weak": [
-    "\\bsporting\\b"
+    "\\bsporting\\b",
+    "\\bgijon\\b"
    ],
    "color": "#E2001A"
   },
