@@ -1,9 +1,9 @@
 {
   "date": "20-12-2026",
   "fetched": true,
-  "updated": "2026-12-20T18:15:58Z",
-  "updated_ts": 1797790558.645141,
-  "requests_remaining": 89,
+  "updated": "2026-12-20T18:20:50Z",
+  "updated_ts": 1797790850.074378,
+  "requests_remaining": 88,
   "matches": [
     {
       "home_st": "Rayo Vallecano",
@@ -64,9 +64,9 @@
       "home_api": "Alaves",
       "away_api": "Elche",
       "score": "0 - 0",
-      "status": "1H",
+      "status": "HT",
       "minute": 45,
-      "ht_since": null
+      "ht_since": 1797790850.074378
     },
     {
       "home_st": "Getafe",
@@ -85,9 +85,9 @@
       "home_api": "Getafe",
       "away_api": "Levante",
       "score": "0 - 0",
-      "status": "1H",
-      "minute": 44,
-      "ht_since": null
+      "status": "HT",
+      "minute": 45,
+      "ht_since": 1797790850.074378
     },
     {
       "home_st": "RC Deportivo",
