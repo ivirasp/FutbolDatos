@@ -5508,6 +5508,13 @@
       ],
       "Octavos de final (Actual)": [
         {
+          "date": "05-01-2027",
+          "home": "Rayo Majadahonda",
+          "away": "Atlético de Madrid",
+          "score": "vs",
+          "status": ""
+        },
+        {
           "date": "06-01-2027",
           "home": "Antequera",
           "away": "Real Sociedad",
@@ -5529,35 +5536,28 @@
           "status": ""
         },
         {
-          "date": "06-01-2027",
+          "date": "07-01-2027",
           "home": "Castellón",
           "away": "Real Betis",
           "score": "vs",
           "status": ""
         },
         {
-          "date": "06-01-2027",
-          "home": "Rayo Majadahonda",
-          "away": "Atlético de Madrid",
-          "score": "vs",
-          "status": ""
-        },
-        {
-          "date": "06-01-2027",
-          "home": "Sporting de Gijón",
-          "away": "FC Barcelona",
-          "score": "vs",
-          "status": ""
-        },
-        {
-          "date": "06-01-2027",
+          "date": "07-01-2027",
           "home": "Tenerife",
           "away": "Sevilla",
           "score": "vs",
           "status": ""
         },
         {
-          "date": "06-01-2027",
+          "date": "07-01-2027",
+          "home": "Sporting de Gijón",
+          "away": "FC Barcelona",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "07-01-2027",
           "home": "Valencia CF",
           "away": "Alavés",
           "score": "vs",
