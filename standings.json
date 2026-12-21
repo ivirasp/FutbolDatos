@@ -39,10 +39,10 @@
     {
       "rank": "4",
       "team": "Real Betis",
-      "points": "31",
-      "played": "16",
+      "points": "32",
+      "played": "17",
       "won": "9",
-      "drawn": "4",
+      "drawn": "5",
       "lost": "3",
       "gf": "28",
       "ga": "23",
@@ -74,6 +74,18 @@
     },
     {
       "rank": "7",
+      "team": "Athletic Club",
+      "points": "25",
+      "played": "17",
+      "won": "6",
+      "drawn": "7",
+      "lost": "4",
+      "gf": "26",
+      "ga": "17",
+      "dg": "+9"
+    },
+    {
+      "rank": "8",
       "team": "Real Sociedad",
       "points": "25",
       "played": "18",
@@ -83,18 +95,6 @@
       "gf": "28",
       "ga": "37",
       "dg": "-9"
-    },
-    {
-      "rank": "8",
-      "team": "Athletic Club",
-      "points": "24",
-      "played": "16",
-      "won": "6",
-      "drawn": "6",
-      "lost": "4",
-      "gf": "26",
-      "ga": "17",
-      "dg": "+9"
     },
     {
       "rank": "9",
