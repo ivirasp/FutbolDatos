@@ -1,40 +1,5 @@
 [
   {
-    "title": "Rayo Vallecano vs Málaga",
-    "start_ts": 1797771600.0,
-    "time_str": "14:00",
-    "channel": "DAZN LaLiga / DAZN",
-    "competition": "LALIGA"
-  },
-  {
-    "title": "Celta vs Atlético de Madrid",
-    "start_ts": 1797779700.0,
-    "time_str": "16:15",
-    "channel": "M+ LaLiga / M+ LaLiga 2 / M+ LaLiga 3 / Movistar Plus+ / Orange Fútbol 1",
-    "competition": "LALIGA"
-  },
-  {
-    "title": "Getafe vs Levante",
-    "start_ts": 1797787800.0,
-    "time_str": "18:30",
-    "channel": "DAZN LaLiga 2 / LaLiga TV Multi 2 / DAZN",
-    "competition": "LALIGA"
-  },
-  {
-    "title": "Alavés vs Elche",
-    "start_ts": 1797787800.0,
-    "time_str": "18:30",
-    "channel": "M+ LaLiga / M+ LaLiga 2 / M+ LaLiga 3",
-    "competition": "LALIGA"
-  },
-  {
-    "title": "Deportivo vs Real Madrid",
-    "start_ts": 1797796800.0,
-    "time_str": "21:00",
-    "channel": "DAZN LaLiga / DAZN",
-    "competition": "LALIGA"
-  },
-  {
     "title": "Athletic Club vs Betis",
     "start_ts": 1797883200.0,
     "time_str": "21:00",
@@ -166,6 +131,13 @@
     "time_str": "21:00",
     "channel": "TBD",
     "competition": "COPA"
+  },
+  {
+    "title": "Elche vs Getafe",
+    "start_ts": 1799438400.0,
+    "time_str": "21:00",
+    "channel": "M+ LaLiga",
+    "competition": "LALIGA"
   },
   {
     "title": "Galatasaray vs Feyenoord",
