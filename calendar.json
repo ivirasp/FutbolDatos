@@ -70,59 +70,59 @@
     "competition": "LALIGA"
   },
   {
-    "title": "Athletic Club vs Deportivo",
-    "start_ts": 1799265600.0,
+    "title": "Rayo Majadahonda vs Atlético de Madrid",
+    "start_ts": 1799179200.0,
     "time_str": "21:00",
-    "channel": "TBD",
+    "channel": "Movistar+",
     "competition": "COPA"
   },
   {
     "title": "Antequera vs Real Sociedad",
-    "start_ts": 1799265600.0,
-    "time_str": "21:00",
-    "channel": "TBD",
+    "start_ts": 1799249400.0,
+    "time_str": "16:30",
+    "channel": "Movistar+",
     "competition": "COPA"
   },
   {
-    "title": "Tenerife vs Sevilla",
-    "start_ts": 1799265600.0,
-    "time_str": "21:00",
-    "channel": "TBD",
-    "competition": "COPA"
-  },
-  {
-    "title": "Valencia vs Alavés",
-    "start_ts": 1799265600.0,
-    "time_str": "21:00",
-    "channel": "TBD",
-    "competition": "COPA"
-  },
-  {
-    "title": "Sporting de Gijón vs Barcelona",
-    "start_ts": 1799265600.0,
-    "time_str": "21:00",
-    "channel": "TBD",
-    "competition": "COPA"
-  },
-  {
-    "title": "Rayo Majadahonda vs Atlético de Madrid",
-    "start_ts": 1799265600.0,
-    "time_str": "21:00",
-    "channel": "TBD",
+    "title": "Athletic Club vs Deportivo",
+    "start_ts": 1799257500.0,
+    "time_str": "18:45",
+    "channel": "Movistar+",
     "competition": "COPA"
   },
   {
     "title": "C.E. Europa vs Real Madrid",
     "start_ts": 1799265600.0,
     "time_str": "21:00",
-    "channel": "TBD",
+    "channel": "La 1 / TV3 / rtve Play",
     "competition": "COPA"
   },
   {
     "title": "C.D. Castellón vs Betis",
+    "start_ts": 1799344800.0,
+    "time_str": "19:00",
+    "channel": "Movistar+",
+    "competition": "COPA"
+  },
+  {
+    "title": "Tenerife vs Sevilla",
+    "start_ts": 1799348400.0,
+    "time_str": "20:00",
+    "channel": "Movistar+",
+    "competition": "COPA"
+  },
+  {
+    "title": "Valencia vs Alavés",
     "start_ts": 1799352000.0,
     "time_str": "21:00",
-    "channel": "TBD",
+    "channel": "Movistar+",
+    "competition": "COPA"
+  },
+  {
+    "title": "Sporting de Gijón vs Barcelona",
+    "start_ts": 1799352000.0,
+    "time_str": "21:00",
+    "channel": "Movistar+",
     "competition": "COPA"
   },
   {
