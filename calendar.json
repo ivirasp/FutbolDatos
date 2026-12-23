@@ -147,13 +147,6 @@
     "competition": "LALIGA"
   },
   {
-    "title": "Valencia vs Málaga",
-    "start_ts": 1799515800.0,
-    "time_str": "18:30",
-    "channel": "DAZN LaLiga 2 / DAZN",
-    "competition": "LALIGA"
-  },
-  {
     "title": "Real Madrid vs Levante",
     "start_ts": 1799524800.0,
     "time_str": "21:00",
