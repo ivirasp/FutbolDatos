@@ -1371,44 +1371,37 @@
       ],
       "Jornada 20": [
         {
-          "date": "17-01-2027",
-          "home": "Málaga",
-          "away": "Real Madrid",
-          "score": "vs",
-          "status": ""
-        },
-        {
-          "date": "17-01-2027",
-          "home": "FC Barcelona",
-          "away": "Elche",
-          "score": "vs",
-          "status": ""
-        },
-        {
-          "date": "17-01-2027",
-          "home": "Villarreal",
-          "away": "Alavés",
-          "score": "vs",
-          "status": ""
-        },
-        {
-          "date": "17-01-2027",
-          "home": "Racing de Santander",
-          "away": "Osasuna",
-          "score": "vs",
-          "status": ""
-        },
-        {
-          "date": "17-01-2027",
+          "date": "15-01-2027",
           "home": "Levante",
           "away": "Espanyol",
           "score": "vs",
           "status": ""
         },
         {
-          "date": "17-01-2027",
-          "home": "Celta de Vigo",
-          "away": "Valencia CF",
+          "date": "16-01-2027",
+          "home": "Villarreal",
+          "away": "Alavés",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "16-01-2027",
+          "home": "Atlético de Madrid",
+          "away": "Real Sociedad",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "16-01-2027",
+          "home": "Real Betis",
+          "away": "Deportivo de A Coruña",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "16-01-2027",
+          "home": "Málaga",
+          "away": "Real Madrid",
           "score": "vs",
           "status": ""
         },
@@ -1421,6 +1414,13 @@
         },
         {
           "date": "17-01-2027",
+          "home": "FC Barcelona",
+          "away": "Elche",
+          "score": "vs",
+          "status": ""
+        },
+        {
+          "date": "17-01-2027",
           "home": "Rayo Vallecano",
           "away": "Sevilla",
           "score": "vs",
@@ -1428,15 +1428,15 @@
         },
         {
           "date": "17-01-2027",
-          "home": "Real Betis",
-          "away": "Deportivo de A Coruña",
+          "home": "Celta de Vigo",
+          "away": "Valencia CF",
           "score": "vs",
           "status": ""
         },
         {
-          "date": "17-01-2027",
-          "home": "Atlético de Madrid",
-          "away": "Real Sociedad",
+          "date": "18-01-2027",
+          "home": "Racing de Santander",
+          "away": "Osasuna",
           "score": "vs",
           "status": ""
         }
