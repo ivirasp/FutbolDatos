@@ -496,18 +496,6 @@
     },
     {
       "rank": "22",
-      "team": "LASK",
-      "points": "7",
-      "played": "6",
-      "won": "2",
-      "drawn": "1",
-      "lost": "3",
-      "gf": "12",
-      "ga": "12",
-      "dg": "0"
-    },
-    {
-      "rank": "23",
       "team": "Stuttgart",
       "points": "7",
       "played": "6",
@@ -516,6 +504,18 @@
       "lost": "3",
       "gf": "7",
       "ga": "7",
+      "dg": "0"
+    },
+    {
+      "rank": "23",
+      "team": "LASK",
+      "points": "7",
+      "played": "6",
+      "won": "2",
+      "drawn": "1",
+      "lost": "3",
+      "gf": "12",
+      "ga": "12",
       "dg": "0"
     },
     {
@@ -532,18 +532,6 @@
     },
     {
       "rank": "25",
-      "team": "Nápoles",
-      "points": "7",
-      "played": "6",
-      "won": "2",
-      "drawn": "1",
-      "lost": "3",
-      "gf": "10",
-      "ga": "14",
-      "dg": "-4"
-    },
-    {
-      "rank": "26",
       "team": "Leipzig",
       "points": "7",
       "played": "6",
@@ -552,6 +540,18 @@
       "lost": "3",
       "gf": "9",
       "ga": "13",
+      "dg": "-4"
+    },
+    {
+      "rank": "26",
+      "team": "Nápoles",
+      "points": "7",
+      "played": "6",
+      "won": "2",
+      "drawn": "1",
+      "lost": "3",
+      "gf": "10",
+      "ga": "14",
       "dg": "-4"
     },
     {
